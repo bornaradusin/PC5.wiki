@@ -1,5 +1,4 @@
-<html><head></head><body><h1>Controllers</h1>
-<p>Each game is played one of three ways, chosen in its menu (<strong>△ › Controller</strong>) and kept for that game. A change takes effect the next time the game starts.</p>
+
 
 Controller | The game sees
 -- | --
