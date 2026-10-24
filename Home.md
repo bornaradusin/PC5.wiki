@@ -10,7 +10,6 @@ Start here
 [[Home screen tiles|Home-screen-tiles]]: a game's own tile on the PS5's home screen
 [[Covers]]: where covers come from, and using your own
 [[Launch options|Launch-options]]: launch.txt
-[[Game compatibility|Game-compatibility]]: what players have tried
 [[Reporting a problem|Reporting-a-problem]]: which log to attach
 
 PC5 contains no games and downloads none: you install the games you own.
