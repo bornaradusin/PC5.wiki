@@ -1,5 +1,4 @@
-<html><head></head><body><h1>Game compatibility</h1>
-<p>What players have reported, by PC5 version. Whether a game runs is only known by trying it: this page is a record, not a promise. To add a game, open an <a href="https://github.com/bornaradusin/PC5/issues">issue</a> with its log (see [[Reporting a problem|Reporting-a-problem]]).</p>
+
 <p><strong>Status</strong>: ✅ plays · ⚠️ plays with problems · ❌ doesn't get in-game · 🔧 a fix is in a newer version</p>
 
 Game | Status | Tested with | Notes | Issue
