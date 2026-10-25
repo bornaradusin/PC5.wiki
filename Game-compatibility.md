@@ -2,7 +2,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**7 games, 7 reports:** ✅ Works perfectly 6, 🟡 Playable with issues 0, 🟠 Starts but not playable 0, ❌ Doesn't start 1.
+**8 games, 8 reports:** ✅ Works perfectly 7, 🟡 Playable with issues 0, 🟠 Starts but not playable 0, ❌ Doesn't start 1.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Report |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13,5 +13,6 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 | Grim Dawn | ✅ Works perfectly | 1.5.0 |  | Xbox controller |  | [#28](https://github.com/bornaradusin/PC5/discussions/28) by Theuniquejimmy, 2026-10-25 |
 | Megabonk | ✅ Works perfectly | 1.4 | Steam 1.0.69 | Xbox controller |  | [#27](https://github.com/bornaradusin/PC5/discussions/27) by Saturianin, 2026-10-25 |
 | over the hill | ✅ Works perfectly | 1.6.0 | 26.10.14_DA7187A | DualSense |  | [#31](https://github.com/bornaradusin/PC5/discussions/31) by mortakhal, 2026-10-25 |
+| Trinity Fusion | ✅ Works perfectly | 1.5.0 |  | DualSense |  | [#33](https://github.com/bornaradusin/PC5/discussions/33) by Theuniquejimmy, 2026-10-25 |
 
 A game that crashes or doesn't start: please also open an [issue](https://github.com/bornaradusin/PC5/issues) with its log, so it can be fixed.
