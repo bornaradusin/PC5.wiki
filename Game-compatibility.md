@@ -9,7 +9,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 | Binding of Isaac | ❌ Doesn't start | 1.5.0 |  | DualSense |  | [#29](https://github.com/bornaradusin/PC5/discussions/29) by Theuniquejimmy, 2026-10-25 |
 | Blur | ✅ Works perfectly | 1.3.1 |  | Xbox controller |  | [#22](https://github.com/bornaradusin/PC5/discussions/22) by bornaradusin, 2026-10-25 |
 | Crashlands 2 | ✅ Works perfectly | 1.6.2 |  | DualSense |  | [#48](https://github.com/bornaradusin/PC5/discussions/48) by Theuniquejimmy, 2026-10-25 |
-| Door Kickers 2 | ✅ Works perfectly | 1.6.0 |  | None |  | [#49](https://github.com/bornaradusin/PC5/discussions/49) by karlik-marx, 2026-10-25 |
+| Door Kickers 2 | ✅ Works perfectly | 1.6.0 |  | Keyboard & mouse |  | [#49](https://github.com/bornaradusin/PC5/discussions/49) by karlik-marx, 2026-10-25 |
 | Elementallis | ✅ Works perfectly | 1.5.0 |  | DualSense |  | [#25](https://github.com/bornaradusin/PC5/discussions/25) by Theuniquejimmy, 2026-10-25 |
 | Enshrouded | ✅ Works perfectly | 1.5.0 |  | DualSense |  | [#30](https://github.com/bornaradusin/PC5/discussions/30) by Theuniquejimmy, 2026-10-25 |
 | Grim Dawn | ✅ Works perfectly | 1.5.0 |  | Xbox controller |  | [#28](https://github.com/bornaradusin/PC5/discussions/28) by Theuniquejimmy, 2026-10-25 |
