@@ -2,7 +2,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**12 games, 12 reports:** ✅ Works perfectly 9, 🟡 Playable with issues 2, 🟠 Starts but not playable 0, ❌ Doesn't start 1.
+**13 games, 13 reports:** ✅ Works perfectly 10, 🟡 Playable with issues 2, 🟠 Starts but not playable 0, ❌ Doesn't start 1.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Report |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17,6 +17,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 | Need For Speed: Most Wanted | ✅ Works perfectly | 1.6.2 | v1.3 | Xbox controller | Need to download and paste this into the game directory under prefix. https://github.com/xan1242/NFS-XtendedInput | [#40](https://github.com/bornaradusin/PC5/discussions/40) by bornaradusin, 2026-10-25 |
 | over the hill | ✅ Works perfectly | 1.6.0 | 26.10.14_DA7187A | DualSense |  | [#31](https://github.com/bornaradusin/PC5/discussions/31) by mortakhal, 2026-10-25 |
 | Spin Rhythm XD | ✅ Works perfectly | 1.5.0 |  | DualSense |  | [#34](https://github.com/bornaradusin/PC5/discussions/34) by Theuniquejimmy, 2026-10-25 |
+| Thief Gold | ✅ Works perfectly | 1.6.0 | GOG | Keyboard & mouse |  | [#47](https://github.com/bornaradusin/PC5/discussions/47) by karlik-marx, 2026-10-25 |
 | Trinity Fusion | ✅ Works perfectly | 1.5.0 |  | DualSense |  | [#33](https://github.com/bornaradusin/PC5/discussions/33) by Theuniquejimmy, 2026-10-25 |
 
 A game that crashes or doesn't start: please also open an [issue](https://github.com/bornaradusin/PC5/issues) with its log, so it can be fixed.
