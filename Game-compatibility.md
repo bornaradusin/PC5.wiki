@@ -2,7 +2,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**22 games, 22 reports:** ✅ Works perfectly 17, 🟡 Playable with issues 2, 🟠 Starts but not playable 0, ❌ Doesn't start 3.
+**23 games, 23 reports:** ✅ Works perfectly 17, 🟡 Playable with issues 2, 🟠 Starts but not playable 0, ❌ Doesn't start 4.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -26,6 +26,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 | over the hill | ✅ Works perfectly | 1.6.0 | 26.10.14_DA7187A | DualSense |  | No vibration | [#31](https://github.com/bornaradusin/PC5/discussions/31) by mortakhal, 2026-10-25 |
 | Residente evil: réquiem | ❌ Doesn't start | 1.6.5 |  | Xbox controller |  | O jogo n abre. Ele crasha a homebrew | [#67](https://github.com/bornaradusin/PC5/discussions/67) by TORNADONINJA2215, 2026-10-26 |
 | Spin Rhythm XD | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#34](https://github.com/bornaradusin/PC5/discussions/34) by Theuniquejimmy, 2026-10-25 |
+| Stellar blade | ❌ Doesn't start | 1.6.5 |  | Xbox controller |  | O jogo não abre e dps apresenta um erro | [#68](https://github.com/bornaradusin/PC5/discussions/68) by TORNADONINJA2215, 2026-10-26 |
 | Thief Gold | ✅ Works perfectly | 1.6.0 | GOG | Keyboard & mouse |  | Everything plays fine. The only issue I noticed is that it freezes for about 5-10 seconds when quick saving. Hope it's possible to resolve it in future updates | [#47](https://github.com/bornaradusin/PC5/discussions/47) by karlik-marx, 2026-10-25 |
 | Trinity Fusion | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#33](https://github.com/bornaradusin/PC5/discussions/33) by Theuniquejimmy, 2026-10-25 |
 
