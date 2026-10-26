@@ -2,7 +2,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 23, 🟡 Playable with issues 2, 🔍 Being looked at 0, 🟠 Starts but not playable 0, ❌ Doesn't start 1.
+✅ Works perfectly 24, 🟡 Playable with issues 2, 🔍 Being looked at 0, 🟠 Starts but not playable 0, ❌ Doesn't start 1.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -25,6 +25,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 | Motor slice | ✅ Works perfectly | 1.6.5 |  | Xbox controller | Não mexi em nada só abri e joguei perfeitamente |  | [#63](https://github.com/bornaradusin/PC5/discussions/63) by TORNADONINJA2215, 2026-10-26 |
 | Need for Speed Most Wanted (2012) | 🟡 Playable with issues | 1.6.0 |  | Xbox controller |  | Launches and plays fine with some frame dips at maxed out settings. Generally they are negligible | [#46](https://github.com/bornaradusin/PC5/discussions/46) by karlik-marx, 2026-10-25 |
 | Need For Speed: Most Wanted | ✅ Works perfectly | 1.6.2 | v1.3 | Xbox controller | Need to download and paste this into the game directory under prefix. https://github.com/xan1242/NFS-XtendedInput |  | [#40](https://github.com/bornaradusin/PC5/discussions/40) by bornaradusin, 2026-10-25 |
+| Operation Flashpoint: Dragon Rising | ✅ Works perfectly | 1.7.0 |  | Xbox controller |  | I tested Operation Flashpoint: Dragon Rising on PC5 and the game works perfectly. * Status: 100% Working * Performance: Excellent * Stability: Excellent * Graphics: No issues * Controller: No issues… | [#90](https://github.com/bornaradusin/PC5/discussions/90) by youss17x, 2026-10-26 |
 | over the hill | ✅ Works perfectly | 1.6.0 | 26.10.14_DA7187A | DualSense |  | No vibration | [#31](https://github.com/bornaradusin/PC5/discussions/31) by mortakhal, 2026-10-25 |
 | Spin Rhythm XD | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#34](https://github.com/bornaradusin/PC5/discussions/34) by Theuniquejimmy, 2026-10-25 |
 | SPRAWL Zero | ✅ Works perfectly | 1.6.5 | v 02 / Build 25787069 | Xbox controller |  |  | [#69](https://github.com/bornaradusin/PC5/discussions/69) by Saturianin, 2026-10-26 |
