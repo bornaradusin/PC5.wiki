@@ -2,7 +2,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**20 games, 20 reports:** ✅ Works perfectly 17, 🟡 Playable with issues 2, 🔍 Being looked at 0, 🟠 Starts but not playable 0, ❌ Doesn't start 1.
+**21 games, 21 reports:** ✅ Works perfectly 18, 🟡 Playable with issues 2, 🔍 Being looked at 0, 🟠 Starts but not playable 0, ❌ Doesn't start 1.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 | Need For Speed: Most Wanted | ✅ Works perfectly | 1.6.2 | v1.3 | Xbox controller | Need to download and paste this into the game directory under prefix. https://github.com/xan1242/NFS-XtendedInput |  | [#40](https://github.com/bornaradusin/PC5/discussions/40) by bornaradusin, 2026-10-25 |
 | over the hill | ✅ Works perfectly | 1.6.0 | 26.10.14_DA7187A | DualSense |  | No vibration | [#31](https://github.com/bornaradusin/PC5/discussions/31) by mortakhal, 2026-10-25 |
 | Spin Rhythm XD | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#34](https://github.com/bornaradusin/PC5/discussions/34) by Theuniquejimmy, 2026-10-25 |
+| SPRAWL Zero | ✅ Works perfectly | 1.6.5 | v 02 / Build 25787069 | Xbox controller |  |  | [#69](https://github.com/bornaradusin/PC5/discussions/69) by Saturianin, 2026-10-26 |
 | Thief Gold | ✅ Works perfectly | 1.6.0 | GOG | Keyboard & mouse |  | Everything plays fine. The only issue I noticed is that it freezes for about 5-10 seconds when quick saving. Hope it's possible to resolve it in future updates | [#47](https://github.com/bornaradusin/PC5/discussions/47) by karlik-marx, 2026-10-25 |
 | Trinity Fusion | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#33](https://github.com/bornaradusin/PC5/discussions/33) by Theuniquejimmy, 2026-10-25 |
 
