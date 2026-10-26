@@ -2,7 +2,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**19 games, 19 reports:** ✅ Works perfectly 15, 🟡 Playable with issues 2, 🟠 Starts but not playable 0, ❌ Doesn't start 2.
+**20 games, 20 reports:** ✅ Works perfectly 16, 🟡 Playable with issues 2, 🟠 Starts but not playable 0, ❌ Doesn't start 2.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 | Door Kickers 2 | ✅ Works perfectly | 1.6.0 |  | Keyboard & mouse |  | Works perfectly, haven't noticed any issues | [#49](https://github.com/bornaradusin/PC5/discussions/49) by karlik-marx, 2026-10-25 |
 | Elementallis | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#25](https://github.com/bornaradusin/PC5/discussions/25) by Theuniquejimmy, 2026-10-25 |
 | Enshrouded | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#30](https://github.com/bornaradusin/PC5/discussions/30) by Theuniquejimmy, 2026-10-25 |
+| Friday night funkin: vs impostor legacy | ✅ Works perfectly | 1.6.5 |  | Keyboard & mouse |  | Não mexi em Nada só abri e funcionou perfeitamente Jogo roda em 60 fps ou mais tranquilamente | [#64](https://github.com/bornaradusin/PC5/discussions/64) by TORNADONINJA2215, 2026-10-26 |
 | Grim Dawn | ✅ Works perfectly | 1.5.0 |  | Xbox controller |  | Doesn't support dualsense and must use x32 version atm. | [#28](https://github.com/bornaradusin/PC5/discussions/28) by Theuniquejimmy, 2026-10-25 |
 | Kynseed | ❌ Doesn't start | 1.6.5 |  | DualSense |  |  | [#53](https://github.com/bornaradusin/PC5/discussions/53) by Theuniquejimmy, 2026-10-25 |
 | Max Payne 3 | 🟡 Playable with issues | 1.6.0 |  | Xbox controller | Mostly tried changing in-game graphics settings but to no avail | Game launches and plays without any noticeable problems. However, framerate doesn't seem to be stable. Tweaking known performance-costing settings such as MSAA, Tesselation did not help. The game dro… | [#45](https://github.com/bornaradusin/PC5/discussions/45) by karlik-marx, 2026-10-25 |
