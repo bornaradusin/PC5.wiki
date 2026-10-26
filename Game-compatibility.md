@@ -26,4 +26,4 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 | Thief Gold | ✅ Works perfectly | 1.6.0 | GOG | Keyboard & mouse |  | Everything plays fine. The only issue I noticed is that it freezes for about 5-10 seconds when quick saving. Hope it's possible to resolve it in future updates | [#47](https://github.com/bornaradusin/PC5/discussions/47) by karlik-marx, 2026-10-25 |
 | Trinity Fusion | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#33](https://github.com/bornaradusin/PC5/discussions/33) by Theuniquejimmy, 2026-10-25 |
 
-A game that crashes or doesn't start: open an [issue](https://github.com/bornaradusin/PC5/issues/new/choose) with its log first, then report it here with the issue's number. It shows as being looked at while the issue is open, and as not running once the issue is closed as not planned.
+A game that crashes or doesn't start: open an [issue](https://github.com/bornaradusin/PC5/issues/new/choose) with its log first, then report it here with the issue's number. It shows as being looked at while the issue is open, and as not running once the issue is marked wontfix.
