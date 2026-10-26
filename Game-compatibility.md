@@ -2,7 +2,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**18 games, 18 reports:** ✅ Works perfectly 14, 🟡 Playable with issues 2, 🟠 Starts but not playable 0, ❌ Doesn't start 2.
+**19 games, 19 reports:** ✅ Works perfectly 15, 🟡 Playable with issues 2, 🟠 Starts but not playable 0, ❌ Doesn't start 2.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 | Kynseed | ❌ Doesn't start | 1.6.5 |  | DualSense |  |  | [#53](https://github.com/bornaradusin/PC5/discussions/53) by Theuniquejimmy, 2026-10-25 |
 | Max Payne 3 | 🟡 Playable with issues | 1.6.0 |  | Xbox controller | Mostly tried changing in-game graphics settings but to no avail | Game launches and plays without any noticeable problems. However, framerate doesn't seem to be stable. Tweaking known performance-costing settings such as MSAA, Tesselation did not help. The game dro… | [#45](https://github.com/bornaradusin/PC5/discussions/45) by karlik-marx, 2026-10-25 |
 | Megabonk | ✅ Works perfectly | 1.4 | 1.0.69 | Xbox controller |  |  | [#27](https://github.com/bornaradusin/PC5/discussions/27) by Saturianin, 2026-10-25 |
+| Motor slice | ✅ Works perfectly | 1.6.5 |  | Xbox controller | Não mexi em nada só abri e joguei perfeitamente |  | [#63](https://github.com/bornaradusin/PC5/discussions/63) by TORNADONINJA2215, 2026-10-26 |
 | Need for Speed Most Wanted (2012) | 🟡 Playable with issues | 1.6.0 |  | Xbox controller |  | Launches and plays fine with some frame dips at maxed out settings. Generally they are negligible | [#46](https://github.com/bornaradusin/PC5/discussions/46) by karlik-marx, 2026-10-25 |
 | Need For Speed: Most Wanted | ✅ Works perfectly | 1.6.2 | v1.3 | Xbox controller | Need to download and paste this into the game directory under prefix. https://github.com/xan1242/NFS-XtendedInput |  | [#40](https://github.com/bornaradusin/PC5/discussions/40) by bornaradusin, 2026-10-25 |
 | over the hill | ✅ Works perfectly | 1.6.0 | 26.10.14_DA7187A | DualSense |  | No vibration | [#31](https://github.com/bornaradusin/PC5/discussions/31) by mortakhal, 2026-10-25 |
