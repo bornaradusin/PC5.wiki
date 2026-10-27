@@ -2,7 +2,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 26, 🟡 Playable with issues 2, 🔍 Being looked at 0, 🟠 Starts but not playable 0, ❌ Doesn't start 1.
+✅ Works perfectly 27, 🟡 Playable with issues 2, 🔍 Being looked at 0, 🟠 Starts but not playable 0, ❌ Doesn't start 1.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -26,6 +26,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 | Need for Speed Most Wanted (2012) | 🟡 Playable with issues | 1.6.0 |  | Xbox controller |  | Launches and plays fine with some frame dips at maxed out settings. Generally they are negligible | [#46](https://github.com/bornaradusin/PC5/discussions/46) by karlik-marx, 2026-10-25 |
 | Need For Speed: Most Wanted | ✅ Works perfectly | 1.6.2 | v1.3 | Xbox controller | Need to download and paste this into the game directory under prefix. https://github.com/xan1242/NFS-XtendedInput |  | [#40](https://github.com/bornaradusin/PC5/discussions/40) by bornaradusin, 2026-10-25 |
 | Operation Flashpoint: Dragon Rising | ✅ Works perfectly | 1.7.0 |  | Xbox controller |  | I tested Operation Flashpoint: Dragon Rising on PC5 and the game works perfectly. * Status: 100% Working * Performance: Excellent * Stability: Excellent * Graphics: No issues * Controller: No issues… | [#90](https://github.com/bornaradusin/PC5/discussions/90) by youss17x, 2026-10-26 |
+| Ori and the Blind Forest: Definitive Edition | ✅ Works perfectly | 1.8.3 |  | Xbox controller | Turn On CPU sharnig (Graphics) | * Status: 100% Working * Performance: Excellent * Stability: Very high * Graphics: No issues * Gameplay: Smooth and fully playable * Crashes: None encountered during testing * Overall experience: Exc… | [#102](https://github.com/bornaradusin/PC5/discussions/102) by youss17x, 2026-10-27 |
 | Ori and the Will of the Wisps | ✅ Works perfectly | 1.8.1 | V3.1 | Xbox controller | Without frame generation 30-50 fps max graphics With frame generation 60 fps stable max graphics | I tested Ori and the Will of the Wisps on PC5, and the game runs extremely well overall. Test Results * Status: Excellent / Fully Playable * Graphics: Excellent at maximum settings * Stability: Very… | [#97](https://github.com/bornaradusin/PC5/discussions/97) by youss17x, 2026-10-27 |
 | over the hill | ✅ Works perfectly | 1.6.0 | 26.10.14_DA7187A | DualSense |  | No vibration | [#31](https://github.com/bornaradusin/PC5/discussions/31) by mortakhal, 2026-10-25 |
 | Prince of Persia: The Forgotten Sands | ✅ Works perfectly | 1.8.0 | 1.00 | Xbox controller |  | I tested Prince of Persia: The Forgotten Sands on PC5 and the game works exceptionally well. * Status: 100% Working * Performance: Excellent * Stability: Excellent * Graphics: No issues * Controller:… | [#92](https://github.com/bornaradusin/PC5/discussions/92) by youss17x, 2026-10-26 |
