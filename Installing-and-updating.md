@@ -7,7 +7,7 @@ PC5 is a homebrew app: you copy it to the console once. From 1.7.0 on, PC5 updat
 3. Copy the `PPSA11018` folder to the console the way you add any homebrew app.
 4. Start **PC5** from the home screen.
 
-The first time, the library is empty. Press **Options** and choose **Install games from USB** to add your first game (see [Installing games](Installing-games)).
+The first time, the library is empty. Press **Options** and choose **Game maintenance › Install games from USB** to add your first game (see [Installing games](Installing-games)).
 
 ![PC5 with no games yet](images/library-empty.png)
 *PC5 the first time it opens: the library is empty.*
@@ -53,7 +53,7 @@ The answer is one of these:
 
 | Message | Meaning |
 | --- | --- |
-| You have the newest PC5 (1.8.5) | No newer release is published. |
+| You have the newest PC5 (1.8.6) | No newer release is published. |
 | PC5 1.x.y is available on GitHub | A newer release is out. When PC5 opens it asks whether to update; after Check now, the console shows a notification, once for each new release. |
 | GitHub didn't answer: is the console online? | The check failed. Check the console's internet connection and try again. |
 | Not checked yet | PC5 hasn't asked since it was installed. |
