@@ -2,10 +2,11 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 32, 🟡 Playable with issues 2, 🔍 Being looked at 0, 🟠 Starts but not playable 0, ❌ Doesn't start 1.
+✅ Works perfectly 33, 🟡 Playable with issues 2, 🔍 Being looked at 0, 🟠 Starts but not playable 0, ❌ Doesn't start 1.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aphelion | ✅ Works perfectly | 1.8.5 |  | DualSense |  | It runs at 1080p (upscaled to 4K by the console) at 30 FPS without any issues. You can enable frame generation to achieve a stable 60 FPS, and even turn on FSR in "quality" mode within the game itsel… | [#111](https://github.com/bornaradusin/PC5/discussions/111) by JKeyRandom, 2026-10-27 |
 | Astral Ascent | ✅ Works perfectly | 1.6.6 |  | DualSense |  |  | [#74](https://github.com/bornaradusin/PC5/discussions/74) by Theuniquejimmy, 2026-10-26 |
 | Bloomtown | ✅ Works perfectly | 1.6.5 |  | DualSense |  |  | [#52](https://github.com/bornaradusin/PC5/discussions/52) by Theuniquejimmy, 2026-10-25 |
 | Blur | ✅ Works perfectly | 1.3.1 |  | Xbox controller |  |  | [#22](https://github.com/bornaradusin/PC5/discussions/22) by bornaradusin, 2026-10-25 |
