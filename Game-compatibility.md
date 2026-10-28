@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 51, 🟡 Playable with issues 7, 🔍 Being looked at 15, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 5.
+✅ Works perfectly 52, 🟡 Playable with issues 7, 🔍 Being looked at 14, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 5.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -83,6 +83,6 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Tormentum II | ✅ Works perfectly | 1.9.0 |  | Keyboard & mouse |  |  | [#137](https://github.com/bornaradusin/PC5/discussions/137) by joseandantas-boop, 2026-10-28 |
 | Trinity Fusion | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#33](https://github.com/bornaradusin/PC5/discussions/33) by Theuniquejimmy, 2026-10-25 |
 | Under the Island | ✅ Works perfectly | 1.8.5 |  | DualSense |  |  | [#107](https://github.com/bornaradusin/PC5/discussions/107) by Theuniquejimmy, 2026-10-27 |
-| WheelMates | 🔍 Being looked at |  |  |  |  |  | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
+| WheelMates | ✅ Works perfectly |  |  |  |  |  | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
 
 A game that crashes, doesn't start or isn't playable: open an [issue](https://github.com/bornaradusin/PC5/issues/new/choose) with its log (PC5's **Report on GitHub** writes one for you). The game shows as being looked at while the issue is open, then as working perfectly once the issue is closed as completed, or as unresolved (it doesn't run) once it is closed as not planned. An issue whose reporter doesn't answer for two days is closed, and the game shows as needing testing: it didn't run for them, but another copy or version of it may. Tested it? Reply on the issue, or open a new one with your log. A game with both a report and an issue has one row, the report's, with the issue beside it.
