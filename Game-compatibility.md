@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 48, 🟡 Playable with issues 7, 🔍 Being looked at 16, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 5.
+✅ Works perfectly 49, 🟡 Playable with issues 7, 🔍 Being looked at 16, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 5.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -65,6 +65,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Replaced | ✅ Works perfectly | 1.8.0 | Steam, 1.0.1073 | None | Settings default |  | [#125](https://github.com/bornaradusin/PC5/discussions/125) by Alucard-92, 2026-10-28 |
 | requien | ❌ Unresolved: doesn't run | 1.6.5 |  |  |  | closed before showing anything | [#62](https://github.com/bornaradusin/PC5/issues/62) by TORNADONINJA2215, 2026-10-26 |
 | Riddick EFBB | 🔍 Being looked at | 1.8.0 |  |  |  | closed before showing anything | [#91](https://github.com/bornaradusin/PC5/issues/91) by stevewilson159, 2026-10-26 |
+| The Saboteur | ✅ Works perfectly | 1.9.2 | GOG, v1.3 | Xbox controller | Important Setup Note There is a specific procedure that allows the game to run with the desired graphics settings: 1. B… | * Status: 100% Playable * Graphics: Maximum settings * Performance: Excellent * FPS: Generally stable, with occasional drops when using maximum graphics settings * Frame Generation: When enabled, the… | [#141](https://github.com/bornaradusin/PC5/discussions/141) by youss17x, 2026-10-28 |
 | Sacred Underworld | ✅ Works perfectly |  |  |  |  |  | [#99](https://github.com/bornaradusin/PC5/issues/99) by gaoyimin1980, 2026-10-27 |
 | Sephiria | ✅ Works perfectly | 1.8.5 |  | None | Xbox controller. |  | [#105](https://github.com/bornaradusin/PC5/discussions/105) by Theuniquejimmy, 2026-10-27 |
 | Shattered Pixel Dungeon | 🔍 Being looked at | 1.8.0 |  |  |  | closed before showing anything | [#93](https://github.com/bornaradusin/PC5/issues/93) by Theuniquejimmy, 2026-10-26 |
