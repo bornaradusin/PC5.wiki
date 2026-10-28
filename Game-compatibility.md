@@ -18,7 +18,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 | Castlevania Lords of the Shadow - Ultimate Edition | ✅ Works perfectly | 1.8.0 | Steam, (unknown version) | None | Settings default |  | [#124](https://github.com/bornaradusin/PC5/discussions/124) by Alucard-92, 2026-10-28 |
 | Crashlands 2 | ✅ Works perfectly | 1.6.2 |  | DualSense |  |  | [#48](https://github.com/bornaradusin/PC5/discussions/48) by Theuniquejimmy, 2026-10-25 |
 | Deep Rock Galactic Survivor | ✅ Works perfectly | 1.6.5 | Steam | DualSense |  |  | [#54](https://github.com/bornaradusin/PC5/discussions/54) by PsiFactors, 2026-10-25 |
-| Diablo + Hellfire | ✅ Works perfectly | 1.6.0 | GOG 1.09 Hellfire v4 | None |  |  | [#129](https://github.com/bornaradusin/PC5/discussions/129) by ReganW0lf, 2026-10-28 |
+| Diablo + Hellfire | ✅ Works perfectly | 1.6.0 | GOG 1.09 Hellfire v4 | Mouse & Keyboard |  | 1920x1080, native 60fps | [#129](https://github.com/bornaradusin/PC5/discussions/129) by ReganW0lf, 2026-10-28 |
 | Door Kickers 2 | ✅ Works perfectly | 1.6.0 |  | Keyboard & mouse |  | Works perfectly, haven't noticed any issues | [#49](https://github.com/bornaradusin/PC5/discussions/49) by karlik-marx, 2026-10-25 |
 | Elementallis | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#25](https://github.com/bornaradusin/PC5/discussions/25) by Theuniquejimmy, 2026-10-25 |
 | Enshrouded | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#30](https://github.com/bornaradusin/PC5/discussions/30) by Theuniquejimmy, 2026-10-25 |
