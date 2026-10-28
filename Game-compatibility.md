@@ -2,11 +2,12 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 54, 🟡 Playable with issues 8, 🔍 Being looked at 13, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 55, 🟡 Playable with issues 8, 🔍 Being looked at 13, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aphelion | ✅ Works perfectly | 1.8.5 |  | DualSense |  | It runs at 1080p (upscaled to 4K by the console) at 30 FPS without any issues. You can enable frame generation to achieve a stable 60 FPS, and even turn on FSR in "quality" mode within the game itsel… | [#111](https://github.com/bornaradusin/PC5/discussions/111) by JKeyRandom, 2026-10-27 |
+| Assassin’s Creed | ✅ Works perfectly | 1.9.2 |  | None | Controller Support The game does not natively provide proper support for the Xbox controller or PS5 DualSense in my cur… | * Status: 100% Working * Graphics: Maximum settings * FPS: Stable * Performance: Excellent * Stability: Very high * Crashes: None * Gameplay: No issues encountered | [#148](https://github.com/bornaradusin/PC5/discussions/148) by youss17x, 2026-10-28 |
 | Astral Ascent | ✅ Works perfectly | 1.6.6 |  | DualSense |  |  | [#74](https://github.com/bornaradusin/PC5/discussions/74) by Theuniquejimmy, 2026-10-26 |
 | Baldur's Gate II: Enhanced Edition | 🟡 Playable with issues | 1.8.7 | gog | Keyboard & mouse | Work after manually supplying the 64-bit OpenAL Soft library from the Official GitHub repository: https://github.com/kc… | Native gameplay runs at approximately 30 FPS. PC5 frame generation increases displayed FPS to approximately 60, with occasional dips into the 50s. Frame generation provides noticeably smoother gamepl… | [#127](https://github.com/bornaradusin/PC5/discussions/127) by ReganW0lf, 2026-10-28 |
 | Baldur's Gate II (original GOG edition) | 🔍 Being looked at |  |  |  |  |  | [#120](https://github.com/bornaradusin/PC5/issues/120) by ReganW0lf, 2026-10-28 |
