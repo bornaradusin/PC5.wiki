@@ -2,12 +2,11 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 42, 🟡 Playable with issues 7, ✅ Resolved: runs 3, 🔍 Being looked at 16, ❌ Unresolved: doesn't run 4.
+✅ Works perfectly 44, 🟡 Playable with issues 7, 🔍 Being looked at 16, ❌ Unresolved: doesn't run 4.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aphelion | ✅ Works perfectly | 1.8.5 |  | DualSense |  | It runs at 1080p (upscaled to 4K by the console) at 30 FPS without any issues. You can enable frame generation to achieve a stable 60 FPS, and even turn on FSR in "quality" mode within the game itsel… | [#111](https://github.com/bornaradusin/PC5/discussions/111) by JKeyRandom, 2026-10-27 |
-| Aphelion | ✅ Resolved: runs | 1.7.0 |  |  |  |  | [#79](https://github.com/bornaradusin/PC5/issues/79) by JKeyRandom, 2026-10-26 |
 | Astral Ascent | ✅ Works perfectly | 1.6.6 |  | DualSense |  |  | [#74](https://github.com/bornaradusin/PC5/discussions/74) by Theuniquejimmy, 2026-10-26 |
 | Baldur's Gate II (original GOG edition) | 🔍 Being looked at |  |  |  |  |  | [#120](https://github.com/bornaradusin/PC5/issues/120) by ReganW0lf, 2026-10-28 |
 | Baldur's Gate II: Enhanced Edition | 🟡 Playable with issues | 1.8.7 | gog | Keyboard & mouse | Work after manually supplying the 64-bit OpenAL Soft library from the Official GitHub repository: https://github.com/kc… | Native gameplay runs at approximately 30 FPS. PC5 frame generation increases displayed FPS to approximately 60, with occasional dips into the 50s. Frame generation provides noticeably smoother gamepl… | [#127](https://github.com/bornaradusin/PC5/discussions/127) by ReganW0lf, 2026-10-28 |
@@ -39,12 +38,12 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Friday night funkin: vs impostor legacy | ✅ Works perfectly | 1.6.5 |  | Keyboard & mouse |  | Não mexi em Nada só abri e funcionou perfeitamente Jogo roda em 60 fps ou mais tranquilamente | [#64](https://github.com/bornaradusin/PC5/discussions/64) by TORNADONINJA2215, 2026-10-26 |
 | Grim Dawn | ✅ Works perfectly | 1.5.0 |  | Xbox controller | Move all files from /x64 folder to the root and rename the x64 exe. That get's x64 working. | Doesn't support dualsense. | [#28](https://github.com/bornaradusin/PC5/discussions/28) by Theuniquejimmy, 2026-10-25 |
 | Halo: Combat Evolved | 🟡 Playable with issues | 1.8.7 | GOG with Patch 1.10 | DualSense | Required importing the original Windows product-key registry values (PID and DigitalProductID) into Wine's system.reg t… | Max settings, 60fps native, Everything works perfect. | [#122](https://github.com/bornaradusin/PC5/discussions/122) by ReganW0lf, 2026-10-28 |
-| Hearts of Iron IV | ✅ Resolved: runs |  |  |  |  |  | [#39](https://github.com/bornaradusin/PC5/issues/39) by JamessSmith001, 2026-10-25 |
+| Hearts of Iron IV | ✅ Works perfectly |  |  |  |  |  | [#39](https://github.com/bornaradusin/PC5/issues/39) by JamessSmith001, 2026-10-25 |
 | Heroes of Might and Magic: Olden Era | 🔍 Being looked at |  |  |  |  |  | [#104](https://github.com/bornaradusin/PC5/issues/104) by gaoyimin1980, 2026-10-27 |
 | Hitman: Blood Money | ✅ Works perfectly | 1.7.0 | GOG, 1.2 | Xbox controller | I added Xinput xbox controller support for the game | I tested Hitman: Blood Money on PC5 and it works extremely well. * Performance: Excellent * Stability: Very stable * Graphics: No issues * Controller: No issues * Crashes: None * Overall: 100% Workin… | [#88](https://github.com/bornaradusin/PC5/discussions/88) by youss17x, 2026-10-26 |
 | I.G.I. 2: Covert Strike | ✅ Works perfectly | 1.8.6 | GOG, 1.3 | Keyboard & mouse |  | * Status: 100% Working * Performance: Excellent * Stability: Excellent and completely stable * Gameplay: No issues encountered * Crashes: None * Keyboard & Mouse: Works perfectly * DualSense: ❌ Not n… | [#110](https://github.com/bornaradusin/PC5/discussions/110) by youss17x, 2026-10-27 |
 | Lost Eidolons Veil of the Witch | ✅ Works perfectly | 1.6.2 |  | DualSense | added a launch.txt file that contained "-pcplatform steam". |  | [#66](https://github.com/bornaradusin/PC5/discussions/66) by Theuniquejimmy, 2026-10-26 |
-| Majogami | ✅ Resolved: runs | 1.8.7 |  |  |  |  | [#114](https://github.com/bornaradusin/PC5/issues/114) by JKeyRandom, 2026-10-27 |
+| Majogami | ✅ Works perfectly | 1.8.7 |  |  |  |  | [#114](https://github.com/bornaradusin/PC5/issues/114) by JKeyRandom, 2026-10-27 |
 | Max Payne 3 | 🟡 Playable with issues | 1.6.0 |  | Xbox controller | Mostly tried changing in-game graphics settings but to no avail | Game launches and plays without any noticeable problems. However, framerate doesn't seem to be stable. Tweaking known performance-costing settings such as MSAA, Tesselation did not help. The game dro… | [#45](https://github.com/bornaradusin/PC5/discussions/45) by karlik-marx, 2026-10-25 |
 | Mega Man Regenesis | ✅ Works perfectly | 1.0 | 1.0.5 | DualSense |  |  | [#80](https://github.com/bornaradusin/PC5/discussions/80) by jei987, 2026-10-26 |
 | Megabonk | ✅ Works perfectly | 1.4 | 1.0.69 | Xbox controller |  |  | [#27](https://github.com/bornaradusin/PC5/discussions/27) by Saturianin, 2026-10-25 |
@@ -79,4 +78,4 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Under the Island | ✅ Works perfectly | 1.8.5 |  | DualSense |  |  | [#107](https://github.com/bornaradusin/PC5/discussions/107) by Theuniquejimmy, 2026-10-27 |
 | WheelMates | 🔍 Being looked at |  |  |  |  |  | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
 
-A game that crashes, doesn't start or isn't playable: open an [issue](https://github.com/bornaradusin/PC5/issues/new/choose) with its log (PC5's **Report on GitHub** writes one for you). The game shows as being looked at while the issue is open, then as resolved (it runs) or unresolved (it doesn't run), as the issue is closed.
+A game that crashes, doesn't start or isn't playable: open an [issue](https://github.com/bornaradusin/PC5/issues/new/choose) with its log (PC5's **Report on GitHub** writes one for you). The game shows as being looked at while the issue is open, then as working perfectly once the issue is closed as completed, or as unresolved (it doesn't run) once it is closed as not planned.
