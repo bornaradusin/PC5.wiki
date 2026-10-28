@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 47, 🟡 Playable with issues 7, 🔍 Being looked at 14, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 5.
+✅ Works perfectly 48, 🟡 Playable with issues 7, 🔍 Being looked at 14, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 5.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -76,6 +76,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | STRETCHER.MEN | 🔍 Being looked at | 1.8.7 |  |  |  | closed before showing anything | [#131](https://github.com/bornaradusin/PC5/issues/131) by ZAK-SOLDIER, 2026-10-28 |
 | Tales of Eternia Remastered | ✅ Works perfectly | 1.8.5 |  | None |  | Takes awhile to install and looks like it hangs due to 30000 small files. | [#106](https://github.com/bornaradusin/PC5/discussions/106) by Theuniquejimmy, 2026-10-27 |
 | Thief Gold | ✅ Works perfectly | 1.6.0 | GOG | Keyboard & mouse |  | Everything plays fine. The only issue I noticed is that it freezes for about 5-10 seconds when quick saving. Hope it's possible to resolve it in future updates | [#47](https://github.com/bornaradusin/PC5/discussions/47) by karlik-marx, 2026-10-25 |
+| Tormentum II | ✅ Works perfectly | 1.9.0 |  | Keyboard & mouse |  |  | [#137](https://github.com/bornaradusin/PC5/discussions/137) by joseandantas-boop, 2026-10-28 |
 | Trinity Fusion | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#33](https://github.com/bornaradusin/PC5/discussions/33) by Theuniquejimmy, 2026-10-25 |
 | Under the Island | ✅ Works perfectly | 1.8.5 |  | DualSense |  |  | [#107](https://github.com/bornaradusin/PC5/discussions/107) by Theuniquejimmy, 2026-10-27 |
 | WheelMates | 🔍 Being looked at |  |  |  |  |  | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
