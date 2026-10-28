@@ -2,7 +2,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 38, 🟡 Playable with issues 5, 🔍 Being looked at 0, 🟠 Starts but not playable 0, ❌ Doesn't start 1.
+✅ Works perfectly 39, 🟡 Playable with issues 5, 🔍 Being looked at 0, 🟠 Starts but not playable 0, ❌ Doesn't start 1.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -39,6 +39,7 @@ Which games run in PC5, as players found: every report of the [Game compatibilit
 | Pixel Cup Soccer - Ultimate Edition | ✅ Works perfectly | 1.8.5 | Steam | Xbox controller |  |  | [#112](https://github.com/bornaradusin/PC5/discussions/112) by JKeyRandom, 2026-10-27 |
 | Prince of Persia: The Forgotten Sands | ✅ Works perfectly | 1.8.0 | 1.00 | Xbox controller |  | I tested Prince of Persia: The Forgotten Sands on PC5 and the game works exceptionally well. * Status: 100% Working * Performance: Excellent * Stability: Excellent * Graphics: No issues * Controller:… | [#92](https://github.com/bornaradusin/PC5/discussions/92) by youss17x, 2026-10-26 |
 | Pumpkin Panic | ✅ Works perfectly | 1.8.6 | itch.io | DualSense |  |  | [#109](https://github.com/bornaradusin/PC5/discussions/109) by syedshaazam6-dev, 2026-10-27 |
+| Replaced | ✅ Works perfectly | 1.8.0 | Steam, 1.0.1073 | None | Settings default |  | [#125](https://github.com/bornaradusin/PC5/discussions/125) by Alucard-92, 2026-10-28 |
 | Sephiria | ✅ Works perfectly | 1.8.5 |  | None | Xbox controller. |  | [#105](https://github.com/bornaradusin/PC5/discussions/105) by Theuniquejimmy, 2026-10-27 |
 | Spin Rhythm XD | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#34](https://github.com/bornaradusin/PC5/discussions/34) by Theuniquejimmy, 2026-10-25 |
 | Splinter Cell Blacklist | ✅ Works perfectly | 1.8.7 | v1.03 | Xbox controller |  | Test Results * Status: 100% Working * Graphics: Maximum settings * FPS: Stable 60 FPS * Performance: Excellent * Stability: Very high * Gameplay: No issues encountered * Crashes: None | [#118](https://github.com/bornaradusin/PC5/discussions/118) by youss17x, 2026-10-28 |
