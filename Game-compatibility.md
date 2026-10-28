@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 58, 🟡 Playable with issues 8, 🔍 Being looked at 14, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 58, 🟡 Playable with issues 8, 🔍 Being looked at 15, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -88,6 +88,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Thief Gold | ✅ Works perfectly | 1.6.0 | GOG | Keyboard & mouse |  | Everything plays fine. The only issue I noticed is that it freezes for about 5-10 seconds when quick saving. Hope it's possible to resolve it in future updates | [#47](https://github.com/bornaradusin/PC5/discussions/47) by karlik-marx, 2026-10-25 |
 | Tom Clancys Spliner Cell Conviction | 🔍 Being looked at | 1.9.2 |  |  |  | Stops with an error | [#140](https://github.com/bornaradusin/PC5/issues/140) by youss17x, 2026-10-28 |
 | Tormentum II | ✅ Works perfectly | 1.9.0 |  | Keyboard & mouse |  |  | [#137](https://github.com/bornaradusin/PC5/discussions/137) by joseandantas-boop, 2026-10-28 |
+| Touhou 12.3 - Hisoutensoku | 🔍 Being looked at | 1.9.5 |  |  |  | stopped with an error | [#153](https://github.com/bornaradusin/PC5/issues/153) by mikunoises1, 2026-10-28 |
 | Trinity Fusion | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#33](https://github.com/bornaradusin/PC5/discussions/33) by Theuniquejimmy, 2026-10-25 |
 | Under the Island | ✅ Works perfectly | 1.8.5 |  | DualSense |  |  | [#107](https://github.com/bornaradusin/PC5/discussions/107) by Theuniquejimmy, 2026-10-27 |
 | WheelMates | ✅ Works perfectly |  |  |  |  |  | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
