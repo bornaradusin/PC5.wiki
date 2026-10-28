@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 49, 🟡 Playable with issues 7, 🔍 Being looked at 16, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 5.
+✅ Works perfectly 49, 🟡 Playable with issues 7, 🔍 Being looked at 17, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 5.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -49,6 +49,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Max Payne 3 | 🟡 Playable with issues | 1.6.0 |  | Xbox controller | Mostly tried changing in-game graphics settings but to no avail | Game launches and plays without any noticeable problems. However, framerate doesn't seem to be stable. Tweaking known performance-costing settings such as MSAA, Tesselation did not help. The game dro… | [#45](https://github.com/bornaradusin/PC5/discussions/45) by karlik-marx, 2026-10-25 |
 | Megabonk | ✅ Works perfectly | 1.4 | 1.0.69 | Xbox controller |  |  | [#27](https://github.com/bornaradusin/PC5/discussions/27) by Saturianin, 2026-10-25 |
 | Mega Man Regenesis | ✅ Works perfectly | 1.0 | 1.0.5 | DualSense |  |  | [#80](https://github.com/bornaradusin/PC5/discussions/80) by jei987, 2026-10-26 |
+| MegaXr | 🔍 Being looked at | 1.9.2 |  |  |  | closed before showing anything | [#142](https://github.com/bornaradusin/PC5/issues/142) by eVenom, 2026-10-28 |
 | Motor slice | ✅ Works perfectly | 1.6.5 |  | Xbox controller | Não mexi em nada só abri e joguei perfeitamente |  | [#63](https://github.com/bornaradusin/PC5/discussions/63) by TORNADONINJA2215, 2026-10-26 |
 | Need For Speed: Most Wanted | ✅ Works perfectly | 1.6.2 | v1.3 | Xbox controller | Need to download and paste this into the game directory under prefix. https://github.com/xan1242/NFS-XtendedInput |  | [#40](https://github.com/bornaradusin/PC5/discussions/40) by bornaradusin, 2026-10-25 |
 | Need for Speed Most Wanted (2012) | 🟡 Playable with issues | 1.6.0 |  | Xbox controller |  | Launches and plays fine with some frame dips at maxed out settings. Generally they are negligible | [#46](https://github.com/bornaradusin/PC5/discussions/46) by karlik-marx, 2026-10-25 |
