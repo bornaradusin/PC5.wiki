@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 49, 🟡 Playable with issues 7, 🔍 Being looked at 17, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 5.
+✅ Works perfectly 50, 🟡 Playable with issues 7, 🔍 Being looked at 16, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 5.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12,7 +12,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Baldur's Gate II (original GOG edition) | 🔍 Being looked at |  |  |  |  |  | [#120](https://github.com/bornaradusin/PC5/issues/120) by ReganW0lf, 2026-10-28 |
 | Baldur's Gate: Enhanced Edition | 🟡 Playable with issues | 1.8.7 | GOG | Keyboard & mouse | Work after manually supplying the 64-bit OpenAL Soft library from the Official GitHub repository: https://github.com/kc… | Native gameplay runs at approximately 30 FPS. PC5 frame generation increases displayed FPS to approximately 60, with occasional dips into the 50s. Frame generation provides noticeably smoother gamepl… | [#126](https://github.com/bornaradusin/PC5/discussions/126) by ReganW0lf, 2026-10-28 |
 | Baldur's Gate: The Original Saga | ✅ Works perfectly | 1.8.7 | GOG | Keyboard & mouse | 1.Edit Baldur.ini to use relative [Alias] paths: HD0:=C:\Games\Baldur's Gate CD1:=C:\Games\Baldur's Gate\data\ CD2:=C:\… | Now works. Gameplay runs at 30 FPS, matching the game's configured frame-rate cap. Videos play at 15 FPS. Previous graphical corruption, ghost trails and gameplay freezing were resolved using cnc-ddr… | [#116](https://github.com/bornaradusin/PC5/discussions/116) by ReganW0lf, 2026-10-28 |
-| Batman: Arkham Knight | 🔍 Being looked at |  |  |  |  |  | [#89](https://github.com/bornaradusin/PC5/issues/89) by syedshaazam6-dev, 2026-10-26 |
+| Batman: Arkham Knight | ✅ Works perfectly |  |  |  |  |  | [#89](https://github.com/bornaradusin/PC5/issues/89) by syedshaazam6-dev, 2026-10-26 |
 | BeamNG.drive | ❌ Unresolved: doesn't run | 1.8.8 |  |  |  | stopped with an error | [#132](https://github.com/bornaradusin/PC5/issues/132) by ahmaaad14311130-star, 2026-10-28 |
 | The Binding of Isaac Complete Edition | ✅ Works perfectly | 1.6.6 | PLAZA | Xbox controller |  | Dualsense doesn't work. | [#73](https://github.com/bornaradusin/PC5/discussions/73) by Theuniquejimmy, 2026-10-26 |
 | The Binding of Isaac: Rebirth | ❌ Unresolved: doesn't run | 1.6.2 |  |  |  | stopped with an error | [#43](https://github.com/bornaradusin/PC5/issues/43) by Theuniquejimmy, 2026-10-25 |
