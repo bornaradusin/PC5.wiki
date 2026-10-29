@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 62, 🟡 Playable with issues 8, 🔍 Being looked at 12, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 63, 🟡 Playable with issues 7, 🔍 Being looked at 12, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Gaming Cafe Simulator | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Gaming Cafe Simulator – PC5 Compatibility Test ✅ Game launches successfully on a jailbroken PS5 using PC5. ✅ Main menu displays correctly. ✅ Gameplay works. ✅ Graphics render correctly. ✅ Game is ful… | [#154](https://github.com/bornaradusin/PC5/discussions/154) by manoesabourin488-ui, 2026-10-29 |
 | Gears of War E-Day | 🔍 Being looked at | 1.9.4 |  |  |  | Stops with an error | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28 |
 | Grim Dawn | ✅ Works perfectly | 1.5.0 |  | Xbox controller | Move all files from /x64 folder to the root and rename the x64 exe. That get's x64 working. | Doesn't support dualsense. | [#28](https://github.com/bornaradusin/PC5/discussions/28) by Theuniquejimmy, 2026-10-25 |
-| Halo: Combat Evolved | 🟡 Playable with issues | 1.8.7 | GOG with Patch 1.10 | DualSense | Required importing the original Windows product-key registry values (PID and DigitalProductID) into Wine's system.reg t… | Max settings, 60fps native, Everything works perfect. | [#122](https://github.com/bornaradusin/PC5/discussions/122) by ReganW0lf, 2026-10-28 |
+| Halo: Combat Evolved | ✅ Works perfectly | 1.8.7 | GOG with Patch 1.10 | DualSense | Required importing the original Windows product-key registry values (PID and DigitalProductID) into Wine's system.reg t… | Max settings, 60fps native, Everything works perfect. | [#122](https://github.com/bornaradusin/PC5/discussions/122) by ReganW0lf, 2026-10-28 |
 | Hearts of Iron IV | ✅ Works perfectly |  |  |  |  |  | [#39](https://github.com/bornaradusin/PC5/issues/39) by JamessSmith001, 2026-10-25 |
 | Heroes of Might and Magic: Olden Era | ✅ Works perfectly |  |  |  |  |  | [#104](https://github.com/bornaradusin/PC5/issues/104) by gaoyimin1980, 2026-10-27 |
 | Hitman: Blood Money | ✅ Works perfectly | 1.7.0 | GOG, 1.2 | Xbox controller | I added Xinput xbox controller support for the game | I tested Hitman: Blood Money on PC5 and it works extremely well. * Performance: Excellent * Stability: Very stable * Graphics: No issues * Controller: No issues * Crashes: None * Overall: 100% Workin… | [#88](https://github.com/bornaradusin/PC5/discussions/88) by youss17x, 2026-10-26 |
