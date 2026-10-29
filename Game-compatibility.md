@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 66, 🟡 Playable with issues 8, 🔍 Being looked at 13, 🧪 Needs testing 0, 🏪 This copy needs Steam 1, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 66, 🟡 Playable with issues 8, 🔍 Being looked at 14, 🧪 Needs testing 0, 🏪 This copy needs Steam 1, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -100,5 +100,6 @@ Which games run in PC5: the games players report running, from the [Game compati
 | WheelMates | ✅ Works perfectly |  |  |  |  |  | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
 | Windrose | 🏪 This copy needs Steam | 1.9.2 |  |  |  | This copy needs Steam (or another store's client) running, which PC5 can't do: a copy that runs without it may run. | [#143](https://github.com/bornaradusin/PC5/issues/143) by zedfour, 2026-10-28 |
 | Wrap House Simulator | ✅ Works perfectly | 1.4.9 |  | DualSense |  | Wrap House Simulator fonctionne parfaitement sur PS5 jailbreakée ! 🎮 Le jeu se lance sans problème, tourne de manière fluide et fonctionne comme prévu. Aucun bug, aucun crash ni ralentissement consta… | [#158](https://github.com/bornaradusin/PC5/discussions/158) by manoesabourin488-ui, 2026-10-29 |
+| Yu-Gi-Oh Forbidden Memories Recompiled | 🔍 Being looked at | 1.9.8 |  |  |  | Closes before showing anything | [#163](https://github.com/bornaradusin/PC5/issues/163) by cucurus123, 2026-10-29 |
 
 A game that crashes, doesn't start or isn't playable: open an [issue](https://github.com/bornaradusin/PC5/issues/new/choose) with its log (PC5's **Report on GitHub** writes one for you). The game shows as being looked at while the issue is open, then as working perfectly once the issue is closed as completed, or as unresolved (it doesn't run) once it is closed as not planned. A copy of a game that needs Steam or another store's client running, which PC5 can't do, shows as such: another copy of it may run. An issue whose reporter doesn't answer for two days is closed, and the game shows as needing testing: it didn't run for them, but another copy or version of it may. Tested it? Reply on the issue, or open a new one with your log. A game with both a report and an issue has one row, the report's, with the issue beside it.
