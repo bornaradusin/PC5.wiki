@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 65, 🟡 Playable with issues 8, 🔍 Being looked at 12, 🧪 Needs testing 0, 🏪 This copy needs Steam 0, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 65, 🟡 Playable with issues 8, 🔍 Being looked at 13, 🧪 Needs testing 0, 🏪 This copy needs Steam 0, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -47,6 +47,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Halo: Combat Evolved | ✅ Works perfectly | 1.8.7 | GOG with Patch 1.10 | DualSense | Required importing the original Windows product-key registry values (PID and DigitalProductID) into Wine's system.reg t… | Max settings, 60fps native, Everything works perfect. | [#122](https://github.com/bornaradusin/PC5/discussions/122) by ReganW0lf, 2026-10-28 |
 | Hearts of Iron IV | ✅ Works perfectly |  |  |  |  |  | [#39](https://github.com/bornaradusin/PC5/issues/39) by JamessSmith001, 2026-10-25 |
 | Heroes of Might and Magic: Olden Era | ✅ Works perfectly |  |  |  |  |  | [#104](https://github.com/bornaradusin/PC5/issues/104) by gaoyimin1980, 2026-10-27 |
+| Heroes of Might and Magic: Olden Era properly | 🔍 Being looked at | 1.9.6 |  |  |  | Starts, but isn't playable | [#160](https://github.com/bornaradusin/PC5/issues/160) by gaoyimin1980, 2026-10-29 |
 | Hitman: Blood Money | ✅ Works perfectly | 1.7.0 | GOG, 1.2 | Xbox controller | I added Xinput xbox controller support for the game | I tested Hitman: Blood Money on PC5 and it works extremely well. * Performance: Excellent * Stability: Very stable * Graphics: No issues * Controller: No issues * Crashes: None * Overall: 100% Workin… | [#88](https://github.com/bornaradusin/PC5/discussions/88) by youss17x, 2026-10-26 |
 | I.G.I. 2: Covert Strike | ✅ Works perfectly | 1.8.6 | GOG, 1.3 | Keyboard & mouse |  | * Status: 100% Working * Performance: Excellent * Stability: Excellent and completely stable * Gameplay: No issues encountered * Crashes: None * Keyboard & Mouse: Works perfectly * DualSense: ❌ Not n… | [#110](https://github.com/bornaradusin/PC5/discussions/110) by youss17x, 2026-10-27 |
 | Last Epoch | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Takes awhile to install since thousands of small files but it's not stuck. | [#151](https://github.com/bornaradusin/PC5/discussions/151) by Theuniquejimmy, 2026-10-28 |
