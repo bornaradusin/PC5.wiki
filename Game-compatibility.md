@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 63, 🟡 Playable with issues 8, 🔍 Being looked at 12, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 64, 🟡 Playable with issues 8, 🔍 Being looked at 12, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20,6 +20,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Bloodstrike | ❌ Unresolved: doesn't run | 1.6.5 |  |  |  |  | [#59](https://github.com/bornaradusin/PC5/issues/59) by bornaradusin, 2026-10-26 |
 | Bloomtown | ✅ Works perfectly | 1.6.5 |  | DualSense |  |  | [#52](https://github.com/bornaradusin/PC5/discussions/52) by Theuniquejimmy, 2026-10-25 |
 | Blur | ✅ Works perfectly | 1.3.1 |  | Xbox controller |  |  | [#22](https://github.com/bornaradusin/PC5/discussions/22) by bornaradusin, 2026-10-25 |
+| Bodycam | ✅ Works perfectly | 13.00 | Steam | DualSense |  |  | [#157](https://github.com/bornaradusin/PC5/discussions/157) by angelsanchez21872-afk, 2026-10-29 |
 | Breath of Fire IV | ✅ Works perfectly | 1.6.6 |  | None |  |  | [#75](https://github.com/bornaradusin/PC5/discussions/75) by Theuniquejimmy, 2026-10-26 |
 | Brian Lara International Cricket 2007 | ❌ Unresolved: doesn't run |  |  |  |  |  | [#96](https://github.com/bornaradusin/PC5/issues/96) by jass4l, 2026-10-27 |
 | Broken Sword 3: The Sleeping Dragon | ✅ Works perfectly | 1.6.0 | GOG | DualSense | Just had to map the controls for the Dualsense. | 1920x1080, Max settings, Native 60fps. Save/load working, sound works. | [#128](https://github.com/bornaradusin/PC5/discussions/128) by ReganW0lf, 2026-10-28 |
