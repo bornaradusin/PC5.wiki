@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 65, 🟡 Playable with issues 8, 🔍 Being looked at 12, 🧪 Needs testing 0, 🏪 This copy needs Steam 1, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 66, 🟡 Playable with issues 8, 🔍 Being looked at 12, 🧪 Needs testing 0, 🏪 This copy needs Steam 1, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -89,6 +89,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | STRETCHER.MEN | 🔍 Being looked at | 1.8.7 |  |  |  | closed before showing anything | [#131](https://github.com/bornaradusin/PC5/issues/131) by ZAK-SOLDIER, 2026-10-28 |
 | Tales of Eternia Remastered | ✅ Works perfectly | 1.8.5 |  | None |  | Takes awhile to install and looks like it hangs due to 30000 small files. | [#106](https://github.com/bornaradusin/PC5/discussions/106) by Theuniquejimmy, 2026-10-27 |
 | TCG CARD SHOP SIMULATOR | ✅ Works perfectly | 1.9.4 | 1.04 | DualSense |  | Status: Works perfectly ✅ Tested TCG Card Shop Simulator on a jailbroken PS5 using PC5 v1.8.0 (firmware 13.59). * ✅ Game launches successfully. * ✅ Main menu displays correctly. * ✅ DualSense control… | [#152](https://github.com/bornaradusin/PC5/discussions/152) by manoesabourin488-ui, 2026-10-28 |
+| Thief: Definitive Edition | ✅ Works perfectly | 1.9.8 | v1.7 | Xbox controller |  | * Status: 100% Working * Graphics: Maximum settings * FPS: Very stable * Performance: Excellent * Stability: Excellent * Gameplay: Smooth and responsive * Crashes: None * Stuttering: None encountered… | [#161](https://github.com/bornaradusin/PC5/discussions/161) by youss17x, 2026-10-29 |
 | Thief Gold | ✅ Works perfectly | 1.6.0 | GOG | Keyboard & mouse |  | Everything plays fine. The only issue I noticed is that it freezes for about 5-10 seconds when quick saving. Hope it's possible to resolve it in future updates | [#47](https://github.com/bornaradusin/PC5/discussions/47) by karlik-marx, 2026-10-25 |
 | Tom Clancys Spliner Cell Conviction | 🔍 Being looked at | 1.9.2 |  |  |  | Stops with an error | [#140](https://github.com/bornaradusin/PC5/issues/140) by youss17x, 2026-10-28 |
 | Tormentum II | ✅ Works perfectly | 1.9.0 |  | Keyboard & mouse |  |  | [#137](https://github.com/bornaradusin/PC5/discussions/137) by joseandantas-boop, 2026-10-28 |
