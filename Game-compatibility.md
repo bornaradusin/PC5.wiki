@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 58, 🟡 Playable with issues 8, 🔍 Being looked at 15, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 59, 🟡 Playable with issues 8, 🔍 Being looked at 15, 🧪 Needs testing 0, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -40,6 +40,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Far Cry | 🔍 Being looked at | 1.8.7 |  |  |  | closed before showing anything | [#119](https://github.com/bornaradusin/PC5/issues/119) by youss17x, 2026-10-28 |
 | Far Cry 2 Fortune's Edition | ✅ Works perfectly | 1.8.7 | GOG | DualSense |  | Max settings at 1440p 60fps native, Max 4K 55fps native, Max 4K frame gen 60fps. Movies work. Save & load Working. | [#121](https://github.com/bornaradusin/PC5/discussions/121) by ReganW0lf, 2026-10-28 |
 | Friday night funkin: vs impostor legacy | ✅ Works perfectly | 1.6.5 |  | Keyboard & mouse |  | Não mexi em Nada só abri e funcionou perfeitamente Jogo roda em 60 fps ou mais tranquilamente | [#64](https://github.com/bornaradusin/PC5/discussions/64) by TORNADONINJA2215, 2026-10-26 |
+| Gaming Cafe Simulator | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Gaming Cafe Simulator – PC5 Compatibility Test ✅ Game launches successfully on a jailbroken PS5 using PC5. ✅ Main menu displays correctly. ✅ Gameplay works. ✅ Graphics render correctly. ✅ Game is ful… | [#154](https://github.com/bornaradusin/PC5/discussions/154) by manoesabourin488-ui, 2026-10-29 |
 | Gears of War E-Day | 🔍 Being looked at | 1.9.4 |  |  |  | Stops with an error | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28 |
 | Grim Dawn | ✅ Works perfectly | 1.5.0 |  | Xbox controller | Move all files from /x64 folder to the root and rename the x64 exe. That get's x64 working. | Doesn't support dualsense. | [#28](https://github.com/bornaradusin/PC5/discussions/28) by Theuniquejimmy, 2026-10-25 |
 | Halo: Combat Evolved | 🟡 Playable with issues | 1.8.7 | GOG with Patch 1.10 | DualSense | Required importing the original Windows product-key registry values (PID and DigitalProductID) into Wine's system.reg t… | Max settings, 60fps native, Everything works perfect. | [#122](https://github.com/bornaradusin/PC5/discussions/122) by ReganW0lf, 2026-10-28 |
