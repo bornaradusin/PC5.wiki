@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 72, 🟡 Playable with issues 8, 🔍 Being looked at 14, 🧪 Needs testing 1, 🏪 This copy needs Steam 1, ❌ Unresolved: doesn't run 5.
+✅ Works perfectly 72, 🟡 Playable with issues 9, 🔍 Being looked at 13, 🧪 Needs testing 1, 🏪 This copy needs Steam 1, ❌ Unresolved: doesn't run 5.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -92,7 +92,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Stellar Blade | 🔍 Being looked at | 2.0.0 |  |  |  | stopped with an error | [#177](https://github.com/bornaradusin/PC5/issues/177) by scscsc6660-eng, 2026-10-30 |
 | Street Fighter X Mega Man | 🟡 Playable with issues | 1.9.2 | Capcom.com v2 | Keyboard & mouse | Change the mapping of the keyboard keys to match the controller Up=W Down=S Left=A Right=D Shoot=K Jump=L WeaponChangeL… | Game runs smoothly but the music and sound play at the same time (intro music at the same time as stage music at the same time as boss music) | [#144](https://github.com/bornaradusin/PC5/discussions/144) by eVenom, 2026-10-28 |
 | Streets of Rage Remake | 🟡 Playable with issues | 1.8.7 | Fanmade, 5.2 | DualSense | Needs widescreen mode to run at full speed. | Standard 4:3 aspect ratio runs at 40 fps locked for some reason which means the game runs at 67% speed. Widescreen fixes this issue. | [#117](https://github.com/bornaradusin/PC5/discussions/117) by stevewilson159, 2026-10-28 |
-| STRETCHER.MEN | 🔍 Being looked at | 1.8.7 |  |  |  | closed before showing anything | [#131](https://github.com/bornaradusin/PC5/issues/131) by ZAK-SOLDIER, 2026-10-28 |
+| STRETCHER.MEN | 🟡 Playable with issues | 1.8.7 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#131](https://github.com/bornaradusin/PC5/issues/131) by ZAK-SOLDIER, 2026-10-28 |
 | Tales of Eternia Remastered | ✅ Works perfectly | 1.8.5 |  | None |  | Takes awhile to install and looks like it hangs due to 30000 small files. | [#106](https://github.com/bornaradusin/PC5/discussions/106) by Theuniquejimmy, 2026-10-27 |
 | TCG CARD SHOP SIMULATOR | ✅ Works perfectly | 1.9.4 | 1.04 | DualSense |  | Status: Works perfectly ✅ Tested TCG Card Shop Simulator on a jailbroken PS5 using PC5 v1.8.0 (firmware 13.59). * ✅ Game launches successfully. * ✅ Main menu displays correctly. * ✅ DualSense control… | [#152](https://github.com/bornaradusin/PC5/discussions/152) by manoesabourin488-ui, 2026-10-28 |
 | Thief: Definitive Edition | ✅ Works perfectly | 1.9.8 | v1.7 | Xbox controller |  | * Status: 100% Working * Graphics: Maximum settings * FPS: Very stable * Performance: Excellent * Stability: Excellent * Gameplay: Smooth and responsive * Crashes: None * Stuttering: None encountered… | [#161](https://github.com/bornaradusin/PC5/discussions/161) by youss17x, 2026-10-29 |
