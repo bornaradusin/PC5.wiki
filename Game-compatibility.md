@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 72, 🟡 Playable with issues 8, 🔍 Being looked at 11, 🧪 Needs testing 1, 🏪 This copy needs Steam 1, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 73, 🟡 Playable with issues 8, 🔍 Being looked at 11, 🧪 Needs testing 1, 🏪 This copy needs Steam 1, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -76,6 +76,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | QuantumBreak.v1.0.126.0307 | 🔍 Being looked at | 1.9.8 |  |  |  | closed before showing anything | [#167](https://github.com/bornaradusin/PC5/issues/167) by youss17x, 2026-10-29 |
 | Replaced | ✅ Works perfectly | 1.8.0 | Steam, 1.0.1073 | None | Settings default |  | [#125](https://github.com/bornaradusin/PC5/discussions/125) by Alucard-92, 2026-10-28 |
 | requien | ❌ Unresolved: doesn't run | 1.6.5 |  |  |  | closed before showing anything | [#62](https://github.com/bornaradusin/PC5/issues/62) by TORNADONINJA2215, 2026-10-26 |
+| Resident Evil (1996) | ✅ Works perfectly | 1.9.8 | GOG v1.0 Hotfix 4 | DualSense | 1.Fixed damaged-data error by importing the complete HKCU\Software\CAPCOM\RESIDENT EVIL registry settings from a workin… | 30 FPS, DualSense working, save/load working, videos and gameplay displaying correctly. | [#174](https://github.com/bornaradusin/PC5/discussions/174) by ReganW0lf, 2026-10-30 |
 | Resident Evil 3: Nemesis (PC version SOURCENEXT) | 🔍 Being looked at | 1.9.2 |  |  |  | Starts, but isn't playable | [#162](https://github.com/bornaradusin/PC5/issues/162) by cucurus123, 2026-10-29 |
 | Riddick EFBB | 🧪 Needs testing | 1.8.0 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#91](https://github.com/bornaradusin/PC5/issues/91) by stevewilson159, 2026-10-26 |
 | The Saboteur | ✅ Works perfectly | 1.9.2 | GOG, v1.3 | Xbox controller | Important Setup Note There is a specific procedure that allows the game to run with the desired graphics settings: 1. B… | * Status: 100% Playable * Graphics: Maximum settings * Performance: Excellent * FPS: Generally stable, with occasional drops when using maximum graphics settings * Frame Generation: When enabled, the… | [#141](https://github.com/bornaradusin/PC5/discussions/141) by youss17x, 2026-10-28 |
