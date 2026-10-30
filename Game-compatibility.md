@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 74, 🟡 Playable with issues 9, 🔍 Being looked at 13, 🧪 Needs testing 1, 🏪 This copy needs Steam 1, ❌ Unresolved: doesn't run 5.
+✅ Works perfectly 74, 🟡 Playable with issues 9, 🔍 Being looked at 14, 🧪 Needs testing 1, 🏪 This copy needs Steam 1, ❌ Unresolved: doesn't run 5.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -68,6 +68,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Ori and the Will of the Wisps | ✅ Works perfectly | 1.8.1 | V3.1 | Xbox controller | Without frame generation 30-50 fps max graphics With frame generation 60 fps stable max graphics | I tested Ori and the Will of the Wisps on PC5, and the game runs extremely well overall. Test Results * Status: Excellent / Fully Playable * Graphics: Excellent at maximum settings * Stability: Very… | [#97](https://github.com/bornaradusin/PC5/discussions/97) by youss17x, 2026-10-27 |
 | over the hill | ✅ Works perfectly | 1.6.0 | 26.10.14_DA7187A | DualSense |  | No vibration | [#31](https://github.com/bornaradusin/PC5/discussions/31) by mortakhal, 2026-10-25 |
 | over the hill | ✅ Works perfectly | 1.8 |  | DualSense |  |  | [#133](https://github.com/bornaradusin/PC5/discussions/133) by play2free, 2026-10-28 |
+| PinballFX | 🔍 Being looked at | 2.0.2 |  |  |  | Stops with an error | [#186](https://github.com/bornaradusin/PC5/issues/186) by PsiFactors, 2026-10-30 |
 | Pixel Cup Soccer - Ultimate Edition | ✅ Works perfectly | 1.8.5 | Steam | Xbox controller |  |  | [#112](https://github.com/bornaradusin/PC5/discussions/112) by JKeyRandom, 2026-10-27 |
 | Postal 2 | 🔍 Being looked at | 2.0.0 |  |  |  | Stops with an error | [#184](https://github.com/bornaradusin/PC5/issues/184) by karlik-marx, 2026-10-30 |
 | Prince of Persia: The Forgotten Sands | ✅ Works perfectly | 1.8.0 | 1.00 | Xbox controller |  | I tested Prince of Persia: The Forgotten Sands on PC5 and the game works exceptionally well. * Status: 100% Working * Performance: Excellent * Stability: Excellent * Graphics: No issues * Controller:… | [#92](https://github.com/bornaradusin/PC5/discussions/92) by youss17x, 2026-10-26 |
