@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 87, 🟡 Playable with issues 10, 🔧 Fix out, needs testing 8, 🔍 Being looked at 3, 🧪 Needs testing 1, 🏪 Copy needs its store's app 2, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 88, 🟡 Playable with issues 10, 🔧 Fix out, needs testing 7, 🔍 Being looked at 3, 🧪 Needs testing 1, 🏪 Copy needs its store's app 2, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Fallout 2 | ✅ Works perfectly | 1.9.3 |  |  | △ › Graphics › Graphics API: WineD3D. | Fallout and Fallout 2 work from PC5 1.9.3. | [#95](https://github.com/bornaradusin/PC5/issues/95) by ReganW0lf, 2026-10-27 |
 | Fallout 3: GOTY | 🟡 Playable with issues | 1.4.0 | Steam | DualSense | Have to edit FalloutPrefs.ini and change: sD3DDevice="You PC GPU" to: sD3DDevice="PS5". For fullscreen, configure: bFull Screen=1 iSize W=1920 iSize H=1080 or your desired resolution. | Native 60 FPS in outdoor gameplay, DualSense controller, Existing PC save files, Developer console tested "tgm" working. Have not tested mods. | [#123](https://github.com/bornaradusin/PC5/discussions/123) by ReganW0lf, 2026-10-28 |
 | Fallout 4: Game of the Year Edition | ✅ Works perfectly | 1.9.8 | GOG v1.10.163.0 | DualSense |  | Tested 1920x1080, max settings, native 60fps with drops into the 30's in heavy Boston areas. 60fps with frame gen but has character transparency bug when turning the camera at fast speeds in 3rd person. | [#170](https://github.com/bornaradusin/PC5/discussions/170) by ReganW0lf, 2026-10-30 |
-| Far Cry | 🔧 Fix out, needs testing | 1.8.7 |  |  |  | closed before showing anything | [#119](https://github.com/bornaradusin/PC5/issues/119) by youss17x, 2026-10-28 |
+| Far Cry | ✅ Works perfectly | 2.0.6 |  |  |  |  | [#119](https://github.com/bornaradusin/PC5/issues/119) by youss17x, 2026-10-28 |
 | Far Cry 2 Fortune's Edition | ✅ Works perfectly | 1.8.7 | GOG | DualSense |  | Max settings at 1440p 60fps native, Max 4K 55fps native, Max 4K frame gen 60fps. Movies work. Save & load Working. | [#121](https://github.com/bornaradusin/PC5/discussions/121) by ReganW0lf, 2026-10-28 |
 | Friday night funkin: vs impostor legacy | ✅ Works perfectly | 1.6.5 |  | Keyboard & mouse |  | Não mexi em Nada só abri e funcionou perfeitamente Jogo roda em 60 fps ou mais tranquilamente | [#64](https://github.com/bornaradusin/PC5/discussions/64) by TORNADONINJA2215, 2026-10-26 |
 | Gaming Cafe Simulator | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Gaming Cafe Simulator – PC5 Compatibility Test ✅ Game launches successfully on a jailbroken PS5 using PC5. ✅ Main menu displays correctly. ✅ Gameplay works. ✅ Graphics render correctly. ✅ Game is fully playable during testing. ❌ Keyboard input does not work. Overall: The game works very well on PC5. The only issue encountered was the keyboard not responding. No other problems were observed during testing. Status: Playable with issues (keyboard support). | [#154](https://github.com/bornaradusin/PC5/discussions/154) by manoesabourin488-ui, 2026-10-29 |
