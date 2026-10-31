@@ -2,10 +2,11 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 88, 🟡 Playable with issues 10, 🔧 Fix out, needs testing 6, 🔍 Being looked at 3, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, ❌ Unresolved: doesn't run 7.
+✅ Works perfectly 89, 🟡 Playable with issues 10, 🔧 Fix out, needs testing 6, 🔍 Being looked at 3, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, ❌ Unresolved: doesn't run 7.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ace Combat Assault Horizon Enhanced Edition | ✅ Works perfectly | 2.0.7 |  | DualSense |  |  | [#217](https://github.com/bornaradusin/PC5/discussions/217) by SwizzBeatz, 2026-10-31 |
 | Alice Madness Returns | ✅ Works perfectly | 2.0.4 | Build 20220114 | Xbox controller | On the first launch, you need to select control via keyboard and mouse to enter the name at the very beginning. After that, you can switch to the gamepad. |  | [#202](https://github.com/bornaradusin/PC5/discussions/202) by Saturianin, 2026-10-31 |
 | Aphelion | ✅ Works perfectly | 1.8.3 |  |  |  | Runs at 1080p 30 fps; frame generation gives a steady 60, the game's FSR (Quality) works, and DualSense is supported. | [#79](https://github.com/bornaradusin/PC5/issues/79) by JKeyRandom, 2026-10-26 |
 | Assassin’s Creed | ✅ Works perfectly | 1.9.2 |  | Keyboard & mouse | Controller Support The game does not natively provide proper support for the Xbox controller or PS5 DualSense in my current setup. Keyboard and mouse work perfectly. However, there are community-made mods that can improve controller support and replace the on-screen button prompts with Xbox controller icons. With the appropriate mod and configuration, it may be possible to play using a controller and display the correct Xbox button prompts in-game. | * Status: 100% Working * Graphics: Maximum settings * FPS: Stable * Performance: Excellent * Stability: Very high * Crashes: None * Gameplay: No issues encountered | [#148](https://github.com/bornaradusin/PC5/discussions/148) by youss17x, 2026-10-28 |
