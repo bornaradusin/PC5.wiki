@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 90, 🟡 Playable with issues 10, 🔧 Fix out, needs testing 6, 🔍 Being looked at 4, 🧪 Needs testing 2, 🏪 Copy needs its store's app 3, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 90, 🟡 Playable with issues 10, 🔧 Fix out, needs testing 6, 🔍 Being looked at 5, 🧪 Needs testing 2, 🏪 Copy needs its store's app 3, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -125,6 +125,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Warriors Orochi 3 Ultimate Definitive Edition | ✅ Works perfectly | 1.9.8 | 1.0.0.1 | Xbox controller |  |  | [#172](https://github.com/bornaradusin/PC5/discussions/172) by SuperLeiyan, 2026-10-30 |
 | WheelMates | 🔧 Fix out, needs testing |  |  |  |  | Waiting for a test with PC5 2.0.3, with a steam_appid.txt containing 3905450 beside the game's .exe: its Steam emulator may pass the game's Steam check. | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
 | Windrose | 🔧 Fix out, needs testing | 1.9.2 |  |  |  | Closes before showing anything | [#143](https://github.com/bornaradusin/PC5/issues/143) by zedfour, 2026-10-28 |
+| World of Tanks EU | 🔍 Being looked at | 2.0.7 |  |  |  | Closed before showing anything. First capture: frames_put=0, shown=0, audio=0. | [#221](https://github.com/bornaradusin/PC5/issues/221) by gamingpc614-cpu, 2026-10-31 |
 | Wrap House Simulator | ✅ Works perfectly | 1.4.9 |  | DualSense |  | Wrap House Simulator fonctionne parfaitement sur PS5 jailbreakée ! 🎮 Le jeu se lance sans problème, tourne de manière fluide et fonctionne comme prévu. Aucun bug, aucun crash ni ralentissement constaté. Une expérience de jeu impeccable sur PS5 ! | [#158](https://github.com/bornaradusin/PC5/discussions/158) by manoesabourin488-ui, 2026-10-29 |
 | Yu-Gi-Oh Forbidden Memories Recompiled | 🔧 Fix out, needs testing | 1.9.8 |  |  |  | Closes before showing anything | [#163](https://github.com/bornaradusin/PC5/issues/163) by cucurus123, 2026-10-29 |
 
