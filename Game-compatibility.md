@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 76, 🟡 Playable with issues 10, 🔧 Fix out, needs testing 11, 🔍 Being looked at 4, 🧪 Needs testing 1, 🏪 Copy needs its store's app 1, ❌ Unresolved: doesn't run 5.
+✅ Works perfectly 76, 🟡 Playable with issues 10, 🔧 Fix out, needs testing 11, 🔍 Being looked at 5, 🧪 Needs testing 1, 🏪 Copy needs its store's app 1, ❌ Unresolved: doesn't run 5.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Breath of Fire IV | ✅ Works perfectly | 1.6.6 |  | None |  |  | [#75](https://github.com/bornaradusin/PC5/discussions/75) by Theuniquejimmy, 2026-10-26 |
 | Brian Lara International Cricket 2007 | ❌ Unresolved: doesn't run |  |  |  |  | The game starts HardwareSetup.exe as a second program, which the console can't start. | [#96](https://github.com/bornaradusin/PC5/issues/96) by jass4l, 2026-10-27 |
 | Broken Sword 3: The Sleeping Dragon | ✅ Works perfectly | 1.6.0 | GOG | DualSense | Just had to map the controls for the Dualsense. | 1920x1080, Max settings, Native 60fps. Save/load working, sound works. | [#128](https://github.com/bornaradusin/PC5/discussions/128) by ReganW0lf, 2026-10-28 |
+| Call of Duty - Modern Warfare 4 (2026) | 🔍 Being looked at | 2.0.4 |  |  |  | Closes before showing anything | [#197](https://github.com/bornaradusin/PC5/issues/197) by MNGPLAYS, 2026-10-31 |
 | Call of Juarez Gunslinger | ✅ Works perfectly | 2.0.2 |  |  | △ › Graphics › Graphics API: DXVK. | Install it on the console: played from a USB drive it crashed (PC5 2.0.2). | [#115](https://github.com/bornaradusin/PC5/issues/115) by youss17x, 2026-10-28 |
 | Castlevania Lords of the Shadow - Ultimate Edition | ✅ Works perfectly | 1.8.0 | Steam, (unknown version) | None | Settings default |  | [#124](https://github.com/bornaradusin/PC5/discussions/124) by Alucard-92, 2026-10-28 |
 | CLAW-1.4.5.4 | ✅ Works perfectly | 1.8.8 |  |  |  | Works from PC5 1.8.8. | [#94](https://github.com/bornaradusin/PC5/issues/94) by Xmattta, 2026-10-26 |
