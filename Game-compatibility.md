@@ -34,7 +34,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Diablo + Hellfire | ✅ Works perfectly | 1.6.0 | GOG 1.09 Hellfire v4 | Mouse & Keyboard |  | 1920x1080, native 60fps | [#129](https://github.com/bornaradusin/PC5/discussions/129) by ReganW0lf, 2026-10-28 |
 | Door Kickers 2 | ✅ Works perfectly | 1.6.0 |  | Keyboard & mouse |  | Works perfectly, haven't noticed any issues | [#49](https://github.com/bornaradusin/PC5/discussions/49) by karlik-marx, 2026-10-25 |
 | Dragon Age: Origins | 🔍 Being looked at | 2.0.1 |  |  |  | Stops with an error | [#191](https://github.com/bornaradusin/PC5/issues/191) by ReganW0lf, 2026-10-31 |
-| DRAGON BALL FIGHTER Z | 🔍 Being looked at |  |  |  |  | Closes before showing anything | [#188](https://github.com/bornaradusin/PC5/issues/188) by perry2323, 2026-10-31 |
+| DRAGON BALL FIGHTER Z | 🔍 Being looked at |  |  |  |  | Closes after showing goku screen startup | [#188](https://github.com/bornaradusin/PC5/issues/188) by perry2323, 2026-10-31 |
 | dragon ball sparking zero | ✅ Works perfectly | 10.00 | Update v04.09.2026 | None | active pc5 option cpu sharing On for prevent Random Freezes that's all, The game runs Perfect! |  | [#189](https://github.com/bornaradusin/PC5/discussions/189) by perry2323, 2026-10-31 |
 | Elementallis | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#25](https://github.com/bornaradusin/PC5/discussions/25) by Theuniquejimmy, 2026-10-25 |
 | Enshrouded | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#30](https://github.com/bornaradusin/PC5/discussions/30) by Theuniquejimmy, 2026-10-25 |
