@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 86, 🟡 Playable with issues 10, 🔧 Fix out, needs testing 8, 🔍 Being looked at 3, 🧪 Needs testing 1, 🏪 Copy needs its store's app 2, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 87, 🟡 Playable with issues 10, 🔧 Fix out, needs testing 8, 🔍 Being looked at 3, 🧪 Needs testing 1, 🏪 Copy needs its store's app 2, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -67,6 +67,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Megabonk | ✅ Works perfectly | 1.4 | 1.0.69 | Xbox controller |  |  | [#27](https://github.com/bornaradusin/PC5/discussions/27) by Saturianin, 2026-10-25 |
 | Mega Man Regenesis | ✅ Works perfectly | 1.0 | 1.0.5 | DualSense |  |  | [#80](https://github.com/bornaradusin/PC5/discussions/80) by jei987, 2026-10-26 |
 | Mega Man X Regenesis | ✅ Works perfectly | 2.0.3 |  |  |  | Works from PC5 2.0.3, which fixed Godot's OpenGL window. | [#142](https://github.com/bornaradusin/PC5/issues/142) by eVenom, 2026-10-28 |
+| Mina the hollower | ✅ Works perfectly | 2.0.5 |  | DualSense |  |  | [#209](https://github.com/bornaradusin/PC5/discussions/209) by cerci123, 2026-10-31 |
 | Mina the hollower v1.06 | ✅ Works perfectly | 2.0.6 |  |  |  |  | [#200](https://github.com/bornaradusin/PC5/issues/200) by cerci123, 2026-10-31 |
 | Motor slice | ✅ Works perfectly | 1.6.5 |  | Xbox controller | Não mexi em nada só abri e joguei perfeitamente |  | [#63](https://github.com/bornaradusin/PC5/discussions/63) by TORNADONINJA2215, 2026-10-26 |
 | Necesse | 🔍 Being looked at | 1.8.7 |  |  |  | Starts, but isn't playable | [#149](https://github.com/bornaradusin/PC5/issues/149) by Theuniquejimmy, 2026-10-28 |
