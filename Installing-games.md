@@ -1,4 +1,4 @@
-PC5 installs games from a USB drive. You put each game's installed folder on the drive, choose it in PC5, and PC5 copies it to the console once, checks the copy against the drive and adds the game to your library. You can install one game at a time or several in a row, [play a game from its USB drive](#playing-a-game-from-its-usb-drive) without copying it, or [put a game in PC5's INSTALL folder](#the-install-folder) over FTP. This page also covers choosing the right program for a game, updating a game and uninstalling games.
+PC5 installs games from a USB drive. You put each game's installed folder on the drive, choose it in PC5, and PC5 copies it to the console once, checks the copy against the drive and adds the game to your library. You can install one game at a time or several in a row, [install a game on a USB drive](#installing-a-game-on-a-usb-drive) to play it from there, or [put a game in PC5's INSTALL folder](#the-install-folder) over FTP or from the [web page](Web-page). This page also covers choosing the right program for a game, updating a game and uninstalling games.
 
 ## Preparing the USB drive
 
@@ -30,14 +30,14 @@ Good to know:
 - A `steam_appid.txt` at the top of the folder (many Steam games have one) helps PC5 find the right cover.
 - You can put a `cover.jpg`, `cover.jpeg` or `cover.png` at the top of the folder to use your own cover. See [Covers](Covers).
 - You can put a `launch.txt` beside the game's `.exe` to give it launch options. It is copied with the game. See [Launch options](Launch-options).
-- PC5 never writes to the USB drive (a game that [plays from it](#playing-a-game-from-its-usb-drive) may write its own files there).
+- PC5 writes to a USB drive only in its `PC5` folder: the games you [install on the drive](#installing-a-game-on-a-usb-drive), and its `PC5/INSTALL` folder.
 
 ## Installing one game
 
 1. In the library, press **Options** to open Settings, and choose **Game maintenance › Install games from USB**.
 2. PC5 lists the game folders it found on every USB drive plugged in. Choose one and press **✕**.
 3. PC5 reads the folder, finds its program and looks for its cover. The review screen opens.
-4. Check the review screen, then press **✕** to install.
+4. Check the review screen, then press **✕** to install. With a USB drive plugged in, PC5 asks where the game goes: **Console** (chosen first) or **USB drive**. See [Installing a game on a USB drive](#installing-a-game-on-a-usb-drive).
 
 ![The list of game folders on the USB drive](images/install-usb-folders.png)
 *Install games from USB: the game folders PC5 found. Two are ticked for installing in a row.*
@@ -65,7 +65,6 @@ The review screen shows what PC5 is about to do:
 | Button | On the review screen |
 | --- | --- |
 | ✕ | Install (in a list of several games: Done) |
-| △ | Play from USB: see [Playing a game from its USB drive](#playing-a-game-from-its-usb-drive) |
 | L1 / R1 | Show the other covers PC5 found. See [Covers](Covers). |
 | □ | Choose another program, when the folder has more than one |
 | ○ | Back to the folder list |
@@ -108,29 +107,31 @@ If you uninstalled the game before and kept its saves, PC5 asks whether to put t
 
 PC5 needs the game's size plus about 1.5 GB of free space before it starts copying.
 
-## Playing a game from its USB drive
+## Installing a game on a USB drive
 
-A game can also play straight from its USB drive, without being copied to the console. This suits big games, or trying a game before you install it.
+With a USB drive plugged in, PC5 asks where each game goes when you install it (one game, or the ticked ones together):
 
-1. In **Install games from USB**, choose the game and press **✕** (one game, not ticked ones). Its review screen opens.
-2. Press **△ Play from USB** instead of **✕ Install**.
-3. PC5 sets up only the game's Windows on the console (its saves, settings and shader cache) and copies none of its files. The game appears in the library like any other.
+- **Console**: copied to the console, as always. The drive isn't needed to play.
+- **USB drive**: copied into the drive's `PC5` folder (`PC5/<game>`), checked, and played from there. Only the game's Windows (its saves, settings and shader cache) is on the console.
+
+![Where the game goes: the console or the USB drive](images/install-where.png)
 
 Good to know:
 
-- It is for USB drives (exFAT), not a drive the PS5 formatted as extended storage.
-- It needs a fast USB port. PC5 times a short read first: a drive in a USB 2.0 port (the front USB-A port on the original PS5) is too slow to play from, and PC5 says so. Plug it into a port on the back, or the front USB-C port. Installing from a slow port still works.
-- Games in PC5's INSTALL folder are always installed: Play from USB isn't offered for them.
+- PC5 offers the drive the game is on, or else the one with the most free space. It is for USB drives (exFAT), not a drive the PS5 formatted as extended storage.
+- It needs a fast USB port. When the game is on that drive already, PC5 times a short read first: a drive in a USB 2.0 port (the front USB-A port on the original PS5) is too slow to play from, and PC5 says so. Plug it into a port on the back, or the front USB-C port. Installing to the console still works from any port.
 - Keep the drive plugged in to play. It can be in any USB port. With it unplugged, PC5 asks you to plug it in instead of starting the game.
 - Loading is as fast as the drive is: a USB hard drive is slower than the console.
-- The game can write to its own folder on the drive (some keep their saves or settings there).
 - **△ › Manage › Game files** opens the game's folder on the drive.
-- To update the game, copy the newer version over its folder on the drive: **Manage › Update** isn't for these games.
-- Uninstalling deletes only what is on the console. The game's folder on the drive stays as it is.
+- To update the game, copy the newer version over its folder on the drive (`PC5/<game>`): **Manage › Update** isn't for these games.
+- Uninstalling deletes the game's folder on the drive too, and its Windows on the console (unless you keep its saves).
+- Games set to play from a USB drive with an earlier PC5 keep working as they were.
 
 ## The INSTALL folder
 
-PC5's own folder has a folder called **INSTALL** (for example `/data/homebrew/PPSA11018/INSTALL`). PC5 makes it the first time it opens. It is for sending games to the console without a USB drive, over FTP or with the [file manager](File-manager).
+PC5's own folder has a folder called **INSTALL** (for example `/data/homebrew/PPSA11018/INSTALL`). PC5 makes it the first time it opens. It is for sending games to the console without a USB drive, over FTP, from PC5's [web page](Web-page) or with the [file manager](File-manager).
+
+Each USB drive has one too: **`PC5/INSTALL`** on the drive. PC5 makes it when the drive is plugged in. A game you put there is offered in the same way, when PC5 opens or when you plug the drive in while the library shows. Installing it on that same drive **moves** it into `PC5/<game>` at once; installing it to the console copies it, then deletes it from `PC5/INSTALL`.
 
 1. Copy a game's installed folder into `INSTALL`, as you would onto a USB drive: one folder per game, the folder named like the game.
 2. Open PC5. It finds the game and asks: "1 game is waiting in …/INSTALL. Install it now?"
@@ -147,8 +148,8 @@ The INSTALL folder and what is in it stay when PC5 updates. **Install games from
 
 PC5 has an FTP server of its own for the INSTALL folder, so you can send games from a PC with an FTP app such as [FileZilla](https://filezilla-project.org/), without knowing the folder's path.
 
-1. In PC5, turn on **Settings › Game maintenance › FTP server**. The row shows the address, for example `ftp://192.168.1.20:2125`.
-2. On the PC, connect to that address (in FileZilla: **Host** `192.168.1.20`, **Port** `2125`, no user name or password).
+1. In PC5, turn on **Settings › Network › FTP server**. The row shows the address, for example `ftp://192.168.1.20:2125`.
+2. On the PC, connect to that address (in FileZilla: **Host** `192.168.1.20`, **Port** `2125`, and the username and password set in **Settings › Network**, or none when none is set).
 3. Drag the game's installed folder into it, as you would onto a USB drive.
 4. When the transfer is done, PC5 asks to install the game, as when it opens.
 
@@ -156,7 +157,11 @@ Good to know:
 
 - The server shows only the INSTALL folder, nothing else on the console. It runs while PC5 is open: leaving PC5 stops a transfer, and FileZilla can resume it once PC5 is open again.
 - It uses port 2125, so it doesn't clash with the FTP server of your jailbreak (often 2121 or 1337), which keeps working as before.
-- It is plain FTP with no password: use it on your home network only.
+- It is plain FTP: with no username or password set in **Settings › Network**, anyone on your network can use it, and even with them nothing is encrypted. Use it on your home network only.
+
+### Sending games from the web page
+
+With **Settings › Network › Web page** on, open the address it shows (for example `http://192.168.1.20:8125`) in a browser on a PC, and choose **Choose a folder** under **Send a game**. The game's folder goes to the INSTALL folder, and PC5 asks to install it, as after FTP. See [Web page](Web-page).
 
 ## Choosing the right program
 
@@ -258,11 +263,15 @@ A game that carries Microsoft's Visual C++ runtimes, Direct3D shader compilers (
 
 Games' videos and compressed sound (Media Foundation, DirectShow, Windows Media and DMOs) are decoded with FFmpeg: H.264, WMV and VC-1, MPEG-1 and 2, AAC, WMA, MP3 and others.
 
+A game that carries NVIDIA's PhysX System Software (in `_CommonRedist`, `Redist`, `PhysX` or a similar folder, as a Windows Installer package or NVIDIA's setup program) gets it installed into its Windows the first time it starts: "Installing PhysX for it, once" shows while it does. PC5 installs the package itself, as Windows Installer would: its files, its registry values and its folder in PATH. Other Windows Installer packages in those folders are installed the same way, but for Visual C++, DirectX, .NET and XNA, which Wine already has. Each package is installed once; the game's `pc5/redist.txt` lists them.
+
+A game made for Steam gets a Steam emulator in place of Steam's library: see [Games made for Steam](Playing-games#games-made-for-steam).
+
 A game whose own launcher starts the game (another program in the game's folder) runs: the console can't run two programs at once, so when the launcher starts the game, the launcher closes and PC5 starts the game in its place, with what the launcher gave it, as 32-bit or 64-bit and with the graphics the game's own program needs, whatever the launcher's are. Each start goes through the launcher again; **△ › Change program** starts the game directly instead. Programs whose names say they are helpers (crash reporters, installers, updaters, settings tools) aren't started this way: a game that starts its own settings tool each time it opens (Far Cry) goes on to the game.
 
 What won't run:
 
-- Games that need Steam, Epic, EA or Ubisoft's launcher running.
+- Games that need Epic, EA or Ubisoft's launcher running, or Steam itself: a program wrapped in Steam's DRM (SteamStub). A game that only uses Steam's library runs with the [Steam emulator](Playing-games#games-made-for-steam).
 - Games with online DRM or anti-cheat.
 - .NET programs that mix .NET and C++ (C++/CLI), and some WPF programs. Other .NET games run with Wine Mono.
 - Programs that aren't Windows programs.

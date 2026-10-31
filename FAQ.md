@@ -6,7 +6,7 @@ Short answers to questions people often ask about PC5, with links to the pages t
 No. PC5 contains no games and downloads none. You install the games you own, from a USB drive.
 
 **Which games run?**
-Whether a game runs is only known by trying it. PC5 makes no promise about any game. Games that need Steam, Epic, EA or Ubisoft's launcher running, online DRM or anti-cheat don't run. See [What runs and what doesn't](Installing-games#what-runs-and-what-doesnt).
+Whether a game runs is only known by trying it. PC5 makes no promise about any game. Games that need Epic, EA or Ubisoft's launcher running, Steam's DRM (SteamStub), online DRM or anti-cheat don't run; a game that only uses Steam's library gets a [Steam emulator](Playing-games#games-made-for-steam). See [What runs and what doesn't](Installing-games#what-runs-and-what-doesnt).
 
 **Is there a list of games that work?**
 Yes: the [Game compatibility list](Game-compatibility). A game that runs comes from a player's report in Discussions: to add one, open [the report form](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility), fill it in and post it, and the game appears in the list within a minute or two. A game that doesn't run comes from its [issue](https://github.com/bornaradusin/PC5/issues): being looked at while it is open, then working perfectly once it is closed as completed, unresolved (it doesn't run) once it is closed as not planned, or needing testing when its reporter didn't answer for two days.
@@ -15,7 +15,10 @@ Yes: the [Game compatibility list](Game-compatibility). A game that runs comes f
 No. PC5 itself only goes online to find covers and to check for a newer version. Without internet, games get a cover made from their icon, or [your own picture](Covers#using-your-own-cover).
 
 **Do I need a Steam, GOG or other account?**
-No. Covers come from public sources with no account and no key, and PC5 doesn't run any store's launcher.
+No. Covers come from public sources with no account and no key, and PC5 doesn't run any store's launcher. A game made for Steam plays offline with a [Steam emulator](Playing-games#games-made-for-steam) in place of Steam.
+
+**A game says PhysX is missing. What do I do?**
+Nothing, usually: if the game carries NVIDIA's PhysX System Software (in `_CommonRedist`, `Redist` or `PhysX`), PC5 installs it the first time the game starts. If the game doesn't carry it, put NVIDIA's PhysX System Software installer (`PhysX_*_SystemSoftware.exe` or `.msi`) in a `Redist` folder in the game's folder (with the [File manager](File-manager)), and start the game again. If that doesn't work either, copy the PhysX folders from a Windows PC that has PhysX installed: `C:\Program Files (x86)\NVIDIA Corporation\PhysX` (its `Engine` and `Common` folders) to the same place in the game's Windows, `/data/prospero-win/prefixes/<game>/drive_c/Program Files (x86)/NVIDIA Corporation/PhysX`. PC5 registers them as PhysX's installer would the next time the game starts.
 
 **How many games can PC5 hold?**
 Up to 128, as long as the console has the space.
@@ -26,10 +29,10 @@ It is PC5's title ID: the name of the app's folder and of the release's zip file
 ## Installing
 
 **Can I install from the console's own storage or the network?**
-From USB drives formatted as exFAT, and from PC5's INSTALL folder, which you can fill over FTP or with the file manager. See [The INSTALL folder](Installing-games#the-install-folder).
+From USB drives formatted as exFAT, and from PC5's INSTALL folder, which you can fill over FTP, from the [web page](Web-page) or with the file manager. See [The INSTALL folder](Installing-games#the-install-folder).
 
 **Do I need to keep the USB drive plugged in to play?**
-Not for an installed game: PC5 copies each game to the console, and the USB drive is only read while installing. A game you chose to [play from USB](Installing-games#playing-a-game-from-its-usb-drive) needs its drive plugged in.
+Not for a game installed on the console: PC5 copies it there, and the USB drive is only read while installing. A game you [installed on a USB drive](Installing-games#installing-a-game-on-a-usb-drive) plays from the drive, so keep that one plugged in.
 
 **Can I install a game's installer (setup.exe)?**
 No. Install the game on a PC first, then copy the installed folder to the USB drive.
