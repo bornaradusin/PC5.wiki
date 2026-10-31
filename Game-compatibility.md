@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 73, 🟡 Playable with issues 10, 🔧 Fix out, needs testing 11, 🔍 Being looked at 6, 🧪 Needs testing 1, 🏪 Copy needs its store's app 1, ❌ Unresolved: doesn't run 5.
+✅ Works perfectly 74, 🟡 Playable with issues 10, 🔧 Fix out, needs testing 10, 🔍 Being looked at 6, 🧪 Needs testing 1, 🏪 Copy needs its store's app 1, ❌ Unresolved: doesn't run 5.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -71,7 +71,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | over the hill | ✅ Works perfectly | 1.8 |  | DualSense |  |  | [#133](https://github.com/bornaradusin/PC5/discussions/133) by play2free, 2026-10-28; earlier [#31](https://github.com/bornaradusin/PC5/discussions/31) |
 | PinballFX | 🔧 Fix out, needs testing | 2.0.2 |  |  |  | Stops with an error | [#186](https://github.com/bornaradusin/PC5/issues/186) by PsiFactors, 2026-10-30 |
 | Pixel Cup Soccer - Ultimate Edition | ✅ Works perfectly | 1.8.5 | Steam | Xbox controller |  |  | [#112](https://github.com/bornaradusin/PC5/discussions/112) by JKeyRandom, 2026-10-27 |
-| Postal 2 | 🔧 Fix out, needs testing | 2.0.0 |  |  |  | Stops with an error | [#184](https://github.com/bornaradusin/PC5/issues/184) by karlik-marx, 2026-10-30 |
+| Postal 2 | ✅ Works perfectly | 2.0.3 |  |  |  |  | [#184](https://github.com/bornaradusin/PC5/issues/184) by karlik-marx, 2026-10-30 |
 | Prince of Persia: The Forgotten Sands | ✅ Works perfectly | 1.8.0 | 1.00 | Xbox controller |  | I tested Prince of Persia: The Forgotten Sands on PC5 and the game works exceptionally well. * Status: 100% Working * Performance: Excellent * Stability: Excellent * Graphics: No issues * Controller: Works correctly * Crashes: None during my testing * Overall experience: Excellent The game runs extremely smoothly and has been very stable throughout my testing. I have not encountered any performance, graphical, or gameplay issues. Prince of Persia: The Forgotten Sands is fully playable and works at 100% in my testing on PC5. Thank you for the excellent work on PC5 and for improving compatibility with older PC games! | [#92](https://github.com/bornaradusin/PC5/discussions/92) by youss17x, 2026-10-26 |
 | Prince of Persia the sands of time | ✅ Works perfectly | 1.87 | GOG | Keyboard & mouse | Must change program to gpp.exe to run it |  | [#134](https://github.com/bornaradusin/PC5/discussions/134) by franko33-png, 2026-10-28 |
 | Prison Break: The Conspiracy | 🔍 Being looked at | 1.7.0 |  |  |  | stopped with an error | [#84](https://github.com/bornaradusin/PC5/issues/84) by youss17x, 2026-10-26 |
