@@ -93,7 +93,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Sephiria | ✅ Works perfectly | 1.8.5 |  | None | Xbox controller. |  | [#105](https://github.com/bornaradusin/PC5/discussions/105) by Theuniquejimmy, 2026-10-27 |
 | Shattered Pixel Dungeon | ✅ Works perfectly | 1.8.0 |  |  |  |  | [#93](https://github.com/bornaradusin/PC5/issues/93) by Theuniquejimmy, 2026-10-26 |
 | Sons of the Forest | ✅ Works perfectly | 1.9.1 |  |  |  |  | [#139](https://github.com/bornaradusin/PC5/issues/139) by marto2183, 2026-10-28 |
-| SP Football Life 2027 | 🔍 Being looked at | 1.0 |  |  |  | Closes before showing anything | [#192](https://github.com/bornaradusin/PC5/issues/192) by lizanjadh, 2026-10-31 |
+| SP Football Life 2027 | 🔍 Being looked at | 2.0.3 |  |  |  | Closes before showing anything | [#192](https://github.com/bornaradusin/PC5/issues/192) by lizanjadh, 2026-10-31 |
 | Spin Rhythm XD | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#34](https://github.com/bornaradusin/PC5/discussions/34) by Theuniquejimmy, 2026-10-25 |
 | Splinter Cell Blacklist | ✅ Works perfectly | 1.8.7 | v1.03 | Xbox controller |  | Test Results * Status: 100% Working * Graphics: Maximum settings * FPS: Stable 60 FPS * Performance: Excellent * Stability: Very high * Gameplay: No issues encountered * Crashes: None | [#118](https://github.com/bornaradusin/PC5/discussions/118) by youss17x, 2026-10-28 |
 | SPRAWL Zero | ✅ Works perfectly | 1.6.5 | v 02 / Build 25787069 | Xbox controller |  |  | [#69](https://github.com/bornaradusin/PC5/discussions/69) by Saturianin, 2026-10-26 |
