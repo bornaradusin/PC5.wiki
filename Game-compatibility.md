@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 88, 🟡 Playable with issues 10, 🔧 Fix out, needs testing 6, 🔍 Being looked at 4, 🧪 Needs testing 1, 🏪 Copy needs its store's app 2, ❌ Unresolved: doesn't run 7.
+✅ Works perfectly 88, 🟡 Playable with issues 10, 🔧 Fix out, needs testing 6, 🔍 Being looked at 3, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, ❌ Unresolved: doesn't run 7.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -103,7 +103,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Spin Rhythm XD | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#34](https://github.com/bornaradusin/PC5/discussions/34) by Theuniquejimmy, 2026-10-25 |
 | Splinter Cell Blacklist | ✅ Works perfectly | 1.8.7 | v1.03 | Xbox controller |  | Test Results * Status: 100% Working * Graphics: Maximum settings * FPS: Stable 60 FPS * Performance: Excellent * Stability: Very high * Gameplay: No issues encountered * Crashes: None | [#118](https://github.com/bornaradusin/PC5/discussions/118) by youss17x, 2026-10-28 |
 | SPRAWL Zero | ✅ Works perfectly | 1.6.5 | v 02 / Build 25787069 | Xbox controller |  |  | [#69](https://github.com/bornaradusin/PC5/discussions/69) by Saturianin, 2026-10-26 |
-| State Of Decay 2 | 🔍 Being looked at | 2.0.5 |  |  |  | nothing went wrong that PC5 could see | [#210](https://github.com/bornaradusin/PC5/issues/210) by Matatu111, 2026-10-31 |
+| State Of Decay 2 | 🏪 Copy needs its store's app | 2.0.5 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#210](https://github.com/bornaradusin/PC5/issues/210) by Matatu111, 2026-10-31 |
 | Stellar Blade | 🔍 Being looked at | 2.0.0 |  |  |  | stopped with an error | [#177](https://github.com/bornaradusin/PC5/issues/177) by scscsc6660-eng, 2026-10-30 |
 | StepMania | ✅ Works perfectly | 2.0.2 | 5.0.12 | Xbox controller |  | Use a keyboard for controller mapping. | [#183](https://github.com/bornaradusin/PC5/discussions/183) by ApoQCL, 2026-10-30 |
 | Street Fighter X Mega Man | 🟡 Playable with issues | 1.9.2 | Capcom.com v2 | Keyboard & mouse | Change the mapping of the keyboard keys to match the controller Up=W Down=S Left=A Right=D Shoot=K Jump=L WeaponChangeL=O WeaponChangeR=I | Game runs smoothly but the music and sound play at the same time (intro music at the same time as stage music at the same time as boss music) | [#144](https://github.com/bornaradusin/PC5/discussions/144) by eVenom, 2026-10-28 |
