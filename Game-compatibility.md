@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 75, 🟡 Playable with issues 9, 🔍 Being looked at 14, 🧪 Needs testing 1, 🏪 This copy needs Steam 1, ❌ Unresolved: doesn't run 5.
+✅ Works perfectly 75, 🟡 Playable with issues 9, 🔍 Being looked at 15, 🧪 Needs testing 1, 🏪 This copy needs Steam 1, ❌ Unresolved: doesn't run 5.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -33,6 +33,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Diablo 1 HD Mod (Belzebub) | ✅ Works perfectly | 1.6.0 | GOG 1.045 | Keyboard & mouse |  | 1920x1080, native 60fps | [#130](https://github.com/bornaradusin/PC5/discussions/130) by ReganW0lf, 2026-10-28 |
 | Diablo + Hellfire | ✅ Works perfectly | 1.6.0 | GOG 1.09 Hellfire v4 | Mouse & Keyboard |  | 1920x1080, native 60fps | [#129](https://github.com/bornaradusin/PC5/discussions/129) by ReganW0lf, 2026-10-28 |
 | Door Kickers 2 | ✅ Works perfectly | 1.6.0 |  | Keyboard & mouse |  | Works perfectly, haven't noticed any issues | [#49](https://github.com/bornaradusin/PC5/discussions/49) by karlik-marx, 2026-10-25 |
+| DRAGON BALL FIGHTER Z | 🔍 Being looked at |  |  |  |  | Closes before showing anything | [#188](https://github.com/bornaradusin/PC5/issues/188) by perry2323, 2026-10-31 |
 | Elementallis | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#25](https://github.com/bornaradusin/PC5/discussions/25) by Theuniquejimmy, 2026-10-25 |
 | Enshrouded | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#30](https://github.com/bornaradusin/PC5/discussions/30) by Theuniquejimmy, 2026-10-25 |
 | Fallout | ✅ Works perfectly |  |  |  |  |  | [#95](https://github.com/bornaradusin/PC5/issues/95) by ReganW0lf, 2026-10-27 |
