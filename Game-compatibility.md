@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 73, 🟡 Playable with issues 9, 🔍 Being looked at 14, 🧪 Needs testing 1, 🏪 This copy needs Steam 0, ❌ Unresolved: doesn't run 9.
+✅ Works perfectly 73, 🟡 Playable with issues 9, 🔍 Being looked at 16, 🧪 Needs testing 1, 🏪 This copy needs Steam 1, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Diablo + Hellfire | ✅ Works perfectly | 1.6.0 | GOG 1.09 Hellfire v4 | Mouse & Keyboard |  | 1920x1080, native 60fps | [#129](https://github.com/bornaradusin/PC5/discussions/129) by ReganW0lf, 2026-10-28 |
 | Door Kickers 2 | ✅ Works perfectly | 1.6.0 |  | Keyboard & mouse |  | Works perfectly, haven't noticed any issues | [#49](https://github.com/bornaradusin/PC5/discussions/49) by karlik-marx, 2026-10-25 |
 | Dragon Age: Origins | 🔍 Being looked at | 2.0.1 |  |  |  | Stops with an error | [#191](https://github.com/bornaradusin/PC5/issues/191) by ReganW0lf, 2026-10-31 |
-| DRAGON BALL FIGHTER Z | 🔍 Being looked at |  |  |  |  | Closes after showing goku screen startup | [#188](https://github.com/bornaradusin/PC5/issues/188) by perry2323, 2026-10-31 |
+| DRAGON BALL FIGHTER Z | 🏪 This copy needs Steam |  |  |  |  | This copy needs Steam (or another store's client) running, which PC5 can't do: a copy that runs without it may run. | [#188](https://github.com/bornaradusin/PC5/issues/188) by perry2323, 2026-10-31 |
 | dragon ball sparking zero | ✅ Works perfectly |  | Update v04.09.2026 | None | active pc5 option cpu sharing On for prevent Random Freezes that's all, The game runs Perfect! |  | [#189](https://github.com/bornaradusin/PC5/discussions/189) by perry2323, 2026-10-31 |
 | Elementallis | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#25](https://github.com/bornaradusin/PC5/discussions/25) by Theuniquejimmy, 2026-10-25 |
 | Enshrouded | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#30](https://github.com/bornaradusin/PC5/discussions/30) by Theuniquejimmy, 2026-10-25 |
@@ -56,7 +56,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Last Epoch | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Takes awhile to install since thousands of small files but it's not stuck. | [#151](https://github.com/bornaradusin/PC5/discussions/151) by Theuniquejimmy, 2026-10-28 |
 | Lego LOTR | 🔍 Being looked at | 1.9.8 |  |  |  | Closes before showing anything | [#175](https://github.com/bornaradusin/PC5/issues/175) by Theuniquejimmy, 2026-10-30 |
 | Lost Eidolons Veil of the Witch | ✅ Works perfectly | 1.6.2 |  | DualSense | added a launch.txt file that contained "-pcplatform steam". |  | [#66](https://github.com/bornaradusin/PC5/discussions/66) by Theuniquejimmy, 2026-10-26 |
-| Majogami | ❌ Unresolved: doesn't run | 1.8.7 |  |  |  | This copy asks Steam to start it; a copy without that check didn't start either (PC5 1.9.4). | [#114](https://github.com/bornaradusin/PC5/issues/114) by JKeyRandom, 2026-10-27 |
+| Majogami | 🔍 Being looked at | 1.8.7 |  |  |  | This copy asks Steam to start it; a copy without that check didn't start either (PC5 1.9.4). | [#114](https://github.com/bornaradusin/PC5/issues/114) by JKeyRandom, 2026-10-27 |
 | Max Payne 3 | 🟡 Playable with issues | 1.6.0 |  | Xbox controller | Mostly tried changing in-game graphics settings but to no avail | Game launches and plays without any noticeable problems. However, framerate doesn't seem to be stable. Tweaking known performance-costing settings such as MSAA, Tesselation did not help. The game drops to about 25 frames at intense scenes (e.g. nightclub shootout) but stabilizes when there are no enemies or effects and stays at 50-60 | [#45](https://github.com/bornaradusin/PC5/discussions/45) by karlik-marx, 2026-10-25 |
 | Megabonk | ✅ Works perfectly | 1.4 | 1.0.69 | Xbox controller |  |  | [#27](https://github.com/bornaradusin/PC5/discussions/27) by Saturianin, 2026-10-25 |
 | Mega Man Regenesis | ✅ Works perfectly | 1.0 | 1.0.5 | DualSense |  |  | [#80](https://github.com/bornaradusin/PC5/discussions/80) by jei987, 2026-10-26 |
@@ -108,8 +108,8 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Trinity Fusion | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#33](https://github.com/bornaradusin/PC5/discussions/33) by Theuniquejimmy, 2026-10-25 |
 | Under the Island | ✅ Works perfectly | 1.8.5 |  | DualSense |  |  | [#107](https://github.com/bornaradusin/PC5/discussions/107) by Theuniquejimmy, 2026-10-27 |
 | Warriors Orochi 3 Ultimate Definitive Edition | ✅ Works perfectly | 1.9.8 | 1.0.0.1 | Xbox controller |  |  | [#172](https://github.com/bornaradusin/PC5/discussions/172) by SuperLeiyan, 2026-10-30 |
-| WheelMates | ❌ Unresolved: doesn't run |  |  |  |  | This build checks its Steam license, which fails without Steam (SteamLicenseGate deny). | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
-| Windrose | ❌ Unresolved: doesn't run | 1.9.2 |  |  |  | Closes before showing anything | [#143](https://github.com/bornaradusin/PC5/issues/143) by zedfour, 2026-10-28 |
+| WheelMates | 🔍 Being looked at |  |  |  |  | This build checks its Steam license, which fails without Steam (SteamLicenseGate deny). | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
+| Windrose | 🔍 Being looked at | 1.9.2 |  |  |  | Closes before showing anything | [#143](https://github.com/bornaradusin/PC5/issues/143) by zedfour, 2026-10-28 |
 | Wrap House Simulator | ✅ Works perfectly | 1.4.9 |  | DualSense |  | Wrap House Simulator fonctionne parfaitement sur PS5 jailbreakée ! 🎮 Le jeu se lance sans problème, tourne de manière fluide et fonctionne comme prévu. Aucun bug, aucun crash ni ralentissement constaté. Une expérience de jeu impeccable sur PS5 ! | [#158](https://github.com/bornaradusin/PC5/discussions/158) by manoesabourin488-ui, 2026-10-29 |
 | Yu-Gi-Oh Forbidden Memories Recompiled | 🔍 Being looked at | 1.9.8 |  |  |  | Closes before showing anything | [#163](https://github.com/bornaradusin/PC5/issues/163) by cucurus123, 2026-10-29 |
 
