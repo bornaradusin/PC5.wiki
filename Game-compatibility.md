@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 90, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 5, 🧪 Needs testing 2, 🏪 Copy needs its store's app 3, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 90, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 6, 🧪 Needs testing 2, 🏪 Copy needs its store's app 3, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -88,6 +88,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Prince of Persia the sands of time | ✅ Works perfectly | 1.87 | GOG | Keyboard & mouse | Must change program to gpp.exe to run it |  | [#134](https://github.com/bornaradusin/PC5/discussions/134) by franko33-png, 2026-10-28 |
 | Prison Break: The Conspiracy | ✅ Works perfectly | 2.0.5 |  |  |  |  | [#84](https://github.com/bornaradusin/PC5/issues/84) by youss17x, 2026-10-26 |
 | Project I.G.I : I’m Going In | 🟡 Playable with issues | 1.9.5 | v1.0 | Keyboard & mouse | going into the game’s Manage menu, selecting Change Program, opening dgVoodooCpl.exe, going to the DirectX tab, enabling Disable and passthrough to real DirectX, clicking Apply then OK, then returning to Manage, choosing Change Program again, selecting IGI.exe, clicking OK, and launching the game successfully | Performance was around 15 FPS in the main menu, fluctuating between 15 and 30 FPS during gameplay without Frame Generation, and reaching around 60 FPS with some drops to 47 to 50 when Frame Generation was enabled. The game is very old, which may be one reason for the low performance. It’s probably not the fault of PC5 itself, but rather compatibility limitations with the game and the software. Hopefully future PC5 updates will bring compatibility fixes that let the game run smoothly with excellent performance. | [#155](https://github.com/bornaradusin/PC5/discussions/155) by youss17x, 2026-10-29 |
+| Project Wingman | 🔍 Being looked at | 2.0.7 |  |  |  | Freezes, or has to be closed | [#224](https://github.com/bornaradusin/PC5/issues/224) by SwizzBeatz, 2026-10-31 |
 | Pumpkin Panic | ✅ Works perfectly | 1.8.6 | itch.io | DualSense |  |  | [#109](https://github.com/bornaradusin/PC5/discussions/109) by syedshaazam6-dev, 2026-10-27 |
 | Quantum Break | ✅ Works perfectly | 2.0.2 |  |  | △ › Manage › Change program: SmartSteamLoader.exe. | Starts with SmartSteamLoader.exe, or after copying the files from the game's dx11 folder over its own. | [#167](https://github.com/bornaradusin/PC5/issues/167) by youss17x, 2026-10-29 |
 | Red dead redemption | ✅ Works perfectly |  |  | Xbox controller |  |  | [#196](https://github.com/bornaradusin/PC5/discussions/196) by abdelalidzbmch-crypto, 2026-10-31 |
