@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 76, 🟡 Playable with issues 10, 🔧 Fix out, needs testing 11, 🔍 Being looked at 5, 🧪 Needs testing 1, 🏪 Copy needs its store's app 1, ❌ Unresolved: doesn't run 5.
+✅ Works perfectly 77, 🟡 Playable with issues 10, 🔧 Fix out, needs testing 11, 🔍 Being looked at 5, 🧪 Needs testing 1, 🏪 Copy needs its store's app 1, ❌ Unresolved: doesn't run 5.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17,6 +17,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | BeamNG.drive | ❌ Unresolved: doesn't run | 1.8.8 |  |  |  | Its menus are a built-in web browser (Chromium), which starts programs of its own: the console can't start a second program. | [#132](https://github.com/bornaradusin/PC5/issues/132) by ahmaaad14311130-star, 2026-10-28 |
 | The Binding of Isaac Complete Edition | ✅ Works perfectly | 1.6.6 | PLAZA | Xbox controller |  | Dualsense doesn't work. | [#73](https://github.com/bornaradusin/PC5/discussions/73) by Theuniquejimmy, 2026-10-26 |
 | The Binding of Isaac: Rebirth | ❌ Unresolved: doesn't run | 1.6.2 |  |  |  | This copy's OnlineFix.dll runs code from memory the PS5 doesn't let a program make runnable. | [#43](https://github.com/bornaradusin/PC5/issues/43) by Theuniquejimmy, 2026-10-25 |
+| Bloodstained: Ritual of the Night | ✅ Works perfectly | 2.0.3 |  | Xbox controller |  |  | [#198](https://github.com/bornaradusin/PC5/discussions/198) by amazps123-cpu, 2026-10-31 |
 | Bloodstrike | ❌ Unresolved: doesn't run | 1.6.5 |  |  |  | Online-only, with anti-cheat, which PC5 can't run. | [#59](https://github.com/bornaradusin/PC5/issues/59) by bornaradusin, 2026-10-26 |
 | Bloomtown | ✅ Works perfectly | 1.6.5 |  | DualSense |  |  | [#52](https://github.com/bornaradusin/PC5/discussions/52) by Theuniquejimmy, 2026-10-25 |
 | Blur | ✅ Works perfectly | 1.3.1 |  | Xbox controller |  |  | [#22](https://github.com/bornaradusin/PC5/discussions/22) by bornaradusin, 2026-10-25 |
