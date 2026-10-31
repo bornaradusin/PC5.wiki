@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 78, 🟡 Playable with issues 9, 🔍 Being looked at 16, 🧪 Needs testing 1, 🏪 This copy needs Steam 1, ❌ Unresolved: doesn't run 5.
+✅ Works perfectly 79, 🟡 Playable with issues 9, 🔍 Being looked at 15, 🧪 Needs testing 1, 🏪 This copy needs Steam 1, ❌ Unresolved: doesn't run 5.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Project I.G.I : I’m Going In | 🟡 Playable with issues | 1.9.5 | v1.0 | Keyboard & mouse | going into the game’s Manage menu, selecting Change Program, opening dgVoodooCpl.exe, going to the DirectX tab, enablin… | Performance was around 15 FPS in the main menu, fluctuating between 15 and 30 FPS during gameplay without Frame Generation, and reaching around 60 FPS with some drops to 47 to 50 when Frame Generatio… | [#155](https://github.com/bornaradusin/PC5/discussions/155) by youss17x, 2026-10-29 |
 | Pumpkin Panic | ✅ Works perfectly | 1.8.6 | itch.io | DualSense |  |  | [#109](https://github.com/bornaradusin/PC5/discussions/109) by syedshaazam6-dev, 2026-10-27 |
 | Quantum Break | ✅ Works perfectly | 2.0.2 | Steam, 1.0.126.0307 | Xbox controller |  | Quantum Break works perfectly on PC5. No issues encountered during gameplay. | [#187](https://github.com/bornaradusin/PC5/discussions/187) by youss17x, 2026-10-31 |
-| QuantumBreak.v1.0.126.0307 | 🔍 Being looked at | 1.9.8 |  |  |  | closed before showing anything | [#167](https://github.com/bornaradusin/PC5/issues/167) by youss17x, 2026-10-29 |
+| QuantumBreak.v1.0.126.0307 | ✅ Works perfectly | 1.9.8 |  |  |  |  | [#167](https://github.com/bornaradusin/PC5/issues/167) by youss17x, 2026-10-29 |
 | Replaced | ✅ Works perfectly | 1.8.0 | Steam, 1.0.1073 | None | Settings default |  | [#125](https://github.com/bornaradusin/PC5/discussions/125) by Alucard-92, 2026-10-28 |
 | requien | ❌ Unresolved: doesn't run | 1.6.5 |  |  |  | closed before showing anything | [#62](https://github.com/bornaradusin/PC5/issues/62) by TORNADONINJA2215, 2026-10-26 |
 | Resident Evil (1996) | ✅ Works perfectly | 1.9.8 | GOG v1.0 Hotfix 4 | DualSense | 1.Fixed damaged-data error by importing the complete HKCU\Software\CAPCOM\RESIDENT EVIL registry settings from a workin… | 30 FPS, DualSense working, save/load working, videos and gameplay displaying correctly. | [#174](https://github.com/bornaradusin/PC5/discussions/174) by ReganW0lf, 2026-10-30 |
