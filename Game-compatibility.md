@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 90, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 6, 🧪 Needs testing 2, 🏪 Copy needs its store's app 3, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 90, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 7, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Quantum Break | ✅ Works perfectly | 2.0.2 |  |  | △ › Manage › Change program: SmartSteamLoader.exe. | Starts with SmartSteamLoader.exe, or after copying the files from the game's dx11 folder over its own. | [#167](https://github.com/bornaradusin/PC5/issues/167) by youss17x, 2026-10-29 |
 | Red dead redemption | ✅ Works perfectly |  |  | Xbox controller |  |  | [#196](https://github.com/bornaradusin/PC5/discussions/196) by abdelalidzbmch-crypto, 2026-10-31 |
 | Replaced | ✅ Works perfectly | 1.8.0 | Steam, 1.0.1073 | None | Settings default |  | [#125](https://github.com/bornaradusin/PC5/discussions/125) by Alucard-92, 2026-10-28 |
-| requien | 🧪 Needs testing | 1.6.5 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#62](https://github.com/bornaradusin/PC5/issues/62) by TORNADONINJA2215, 2026-10-26 |
+| requien | 🔍 Being looked at | 1.6.5 |  |  |  | closed before showing anything | [#62](https://github.com/bornaradusin/PC5/issues/62) by TORNADONINJA2215, 2026-10-26 |
 | Resident Evil (1996) | ✅ Works perfectly | 1.9.8 | GOG v1.0 Hotfix 4 | DualSense | 1.Fixed damaged-data error by importing the complete HKCU\Software\CAPCOM\RESIDENT EVIL registry settings from a working Windows installation into PC5's user.reg, changing Install Path to C:\Games\Resident Evil\. 2.Added the following to user.reg to fix black vertical screen line and off-centre videos: [Software\\Wine\\AppDefaults\\ResidentEvil.exe\\DllOverrides] "ddraw"="native,builtin" | 30 FPS, DualSense working, save/load working, videos and gameplay displaying correctly. | [#174](https://github.com/bornaradusin/PC5/discussions/174) by ReganW0lf, 2026-10-30 |
 | Resident Evil 3: Nemesis (PC version SOURCENEXT) | 🔧 Fix out, needs testing | 1.9.2 |  |  |  | Starts, but isn't playable | [#162](https://github.com/bornaradusin/PC5/issues/162) by cucurus123, 2026-10-29 |
 | Riddick EFBB | 🧪 Needs testing | 1.8.0 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#91](https://github.com/bornaradusin/PC5/issues/91) by stevewilson159, 2026-10-26 |
