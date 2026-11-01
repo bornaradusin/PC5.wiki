@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 109, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 11, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
+✅ Works perfectly 110, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 11, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Bodycam | ✅ Works perfectly |  | Steam | DualSense |  |  | [#157](https://github.com/bornaradusin/PC5/discussions/157) by angelsanchez21872-afk, 2026-10-29 |
 | Breath of Fire IV | ✅ Works perfectly | 1.6.6 |  | None |  |  | [#75](https://github.com/bornaradusin/PC5/discussions/75) by Theuniquejimmy, 2026-10-26 |
 | Brian Lara International Cricket 2007 | ❌ Unresolved: doesn't run |  |  |  |  | The game starts HardwareSetup.exe as a second program, which the console can't start. | [#96](https://github.com/bornaradusin/PC5/issues/96) by jass4l, 2026-10-27 |
+| BrokenLore DONT WATCH | ✅ Works perfectly |  | TENOKE-Last Update | DualSense |  |  | [#272](https://github.com/bornaradusin/PC5/discussions/272) by rifat1616rk-create, 2026-11-01 |
 | Broken Sword 3: The Sleeping Dragon | ✅ Works perfectly | 1.6.0 | GOG | DualSense | Just had to map the controls for the Dualsense. | 1920x1080, Max settings, Native 60fps. Save/load working, sound works. | [#128](https://github.com/bornaradusin/PC5/discussions/128) by ReganW0lf, 2026-10-28 |
 | Buckshot Roulette | ✅ Works perfectly | 2.0.5 | 2.2.0 | None |  | The game works great out of the box and doesn't need anything changed. It supports Controller and Keyboard & Mouse. Multi-player doesn't work yet (similar to other games). | [#204](https://github.com/bornaradusin/PC5/discussions/204) by AmirHAskari, 2026-10-31 |
 | Call of Duty - Modern Warfare 4 (2026) | ❌ Unresolved: doesn't run | 2.0.4 |  |  |  | Closes before showing anything | [#197](https://github.com/bornaradusin/PC5/issues/197) by MNGPLAYS, 2026-10-31 |
