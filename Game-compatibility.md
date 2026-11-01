@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 95, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 7, 🔍 Being looked at 8, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
+✅ Works perfectly 96, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 7, 🔍 Being looked at 8, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -104,6 +104,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | requien | ❌ Unresolved: doesn't run | 1.6.5 |  |  |  | closed before showing anything | [#62](https://github.com/bornaradusin/PC5/issues/62) by TORNADONINJA2215, 2026-10-26 |
 | Resident Evil (1996) | ✅ Works perfectly | 1.9.8 | GOG v1.0 Hotfix 4 | DualSense | 1.Fixed damaged-data error by importing the complete HKCU\Software\CAPCOM\RESIDENT EVIL registry settings from a working Windows installation into PC5's user.reg, changing Install Path to C:\Games\Resident Evil\. 2.Added the following to user.reg to fix black vertical screen line and off-centre videos: [Software\\Wine\\AppDefaults\\ResidentEvil.exe\\DllOverrides] "ddraw"="native,builtin" | 30 FPS, DualSense working, save/load working, videos and gameplay displaying correctly. | [#174](https://github.com/bornaradusin/PC5/discussions/174) by ReganW0lf, 2026-10-30 |
 | Resident Evil 3: Nemesis (PC version SOURCENEXT) | 🔧 Fix out, needs testing | 1.9.2 |  |  |  | Starts, but isn't playable | [#162](https://github.com/bornaradusin/PC5/issues/162) by cucurus123, 2026-10-29 |
+| Retrace the Light | ✅ Works perfectly | 2.0.8 | v1.1.2755 | DualSense |  | game detechs dualsense ,60 fps https://imgup.uk/v/7ou6FwbT | [#248](https://github.com/bornaradusin/PC5/discussions/248) by volko04, 2026-11-01 |
 | Riddick EFBB | 🧪 Needs testing | 1.8.0 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#91](https://github.com/bornaradusin/PC5/issues/91) by stevewilson159, 2026-10-26 |
 | Risk of Rain 2 | ✅ Works perfectly | 1.4.0 |  | DualSense |  | Seems to work perfectly. I tried the splitscreen mod and it worked with two controllers as well | [#245](https://github.com/bornaradusin/PC5/discussions/245) by xDoughx, 2026-11-01 |
 | Sable | ✅ Works perfectly | 2.0.2 |  | DualSense |  | runs well 1080p 60 | [#208](https://github.com/bornaradusin/PC5/discussions/208) by volko04, 2026-10-31 |
