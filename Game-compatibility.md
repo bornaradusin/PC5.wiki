@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 114, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 6, 🔍 Being looked at 15, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 7.
+✅ Works perfectly 114, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 6, 🔍 Being looked at 16, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 7.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -96,6 +96,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Mega Man X Regenesis | ✅ Works perfectly | 2.0.3 |  |  |  | Works from PC5 2.0.3, which fixed Godot's OpenGL window. | [#142](https://github.com/bornaradusin/PC5/issues/142) by eVenom, 2026-10-28 |
 | Mina the hollower | ✅ Works perfectly | 2.0.5 |  | DualSense |  |  | [#209](https://github.com/bornaradusin/PC5/discussions/209) by cerci123, 2026-10-31 |
 | Mina the hollower v1.06 | ✅ Works perfectly | 2.0.6 |  |  |  |  | [#200](https://github.com/bornaradusin/PC5/issues/200) by cerci123, 2026-10-31 |
+| MMW-64 | 🔍 Being looked at | 2.1.2 |  |  |  | nothing went wrong that PC5 could see | [#282](https://github.com/bornaradusin/PC5/issues/282) by jei987, 2026-11-01 |
 | Motor slice | ✅ Works perfectly | 1.6.5 |  | Xbox controller | Não mexi em nada só abri e joguei perfeitamente |  | [#63](https://github.com/bornaradusin/PC5/discussions/63) by TORNADONINJA2215, 2026-10-26 |
 | Necesse | 🔍 Being looked at | 1.8.7 |  |  |  | Starts, but isn't playable | [#149](https://github.com/bornaradusin/PC5/issues/149) by Theuniquejimmy, 2026-10-28 |
 | Need For Speed: Most Wanted | ✅ Works perfectly | 1.6.2 | v1.3 | Xbox controller | Need to download and paste this into the game directory under prefix. https://github.com/xan1242/NFS-XtendedInput |  | [#40](https://github.com/bornaradusin/PC5/discussions/40) by bornaradusin, 2026-10-25 |
