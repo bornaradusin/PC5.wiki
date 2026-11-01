@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 108, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 11, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
+✅ Works perfectly 109, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 11, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -123,6 +123,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Sacred Underworld | ✅ Works perfectly | 1.8.8 |  |  |  | The mouse pointer reaches every edge of the 4:3 picture from PC5 1.8.8. | [#99](https://github.com/bornaradusin/PC5/issues/99) by gaoyimin1980, 2026-10-27 |
 | Samurai Warriors 4 DX | ✅ Works perfectly | 1.9.8 | 1.0.10 | Xbox controller |  |  | [#173](https://github.com/bornaradusin/PC5/discussions/173) by SuperLeiyan, 2026-10-30 |
 | Sephiria | ✅ Works perfectly | 1.8.5 |  | None | Xbox controller. |  | [#105](https://github.com/bornaradusin/PC5/discussions/105) by Theuniquejimmy, 2026-10-27 |
+| Serious Sam Shatterverse | ✅ Works perfectly |  | ElAmigos-latest update | DualSense |  |  | [#271](https://github.com/bornaradusin/PC5/discussions/271) by rifat1616rk-create, 2026-11-01 |
 | Shattered Pixel Dungeon | ✅ Works perfectly | 1.8.8 |  |  |  | A new game starts from PC5 1.8.8. | [#93](https://github.com/bornaradusin/PC5/issues/93) by Theuniquejimmy, 2026-10-26 |
 | Sons of the Forest | ✅ Works perfectly | 1.9.2 |  |  | Lower texture quality and the other graphics settings in the game's options. | Very demanding: it uses nearly all 8 GB of graphics memory and crashed loading a new game until the graphics were lowered. | [#139](https://github.com/bornaradusin/PC5/issues/139) by marto2183, 2026-10-28 |
 | Space Channel 5 part 2 | ✅ Works perfectly | 2.0.8 | windows version | None | run framegenerator, because game is running in 30fps |  | [#251](https://github.com/bornaradusin/PC5/discussions/251) by majkpe, 2026-11-01 |
