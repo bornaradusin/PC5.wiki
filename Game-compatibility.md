@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 95, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 4, 🔍 Being looked at 12, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 9.
+✅ Works perfectly 95, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 4, 🔍 Being looked at 11, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -120,7 +120,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | SPRAWL Zero | ✅ Works perfectly | 1.6.5 | v 02 / Build 25787069 | Xbox controller |  |  | [#69](https://github.com/bornaradusin/PC5/discussions/69) by Saturianin, 2026-10-26 |
 | Star Wars Outlaws | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | stopped with an error | [#230](https://github.com/bornaradusin/PC5/issues/230) by mohem8ad, 2026-11-01 |
 | State Of Decay 2 | 🏪 Copy needs its store's app | 2.0.5 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#210](https://github.com/bornaradusin/PC5/issues/210) by Matatu111, 2026-10-31 |
-| Stellar Blade | 🔍 Being looked at | 2.0.0 |  |  |  | stopped with an error | [#177](https://github.com/bornaradusin/PC5/issues/177) by scscsc6660-eng, 2026-10-30 |
+| Stellar Blade | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | closed before showing anything | [#229](https://github.com/bornaradusin/PC5/issues/229) by scscsc6660-eng, 2026-11-01 |
 | StepMania | ✅ Works perfectly | 2.0.2 | 5.0.12 | Xbox controller |  | Use a keyboard for controller mapping. | [#183](https://github.com/bornaradusin/PC5/discussions/183) by ApoQCL, 2026-10-30 |
 | Street Fighter X Mega Man | 🟡 Playable with issues | 1.9.2 | Capcom.com v2 | Keyboard & mouse | Change the mapping of the keyboard keys to match the controller Up=W Down=S Left=A Right=D Shoot=K Jump=L WeaponChangeL=O WeaponChangeR=I | Game runs smoothly but the music and sound play at the same time (intro music at the same time as stage music at the same time as boss music) | [#144](https://github.com/bornaradusin/PC5/discussions/144) by eVenom, 2026-10-28 |
 | Streets of Rage Remake | 🟡 Playable with issues | 1.8.7 | Fanmade, 5.2 | DualSense | Needs widescreen mode to run at full speed. | Standard 4:3 aspect ratio runs at 40 fps locked for some reason which means the game runs at 67% speed. Widescreen fixes this issue. | [#117](https://github.com/bornaradusin/PC5/discussions/117) by stevewilson159, 2026-10-28 |
