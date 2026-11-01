@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 113, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 16, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 7.
+✅ Works perfectly 114, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 16, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 7.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -53,6 +53,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Dying Light 2 Stay Human | 🔍 Being looked at | 2.1.1 |  |  |  | closed before showing anything | [#273](https://github.com/bornaradusin/PC5/issues/273) by testing2233, 2026-11-01 |
 | eFootball PES 2021 Season Update | 🔍 Being looked at | 2.1.1 |  |  |  | Unhandled page fault on read access to FFFFFFFFFFFFFFFF at PES2021.exe+0x3f9a60 (thread 0024); PC5 returned to launcher with a Wine error. | [#268](https://github.com/bornaradusin/PC5/issues/268) by nicolasmardonest-ops, 2026-11-01 |
 | Elementallis | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#25](https://github.com/bornaradusin/PC5/discussions/25) by Theuniquejimmy, 2026-10-25 |
+| End of Abyss | ✅ Works perfectly | 2.1.1 | v1.0.1.8 | DualSense |  | 1080p-epic-60 fps https://imgup.uk/v/DkwHCpxP https://www.youtube.com/watch?v=JcdAaA4j5Wc | [#281](https://github.com/bornaradusin/PC5/discussions/281) by volko04, 2026-11-01 |
 | Enlisted | 🛡️ Anti-cheat: can't run | 2.0.8 |  |  |  | It runs anti-cheat, which needs Windows' own kernel and can't run on the PS5, whichever copy. | [#234](https://github.com/bornaradusin/PC5/issues/234) by sahedmawlod479-glitch, 2026-11-01 |
 | Enshrouded | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#30](https://github.com/bornaradusin/PC5/discussions/30) by Theuniquejimmy, 2026-10-25 |
 | Euro Truck Simulator 2 | 🟡 Playable with issues | 2.0.8 | No launcher | DualSense | Importing data with previously created career profile data. | When starting the game for the first time, it prompts you to create a career, but it is unable to generate the data. Even if you import data with a previously created career profile, your game progress is not saved because the emulator cannot create or save data. | [#237](https://github.com/bornaradusin/PC5/discussions/237) by qwertyuiop2486, 2026-11-01 |
