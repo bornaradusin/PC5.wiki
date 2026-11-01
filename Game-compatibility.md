@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 96, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 7, 🔍 Being looked at 8, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
+✅ Works perfectly 96, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 8, 🔍 Being looked at 7, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -141,7 +141,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Windrose | 🔍 Being looked at | 1.9.2 |  |  |  | Closes before showing anything | [#143](https://github.com/bornaradusin/PC5/issues/143) by zedfour, 2026-10-28 |
 | Witcher 3 Remastered | ✅ Works perfectly | 2.0.8 | GOG | DualSense | 1440p Ultra. FSR Balanced. Set Dualsense controller for PS5 button icons. | Slight stutter only when loading from a savegame/ from the main menu into gameplay. Happens on both SSD and M.2. | [#228](https://github.com/bornaradusin/PC5/discussions/228) by silencerbob, 2026-10-31 |
 | Witchfire | ✅ Works perfectly | 2.0.8 | windows version | DualSense |  |  | [#226](https://github.com/bornaradusin/PC5/discussions/226) by majkpe, 2026-10-31 |
-| World of Tanks EU | 🔍 Being looked at | 2.0.7 |  |  |  | Closed before showing anything. First capture: frames_put=0, shown=0, audio=0. | [#221](https://github.com/bornaradusin/PC5/issues/221) by gamingpc614-cpu, 2026-10-31 |
+| World of Tanks EU | 🔧 Fix out, needs testing | 2.0.7 |  |  |  | Closed before showing anything. First capture: frames_put=0, shown=0, audio=0. | [#221](https://github.com/bornaradusin/PC5/issues/221) by gamingpc614-cpu, 2026-10-31 |
 | Wrap House Simulator | ✅ Works perfectly | 1.4.9 |  | DualSense |  | Wrap House Simulator fonctionne parfaitement sur PS5 jailbreakée ! 🎮 Le jeu se lance sans problème, tourne de manière fluide et fonctionne comme prévu. Aucun bug, aucun crash ni ralentissement constaté. Une expérience de jeu impeccable sur PS5 ! | [#158](https://github.com/bornaradusin/PC5/discussions/158) by manoesabourin488-ui, 2026-10-29 |
 | Yu-Gi-Oh Forbidden Memories Recompiled | 🔍 Being looked at | 1.9.8 |  |  |  | Closes before showing anything | [#163](https://github.com/bornaradusin/PC5/issues/163) by cucurus123, 2026-10-29 |
 
