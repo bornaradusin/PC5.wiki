@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 93, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 9, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 93, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 10, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -55,6 +55,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Friday night funkin: vs impostor legacy | ✅ Works perfectly | 1.6.5 |  | Keyboard & mouse |  | Não mexi em Nada só abri e funcionou perfeitamente Jogo roda em 60 fps ou mais tranquilamente | [#64](https://github.com/bornaradusin/PC5/discussions/64) by TORNADONINJA2215, 2026-10-26 |
 | Gaming Cafe Simulator | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Gaming Cafe Simulator – PC5 Compatibility Test ✅ Game launches successfully on a jailbroken PS5 using PC5. ✅ Main menu displays correctly. ✅ Gameplay works. ✅ Graphics render correctly. ✅ Game is fully playable during testing. ❌ Keyboard input does not work. Overall: The game works very well on PC5. The only issue encountered was the keyboard not responding. No other problems were observed during testing. Status: Playable with issues (keyboard support). | [#154](https://github.com/bornaradusin/PC5/discussions/154) by manoesabourin488-ui, 2026-10-29 |
 | Gears of War E-Day | 🔧 Fix out, needs testing | 1.9.4 |  |  |  | Stops with an error | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28 |
+| GetsuFumaDen: Undying Moon | 🔍 Being looked at | 2.0.8 |  |  |  | Starts, but isn't playable | [#232](https://github.com/bornaradusin/PC5/issues/232) by codyng, 2026-11-01 |
 | Grand Theft Auto IV | 🏪 Copy needs its store's app | 2.0.3 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#203](https://github.com/bornaradusin/PC5/issues/203) by elieskaf4-wq, 2026-10-31 |
 | Grim Dawn | ✅ Works perfectly | 2.0.0 | 1.3.1.1 | Xbox controller | Select the executable in x64/ directory as the program to run. | Check the "Enable non-Steam gamepad" in the game's settings | [#190](https://github.com/bornaradusin/PC5/discussions/190) by SuperLeiyan, 2026-10-31; earlier [#28](https://github.com/bornaradusin/PC5/discussions/28) |
 | Halo: Combat Evolved | ✅ Works perfectly | 1.8.7 | GOG with Patch 1.10 | DualSense | Required importing the original Windows product-key registry values (PID and DigitalProductID) into Wine's system.reg to pass the product-key check. | Max settings, 60fps native, Everything works perfect. | [#122](https://github.com/bornaradusin/PC5/discussions/122) by ReganW0lf, 2026-10-28 |
