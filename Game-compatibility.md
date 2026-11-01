@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 114, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 16, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 7.
+✅ Works perfectly 114, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 6, 🔍 Being looked at 15, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 7.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -90,7 +90,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Lost Eidolons Veil of the Witch | ✅ Works perfectly | 1.6.2 |  | DualSense | added a launch.txt file that contained "-pcplatform steam". |  | [#66](https://github.com/bornaradusin/PC5/discussions/66) by Theuniquejimmy, 2026-10-26 |
 | Majogami | ❌ Unresolved: doesn't run | 1.8.7 |  |  |  | Waiting for a test with PC5 2.0.3: its Steam emulator answers the game's "start through Steam" check. | [#114](https://github.com/bornaradusin/PC5/issues/114) by JKeyRandom, 2026-10-27 |
 | Marvels SpiderMan Remastered | 🔍 Being looked at | 2.1.1 |  |  |  | nothing went wrong that PC5 could see | [#275](https://github.com/bornaradusin/PC5/issues/275) by hauntix, 2026-11-01 |
-| Max Payne 3 | 🔍 Being looked at | 2.1.1 |  |  |  | Starts, but isn't playable | [#262](https://github.com/bornaradusin/PC5/issues/262) by karlik-marx, 2026-11-01 |
+| Max Payne 3 | 🟡 Playable with issues | 2.1.2 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#262](https://github.com/bornaradusin/PC5/issues/262) by karlik-marx, 2026-11-01 |
 | Megabonk | ✅ Works perfectly | 1.4 | 1.0.69 | Xbox controller |  |  | [#27](https://github.com/bornaradusin/PC5/discussions/27) by Saturianin, 2026-10-25 |
 | Mega Man Regenesis | ✅ Works perfectly | 1.0 | 1.0.5 | DualSense |  |  | [#80](https://github.com/bornaradusin/PC5/discussions/80) by jei987, 2026-10-26 |
 | Mega Man X Regenesis | ✅ Works perfectly | 2.0.3 |  |  |  | Works from PC5 2.0.3, which fixed Godot's OpenGL window. | [#142](https://github.com/bornaradusin/PC5/issues/142) by eVenom, 2026-10-28 |
