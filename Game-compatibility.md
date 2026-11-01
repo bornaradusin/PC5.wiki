@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 114, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 6, 🔍 Being looked at 16, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 7.
+✅ Works perfectly 113, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 6, 🔍 Being looked at 16, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 7.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -70,8 +70,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Gears of War E-Day | 🔧 Fix out, needs testing | 1.9.4 |  |  |  | Stops with an error | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28 |
 | gears tactics | 🔍 Being looked at | 2.1.1 |  |  |  | Stops with an error | [#279](https://github.com/bornaradusin/PC5/issues/279) by volko04, 2026-11-01 |
 | GetsuFumaDen: Undying Moon | 🔧 Fix out, needs testing | 2.0.8 |  |  |  | Starts, but isn't playable | [#232](https://github.com/bornaradusin/PC5/issues/232) by codyng, 2026-11-01 |
-| Grand Theft Auto IV | 🏪 Copy needs its store's app | 2.0.3 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#203](https://github.com/bornaradusin/PC5/issues/203) by elieskaf4-wq, 2026-10-31 |
-| Grand Theft Auto IV The Complete Edition | ✅ Works perfectly | 2.1.1 |  | XBox | With framegen on it plays near rock solid with everything on max option 1080p. |  | [#270](https://github.com/bornaradusin/PC5/discussions/270) by bornaradusin, 2026-11-01 |
+| Grand Theft Auto IV The Complete Edition | ✅ Works perfectly | 2.1.1 |  | XBox | With framegen on it plays near rock solid with everything on max option 1080p. |  | [#270](https://github.com/bornaradusin/PC5/discussions/270) by bornaradusin, 2026-11-01; issue [#203](https://github.com/bornaradusin/PC5/issues/203) this copy needs its store's app |
 | Grim Dawn | ✅ Works perfectly | 2.0.0 | 1.3.1.1 | Xbox controller | Select the executable in x64/ directory as the program to run. | Check the "Enable non-Steam gamepad" in the game's settings | [#190](https://github.com/bornaradusin/PC5/discussions/190) by SuperLeiyan, 2026-10-31; also [#28](https://github.com/bornaradusin/PC5/discussions/28) ✅ Works perfectly |
 | Halo: Combat Evolved | ✅ Works perfectly | 1.8.7 | GOG with Patch 1.10 | DualSense | Required importing the original Windows product-key registry values (PID and DigitalProductID) into Wine's system.reg to pass the product-key check. | Max settings, 60fps native, Everything works perfect. | [#122](https://github.com/bornaradusin/PC5/discussions/122) by ReganW0lf, 2026-10-28 |
 | Hearts of Iron IV | ✅ Works perfectly | 2.0.5 |  |  |  | Waiting for a test with PC5 2.0.3: its Steam emulator may let this copy start, though its OnlineFix add-on expects the real Steam. | [#39](https://github.com/bornaradusin/PC5/issues/39) by JamessSmith001, 2026-10-25 |
@@ -94,8 +93,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Megabonk | ✅ Works perfectly | 1.4 | 1.0.69 | Xbox controller |  |  | [#27](https://github.com/bornaradusin/PC5/discussions/27) by Saturianin, 2026-10-25 |
 | Mega Man Regenesis | ✅ Works perfectly | 1.0 | 1.0.5 | DualSense |  |  | [#80](https://github.com/bornaradusin/PC5/discussions/80) by jei987, 2026-10-26 |
 | Mega Man X Regenesis | ✅ Works perfectly | 2.0.3 |  |  |  | Works from PC5 2.0.3, which fixed Godot's OpenGL window. | [#142](https://github.com/bornaradusin/PC5/issues/142) by eVenom, 2026-10-28 |
-| Mina the hollower | ✅ Works perfectly | 2.0.5 |  | DualSense |  |  | [#209](https://github.com/bornaradusin/PC5/discussions/209) by cerci123, 2026-10-31 |
-| Mina the hollower v1.06 | ✅ Works perfectly | 2.0.6 |  |  |  |  | [#200](https://github.com/bornaradusin/PC5/issues/200) by cerci123, 2026-10-31 |
+| Mina the hollower | ✅ Works perfectly | 2.0.5 |  | DualSense |  |  | [#209](https://github.com/bornaradusin/PC5/discussions/209) by cerci123, 2026-10-31; issue [#200](https://github.com/bornaradusin/PC5/issues/200) fixed |
 | MMW-64 | 🔍 Being looked at | 2.1.2 |  |  |  | nothing went wrong that PC5 could see | [#282](https://github.com/bornaradusin/PC5/issues/282) by jei987, 2026-11-01 |
 | Motor slice | ✅ Works perfectly | 1.6.5 |  | Xbox controller | Não mexi em nada só abri e joguei perfeitamente |  | [#63](https://github.com/bornaradusin/PC5/discussions/63) by TORNADONINJA2215, 2026-10-26 |
 | Necesse | 🔍 Being looked at | 1.8.7 |  |  |  | Starts, but isn't playable | [#149](https://github.com/bornaradusin/PC5/issues/149) by Theuniquejimmy, 2026-10-28 |
