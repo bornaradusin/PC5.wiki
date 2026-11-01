@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 95, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 6, 🔍 Being looked at 10, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 9.
+✅ Works perfectly 95, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 4, 🔍 Being looked at 12, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 9.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -137,11 +137,11 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Under the Island | ✅ Works perfectly | 1.8.5 |  | DualSense |  |  | [#107](https://github.com/bornaradusin/PC5/discussions/107) by Theuniquejimmy, 2026-10-27 |
 | Warriors Orochi 3 Ultimate Definitive Edition | ✅ Works perfectly | 1.9.8 | 1.0.0.1 | Xbox controller |  |  | [#172](https://github.com/bornaradusin/PC5/discussions/172) by SuperLeiyan, 2026-10-30 |
 | WheelMates | 🔧 Fix out, needs testing |  |  |  |  | Waiting for a test with PC5 2.0.3, with a steam_appid.txt containing 3905450 beside the game's .exe: its Steam emulator may pass the game's Steam check. | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
-| Windrose | 🔧 Fix out, needs testing | 1.9.2 |  |  |  | Closes before showing anything | [#143](https://github.com/bornaradusin/PC5/issues/143) by zedfour, 2026-10-28 |
+| Windrose | 🔍 Being looked at | 1.9.2 |  |  |  | Closes before showing anything | [#143](https://github.com/bornaradusin/PC5/issues/143) by zedfour, 2026-10-28 |
 | Witcher 3 Remastered | ✅ Works perfectly | 2.0.8 | GOG | DualSense | 1440p Ultra. FSR Balanced. Set Dualsense controller for PS5 button icons. | Slight stutter only when loading from a savegame/ from the main menu into gameplay. Happens on both SSD and M.2. | [#228](https://github.com/bornaradusin/PC5/discussions/228) by silencerbob, 2026-10-31 |
 | Witchfire | ✅ Works perfectly | 2.0.8 | windows version | DualSense |  |  | [#226](https://github.com/bornaradusin/PC5/discussions/226) by majkpe, 2026-10-31 |
 | World of Tanks EU | 🔍 Being looked at | 2.0.7 |  |  |  | Closed before showing anything. First capture: frames_put=0, shown=0, audio=0. | [#221](https://github.com/bornaradusin/PC5/issues/221) by gamingpc614-cpu, 2026-10-31 |
 | Wrap House Simulator | ✅ Works perfectly | 1.4.9 |  | DualSense |  | Wrap House Simulator fonctionne parfaitement sur PS5 jailbreakée ! 🎮 Le jeu se lance sans problème, tourne de manière fluide et fonctionne comme prévu. Aucun bug, aucun crash ni ralentissement constaté. Une expérience de jeu impeccable sur PS5 ! | [#158](https://github.com/bornaradusin/PC5/discussions/158) by manoesabourin488-ui, 2026-10-29 |
-| Yu-Gi-Oh Forbidden Memories Recompiled | 🔧 Fix out, needs testing | 1.9.8 |  |  |  | Closes before showing anything | [#163](https://github.com/bornaradusin/PC5/issues/163) by cucurus123, 2026-10-29 |
+| Yu-Gi-Oh Forbidden Memories Recompiled | 🔍 Being looked at | 1.9.8 |  |  |  | Closes before showing anything | [#163](https://github.com/bornaradusin/PC5/issues/163) by cucurus123, 2026-10-29 |
 
 A game that crashes, doesn't start or isn't playable: open an [issue](https://github.com/bornaradusin/PC5/issues/new/choose) with its log (PC5's **Report on GitHub** writes one for you). The game shows as being looked at while the issue is open (or as a fix out, needing testing, once a PC5 that should fix it is out), then as working perfectly once the issue is closed as completed, or as unresolved (it doesn't run) once it is closed as not planned. A copy of a game that needs its store's app running (Steam, the Xbox app or another), which PC5 can't do, shows as such: another copy of it may run. An issue whose reporter doesn't answer for two days is closed, and the game shows as needing testing: it didn't run for them, but another copy or version of it may. Tested it? Reply on the issue, or open a new one with your log. While a game's issue is open, the issue is its row and reports of it wait; once the issue is closed, its state is the game's row until someone reports the game again. A game reported more than once has one row, its newest report's, with the earlier reports named beside it.
