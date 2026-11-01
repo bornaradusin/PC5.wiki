@@ -2,10 +2,11 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 101, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 7, 🔍 Being looked at 8, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
+✅ Works perfectly 102, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 7, 🔍 Being looked at 8, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 007 First Light | ✅ Works perfectly | 2.1.0 |  | Xbox controller | - Program: `Retail/007FirstLight.exe`. - Graphics API: Auto. The log confirms native Direct3D 12 through VKD3D-Proton 3.0.1. - Resolution: 1920 × 1080. - Frame generation: On. - CPU sharing: Off. - Memory: Total. - No additional launch arguments. These are the settings used for the successful test; their individual necessity has not been tested. | Tested on PS5 firmware 10.60. The introduction plays, shader compilation completes, and I was able to play a gameplay session. Sound works. No issues were reported during the tested section. This is an initial gameplay report. Test duration and frame rate were not recorded in this report. Saving and loading have not yet been confirmed. | [#258](https://github.com/bornaradusin/PC5/discussions/258) by SwizzBeatz, 2026-11-01 |
 | Ace Combat Assault Horizon Enhanced Edition | ✅ Works perfectly | 2.0.7 |  | DualSense |  |  | [#217](https://github.com/bornaradusin/PC5/discussions/217) by SwizzBeatz, 2026-10-31 |
 | Aggelos 2 | 🔧 Fix out, needs testing | 2.07 |  |  |  | Starts, but isn't playable | [#218](https://github.com/bornaradusin/PC5/issues/218) by cerci123, 2026-10-31 |
 | Alice Madness Returns | ✅ Works perfectly | 2.0.4 | Build 20220114 | Xbox controller | On the first launch, you need to select control via keyboard and mouse to enter the name at the very beginning. After that, you can switch to the gamepad. |  | [#202](https://github.com/bornaradusin/PC5/discussions/202) by Saturianin, 2026-10-31 |
