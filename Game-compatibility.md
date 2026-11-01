@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 104, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 7, 🔍 Being looked at 9, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
+✅ Works perfectly 104, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 7, 🔍 Being looked at 10, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -47,6 +47,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Dragon Age Origins | ✅ Works perfectly | 2.0.3 | GOG 1.05 | Keyboard & mouse |  | Tested 1080p, Max settings, 60fps | [#195](https://github.com/bornaradusin/PC5/discussions/195) by ReganW0lf, 2026-10-31 |
 | DRAGON BALL FIGHTER Z | 🏪 Copy needs its store's app |  |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#188](https://github.com/bornaradusin/PC5/issues/188) by perry2323, 2026-10-31 |
 | dragon ball sparking zero | ✅ Works perfectly |  | Update v04.09.2026 | None | active pc5 option cpu sharing On for prevent Random Freezes that's all, The game runs Perfect! |  | [#189](https://github.com/bornaradusin/PC5/discussions/189) by perry2323, 2026-10-31 |
+| Dune.Awakening-InsaneRamZes | 🔍 Being looked at | 2.1.1 |  |  |  | closed before showing anything | [#264](https://github.com/bornaradusin/PC5/issues/264) by piotr21l, 2026-11-01 |
 | Elementallis | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#25](https://github.com/bornaradusin/PC5/discussions/25) by Theuniquejimmy, 2026-10-25 |
 | Enlisted | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | Starts, but isn't playable | [#234](https://github.com/bornaradusin/PC5/issues/234) by sahedmawlod479-glitch, 2026-11-01 |
 | Enshrouded | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#30](https://github.com/bornaradusin/PC5/discussions/30) by Theuniquejimmy, 2026-10-25 |
