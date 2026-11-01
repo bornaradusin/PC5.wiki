@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 94, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 6, 🔍 Being looked at 14, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 95, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 6, 🔍 Being looked at 14, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -113,6 +113,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Sephiria | ✅ Works perfectly | 1.8.5 |  | None | Xbox controller. |  | [#105](https://github.com/bornaradusin/PC5/discussions/105) by Theuniquejimmy, 2026-10-27 |
 | Shattered Pixel Dungeon | ✅ Works perfectly | 1.8.8 |  |  |  | A new game starts from PC5 1.8.8. | [#93](https://github.com/bornaradusin/PC5/issues/93) by Theuniquejimmy, 2026-10-26 |
 | Sons of the Forest | ✅ Works perfectly | 1.9.2 |  |  | Lower texture quality and the other graphics settings in the game's options. | Very demanding: it uses nearly all 8 GB of graphics memory and crashed loading a new game until the graphics were lowered. | [#139](https://github.com/bornaradusin/PC5/issues/139) by marto2183, 2026-10-28 |
+| Space Marine Máster Crafted Edition | ✅ Works perfectly | 2.08 |  | DualSense |  | 4K 60 is pretty good. | [#246](https://github.com/bornaradusin/PC5/discussions/246) by GuillermoAVeces, 2026-11-01 |
 | SP Football Life 2027 | 🔍 Being looked at | 2.0.3 |  |  |  | Closes before showing anything | [#192](https://github.com/bornaradusin/PC5/issues/192) by lizanjadh, 2026-10-31 |
 | Spin Rhythm XD | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#34](https://github.com/bornaradusin/PC5/discussions/34) by Theuniquejimmy, 2026-10-25 |
 | Splinter Cell Blacklist | ✅ Works perfectly | 1.8.7 | v1.03 | Xbox controller |  | Test Results * Status: 100% Working * Graphics: Maximum settings * FPS: Stable 60 FPS * Performance: Excellent * Stability: Very high * Gameplay: No issues encountered * Crashes: None | [#118](https://github.com/bornaradusin/PC5/discussions/118) by youss17x, 2026-10-28 |
