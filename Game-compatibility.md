@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 102, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 7, 🔍 Being looked at 8, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
+✅ Works perfectly 103, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 7, 🔍 Being looked at 8, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -35,6 +35,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Call of Juarez Gunslinger | ✅ Works perfectly | 2.0.2 |  |  | △ › Graphics › Graphics API: DXVK. | Install it on the console: played from a USB drive it crashed (PC5 2.0.2). | [#115](https://github.com/bornaradusin/PC5/issues/115) by youss17x, 2026-10-28 |
 | Castlevania Lords of the Shadow - Ultimate Edition | ✅ Works perfectly | 1.8.0 | Steam, (unknown version) | None | Settings default |  | [#124](https://github.com/bornaradusin/PC5/discussions/124) by Alucard-92, 2026-10-28 |
 | Chronicles of the wolf | 🔧 Fix out, needs testing | 2.07 |  |  |  | Starts, but isn't playable | [#227](https://github.com/bornaradusin/PC5/issues/227) by cerci123, 2026-10-31 |
+| Clair Obscur: Expedition 33 | ✅ Works perfectly | 2.1.0 |  | Xbox controller | Tested configuration: 1. Start `Sandfall/Binaries/Win64/SandFall-Win64-Shipping.exe`. 2. Graphics API: **Auto**. 3. Resolution: **1920 × 1080**. 4. Frame generation: **On**. 5. CPU sharing: **On**. 6. Memory: **Auto**. No additional launch arguments or environment variables. | - **Gameplay:** introduction played and approximately five minutes of progression tested. Everything appeared to work correctly; no issues noticed during that section. - **Resolution:** 1920 × 1080. - **Audio:** audio activity recorded in the log; no audio problem reported during the test. - **Performance:** frame generation enabled; FPS 60 - **Save/load:** not yet confirmed. - **Setup:** PS5 firmware 10.60, game on USB. | [#259](https://github.com/bornaradusin/PC5/discussions/259) by SwizzBeatz, 2026-11-01 |
 | CLAW-1.4.5.4 | ✅ Works perfectly | 1.8.8 |  |  |  | Works from PC5 1.8.8. | [#94](https://github.com/bornaradusin/PC5/issues/94) by Xmattta, 2026-10-26 |
 | clone hero | 🟡 Playable with issues | 2.0.7 | windows store | Keyboard & mouse | dongle is not detected so I cannot play with the guitar |  | [#223](https://github.com/bornaradusin/PC5/discussions/223) by rilho461-boop, 2026-10-31 |
 | Conflict - Desert Storm | ✅ Works perfectly | 1.9.2 | GOG | Keyboard & mouse |  | * Status: 100% Working * Performance: Stable * Stability: Excellent * Controls: Keyboard & Mouse * Crashes: None * Gameplay: No issues encountered | [#147](https://github.com/bornaradusin/PC5/discussions/147) by youss17x, 2026-10-28 |
