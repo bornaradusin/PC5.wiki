@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 106, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 11, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
+✅ Works perfectly 107, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 11, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -76,6 +76,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Jett: The Far Shore + Given Time | ✅ Works perfectly | 2.0.7 | Build.11026697 | DualSense |  | https://streamable.com/xds8yy game detects dualsense, runs mostly 60 fps sometimes 45-50 fps https://imgup.uk/v/qAahMbGk | [#220](https://github.com/bornaradusin/PC5/discussions/220) by volko04, 2026-10-31 |
 | Katana Zero | ✅ Works perfectly | 2.0.8 | windows version | Xbox controller |  |  | [#250](https://github.com/bornaradusin/PC5/discussions/250) by majkpe, 2026-11-01 |
 | Keeper | ✅ Works perfectly | 1.4.0 | 5.5.4.0 | Xbox controller |  |  | [#199](https://github.com/bornaradusin/PC5/discussions/199) by 1crossover, 2026-10-31 |
+| Killer Instinct | ✅ Works perfectly |  | MULTi8-ElAmigos-latest update | DualSense |  |  | [#269](https://github.com/bornaradusin/PC5/discussions/269) by rifat1616rk-create, 2026-11-01 |
 | Last Epoch | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Takes awhile to install since thousands of small files but it's not stuck. | [#151](https://github.com/bornaradusin/PC5/discussions/151) by Theuniquejimmy, 2026-10-28 |
 | Lego LOTR | 🔧 Fix out, needs testing | 1.9.8 |  |  |  | Closes before showing anything | [#175](https://github.com/bornaradusin/PC5/issues/175) by Theuniquejimmy, 2026-10-30 |
 | Log Riders | ✅ Works perfectly | 2.0.7 | GOG v1.071 | DualSense | It doesn't detect the Xbox controller mode properly, set it to DualSense. | It runs at 60 fps at any resolution you set. | [#225](https://github.com/bornaradusin/PC5/discussions/225) by JKeyRandom, 2026-10-31 |
