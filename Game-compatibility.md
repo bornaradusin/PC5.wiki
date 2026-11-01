@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 113, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 14, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 7.
+✅ Works perfectly 113, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 15, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 7.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -67,6 +67,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Gaming Cafe Simulator | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Gaming Cafe Simulator – PC5 Compatibility Test ✅ Game launches successfully on a jailbroken PS5 using PC5. ✅ Main menu displays correctly. ✅ Gameplay works. ✅ Graphics render correctly. ✅ Game is fully playable during testing. ❌ Keyboard input does not work. Overall: The game works very well on PC5. The only issue encountered was the keyboard not responding. No other problems were observed during testing. Status: Playable with issues (keyboard support). | [#154](https://github.com/bornaradusin/PC5/discussions/154) by manoesabourin488-ui, 2026-10-29 |
 | Gears 5 | 🏪 Copy needs its store's app | 2.0.8 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#235](https://github.com/bornaradusin/PC5/issues/235) by zinboq-blip, 2026-11-01 |
 | Gears of War E-Day | 🔧 Fix out, needs testing | 1.9.4 |  |  |  | Stops with an error | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28 |
+| gears tactics | 🔍 Being looked at | 2.1.1 |  |  |  | Stops with an error | [#279](https://github.com/bornaradusin/PC5/issues/279) by volko04, 2026-11-01 |
 | GetsuFumaDen: Undying Moon | 🔧 Fix out, needs testing | 2.0.8 |  |  |  | Starts, but isn't playable | [#232](https://github.com/bornaradusin/PC5/issues/232) by codyng, 2026-11-01 |
 | Grand Theft Auto IV | 🏪 Copy needs its store's app | 2.0.3 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#203](https://github.com/bornaradusin/PC5/issues/203) by elieskaf4-wq, 2026-10-31 |
 | Grand Theft Auto IV The Complete Edition | ✅ Works perfectly | 2.1.1 |  | XBox | With framegen on it plays near rock solid with everything on max option 1080p. |  | [#270](https://github.com/bornaradusin/PC5/discussions/270) by bornaradusin, 2026-11-01 |
