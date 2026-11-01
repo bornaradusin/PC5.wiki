@@ -2,12 +2,12 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 95, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 4, 🔍 Being looked at 11, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
+✅ Works perfectly 95, 🟡 Playable with issues 12, 🔧 Fix out, needs testing 6, 🔍 Being looked at 9, 🧪 Needs testing 1, 🏪 Copy needs its store's app 4, ❌ Unresolved: doesn't run 10.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ace Combat Assault Horizon Enhanced Edition | ✅ Works perfectly | 2.0.7 |  | DualSense |  |  | [#217](https://github.com/bornaradusin/PC5/discussions/217) by SwizzBeatz, 2026-10-31 |
-| Aggelos 2 | 🔍 Being looked at | 2.07 |  |  |  | Starts, but isn't playable | [#218](https://github.com/bornaradusin/PC5/issues/218) by cerci123, 2026-10-31 |
+| Aggelos 2 | 🔧 Fix out, needs testing | 2.07 |  |  |  | Starts, but isn't playable | [#218](https://github.com/bornaradusin/PC5/issues/218) by cerci123, 2026-10-31 |
 | Alice Madness Returns | ✅ Works perfectly | 2.0.4 | Build 20220114 | Xbox controller | On the first launch, you need to select control via keyboard and mouse to enter the name at the very beginning. After that, you can switch to the gamepad. |  | [#202](https://github.com/bornaradusin/PC5/discussions/202) by Saturianin, 2026-10-31 |
 | Alone in the Dark: The New Nightmare | 🔍 Being looked at | 2.0.8 |  |  |  | Closes before showing anything | [#239](https://github.com/bornaradusin/PC5/issues/239) by ReganW0lf, 2026-11-01 |
 | Aphelion | ✅ Works perfectly | 1.8.3 |  |  |  | Runs at 1080p 30 fps; frame generation gives a steady 60, the game's FSR (Quality) works, and DualSense is supported. | [#79](https://github.com/bornaradusin/PC5/issues/79) by JKeyRandom, 2026-10-26 |
@@ -33,7 +33,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Call of Duty - Modern Warfare 4 (2026) | ❌ Unresolved: doesn't run | 2.0.4 |  |  |  | Closes before showing anything | [#197](https://github.com/bornaradusin/PC5/issues/197) by MNGPLAYS, 2026-10-31 |
 | Call of Juarez Gunslinger | ✅ Works perfectly | 2.0.2 |  |  | △ › Graphics › Graphics API: DXVK. | Install it on the console: played from a USB drive it crashed (PC5 2.0.2). | [#115](https://github.com/bornaradusin/PC5/issues/115) by youss17x, 2026-10-28 |
 | Castlevania Lords of the Shadow - Ultimate Edition | ✅ Works perfectly | 1.8.0 | Steam, (unknown version) | None | Settings default |  | [#124](https://github.com/bornaradusin/PC5/discussions/124) by Alucard-92, 2026-10-28 |
-| Chronicles of the wolf | 🔍 Being looked at | 2.07 |  |  |  | Starts, but isn't playable | [#227](https://github.com/bornaradusin/PC5/issues/227) by cerci123, 2026-10-31 |
+| Chronicles of the wolf | 🔧 Fix out, needs testing | 2.07 |  |  |  | Starts, but isn't playable | [#227](https://github.com/bornaradusin/PC5/issues/227) by cerci123, 2026-10-31 |
 | CLAW-1.4.5.4 | ✅ Works perfectly | 1.8.8 |  |  |  | Works from PC5 1.8.8. | [#94](https://github.com/bornaradusin/PC5/issues/94) by Xmattta, 2026-10-26 |
 | clone hero | 🟡 Playable with issues | 2.0.7 | windows store | Keyboard & mouse | dongle is not detected so I cannot play with the guitar |  | [#223](https://github.com/bornaradusin/PC5/discussions/223) by rilho461-boop, 2026-10-31 |
 | Conflict - Desert Storm | ✅ Works perfectly | 1.9.2 | GOG | Keyboard & mouse |  | * Status: 100% Working * Performance: Stable * Stability: Excellent * Controls: Keyboard & Mouse * Crashes: None * Gameplay: No issues encountered | [#147](https://github.com/bornaradusin/PC5/discussions/147) by youss17x, 2026-10-28 |
