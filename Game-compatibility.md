@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 93, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 11, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, ❌ Unresolved: doesn't run 6.
+✅ Works perfectly 93, 🟡 Playable with issues 11, 🔧 Fix out, needs testing 6, 🔍 Being looked at 12, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, ❌ Unresolved: doesn't run 6.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -45,6 +45,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | DRAGON BALL FIGHTER Z | 🏪 Copy needs its store's app |  |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#188](https://github.com/bornaradusin/PC5/issues/188) by perry2323, 2026-10-31 |
 | dragon ball sparking zero | ✅ Works perfectly |  | Update v04.09.2026 | None | active pc5 option cpu sharing On for prevent Random Freezes that's all, The game runs Perfect! |  | [#189](https://github.com/bornaradusin/PC5/discussions/189) by perry2323, 2026-10-31 |
 | Elementallis | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#25](https://github.com/bornaradusin/PC5/discussions/25) by Theuniquejimmy, 2026-10-25 |
+| Enlisted | 🔍 Being looked at | 2.0.8 |  |  |  | Starts, but isn't playable | [#234](https://github.com/bornaradusin/PC5/issues/234) by sahedmawlod479-glitch, 2026-11-01 |
 | Enshrouded | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#30](https://github.com/bornaradusin/PC5/discussions/30) by Theuniquejimmy, 2026-10-25 |
 | Fallout | ✅ Works perfectly | 1.9.3 |  |  | △ › Graphics › Graphics API: WineD3D. | Fallout and Fallout 2 work from PC5 1.9.3. | [#95](https://github.com/bornaradusin/PC5/issues/95) by ReganW0lf, 2026-10-27 |
 | Fallout 2 | ✅ Works perfectly | 1.9.3 |  |  | △ › Graphics › Graphics API: WineD3D. | Fallout and Fallout 2 work from PC5 1.9.3. | [#95](https://github.com/bornaradusin/PC5/issues/95) by ReganW0lf, 2026-10-27 |
