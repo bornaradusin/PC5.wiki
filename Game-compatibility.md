@@ -24,7 +24,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Bloodstained: Ritual of the Night | ✅ Works perfectly | 2.0.3 |  | Xbox controller |  |  | [#198](https://github.com/bornaradusin/PC5/discussions/198) by amazps123-cpu, 2026-10-31 |
 | Bloodstrike | ❌ Unresolved: doesn't run | 1.6.5 |  |  |  | Online-only, with anti-cheat, which PC5 can't run. | [#59](https://github.com/bornaradusin/PC5/issues/59) by bornaradusin, 2026-10-26 |
 | Bloomtown | ✅ Works perfectly | 1.6.5 |  | DualSense |  |  | [#52](https://github.com/bornaradusin/PC5/discussions/52) by Theuniquejimmy, 2026-10-25 |
-| Blur | ✅ Works perfectly | 1.3.1 |  | Xbox controller |  |  | [#22](https://github.com/bornaradusin/PC5/discussions/22) by bornaradusin, 2026-10-25 |
+| Blur | ✅ Works perfectly | 2.0.8 |  | Xbox controller |  |  | [#244](https://github.com/bornaradusin/PC5/discussions/244) by cmanny23, 2026-11-01; earlier [#22](https://github.com/bornaradusin/PC5/discussions/22) |
 | Bodycam | ✅ Works perfectly |  | Steam | DualSense |  |  | [#157](https://github.com/bornaradusin/PC5/discussions/157) by angelsanchez21872-afk, 2026-10-29 |
 | Breath of Fire IV | ✅ Works perfectly | 1.6.6 |  | None |  |  | [#75](https://github.com/bornaradusin/PC5/discussions/75) by Theuniquejimmy, 2026-10-26 |
 | Brian Lara International Cricket 2007 | ❌ Unresolved: doesn't run |  |  |  |  | The game starts HardwareSetup.exe as a second program, which the console can't start. | [#96](https://github.com/bornaradusin/PC5/issues/96) by jass4l, 2026-10-27 |
