@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 129, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 2, 🔍 Being looked at 11, 🧪 Needs testing 5, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 10.
+✅ Works perfectly 129, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 2, 🔍 Being looked at 10, 🧪 Needs testing 5, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 11.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -84,7 +84,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Hitman: Blood Money | ✅ Works perfectly | 1.7.0 | GOG, 1.2 | Xbox controller | I added Xinput xbox controller support for the game | I tested Hitman: Blood Money on PC5 and it works extremely well. * Performance: Excellent * Stability: Very stable * Graphics: No issues * Controller: No issues * Crashes: None * Overall: 100% Working The game runs perfectly on PC5 without any problems so far. This may also be useful as a compatibility reference when investigating other older PC games. Thank you for the great work on PC5! | [#88](https://github.com/bornaradusin/PC5/discussions/88) by youss17x, 2026-10-26 |
 | Huntdown | ✅ Works perfectly | 2.0.8 | windows version | DualSense |  |  | [#252](https://github.com/bornaradusin/PC5/discussions/252) by majkpe, 2026-11-01 |
 | I.G.I. 2: Covert Strike | ✅ Works perfectly | 1.8.6 | GOG, 1.3 | Keyboard & mouse |  | * Status: 100% Working * Performance: Excellent * Stability: Excellent and completely stable * Gameplay: No issues encountered * Crashes: None * Keyboard & Mouse: Works perfectly * DualSense: ❌ Not natively supported by the game * Xbox Controller: ❌ Not natively supported by the game | [#110](https://github.com/bornaradusin/PC5/discussions/110) by youss17x, 2026-10-27 |
-| Isle of reveries | 🔍 Being looked at | 2.1.9 |  |  |  | Closes before showing anything | [#317](https://github.com/bornaradusin/PC5/issues/317) by cerci123, 2026-11-02 |
+| Isle of reveries | ❌ Unresolved: doesn't run | 2.1.9 |  |  |  | Closes before showing anything | [#317](https://github.com/bornaradusin/PC5/issues/317) by cerci123, 2026-11-02 |
 | ittle dew 2 | ✅ Works perfectly | 2.1.7 |  |  |  |  | [#286](https://github.com/bornaradusin/PC5/issues/286) by cerci123, 2026-11-01 |
 | Jett: The Far Shore + Given Time | ✅ Works perfectly | 2.0.7 | Build.11026697 | DualSense |  | https://streamable.com/xds8yy game detects dualsense, runs mostly 60 fps sometimes 45-50 fps https://imgup.uk/v/qAahMbGk | [#220](https://github.com/bornaradusin/PC5/discussions/220) by volko04, 2026-10-31 |
 | Katana Zero | ✅ Works perfectly | 2.0.8 | windows version | Xbox controller |  |  | [#250](https://github.com/bornaradusin/PC5/discussions/250) by majkpe, 2026-11-01 |
