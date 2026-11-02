@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 119, 🟡 Playable with issues 14, 🔧 Fix out, needs testing 4, 🔍 Being looked at 20, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 8.
+✅ Works perfectly 119, 🟡 Playable with issues 14, 🔧 Fix out, needs testing 4, 🔍 Being looked at 19, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 8.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -54,7 +54,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Dragon Ball Xenoverse 2 | 🔍 Being looked at | 2.1.3 |  |  |  | stopped with an error | [#293](https://github.com/bornaradusin/PC5/issues/293) by pineda147al-spec, 2026-11-02 |
 | Dune.Awakening-InsaneRamZes | 🔍 Being looked at | 2.1.1 |  |  |  | closed before showing anything | [#264](https://github.com/bornaradusin/PC5/issues/264) by piotr21l, 2026-11-01 |
 | Dying Light 2 Stay Human | 🔍 Being looked at | 2.1.1 |  |  |  | closed before showing anything | [#273](https://github.com/bornaradusin/PC5/issues/273) by testing2233, 2026-11-01 |
-| eFootball PES 2021 Season Update | 🔍 Being looked at | 2.1.1 |  |  |  | Unhandled page fault on read access to FFFFFFFFFFFFFFFF at PES2021.exe+0x3f9a60 (thread 0024); PC5 returned to launcher with a Wine error. | [#268](https://github.com/bornaradusin/PC5/issues/268) by nicolasmardonest-ops, 2026-11-01 |
+| eFootball PES 2021 Season Update | 🛡️ Anti-cheat: can't run | 2.1.1 |  |  |  | It runs anti-cheat, which needs Windows' own kernel and can't run on the PS5, whichever copy. | [#268](https://github.com/bornaradusin/PC5/issues/268) by nicolasmardonest-ops, 2026-11-01 |
 | Elementallis | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#25](https://github.com/bornaradusin/PC5/discussions/25) by Theuniquejimmy, 2026-10-25 |
 | End of Abyss | ✅ Works perfectly | 2.1.1 | v1.0.1.8 | DualSense |  | 1080p-epic-60 fps https://imgup.uk/v/DkwHCpxP https://www.youtube.com/watch?v=JcdAaA4j5Wc | [#281](https://github.com/bornaradusin/PC5/discussions/281) by volko04, 2026-11-01 |
 | Enlisted | 🛡️ Anti-cheat: can't run | 2.0.8 |  |  |  | It runs anti-cheat, which needs Windows' own kernel and can't run on the PS5, whichever copy. | [#234](https://github.com/bornaradusin/PC5/issues/234) by sahedmawlod479-glitch, 2026-11-01 |
