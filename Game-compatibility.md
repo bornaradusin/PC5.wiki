@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 134, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 8, 🧪 Needs testing 5, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 13.
+✅ Works perfectly 133, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 8, 🧪 Needs testing 5, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 13.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -138,7 +138,6 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Resident Evil 3: Nemesis (PC version SOURCENEXT) | ✅ Works perfectly | 2.1.9 |  |  |  |  | [#162](https://github.com/bornaradusin/PC5/issues/162) by cucurus123, 2026-10-29 |
 | RESIDENT EVIL 5 | 🔧 Fix out, needs testing | 2.1.8 |  |  |  | closed before showing anything | [#305](https://github.com/bornaradusin/PC5/issues/305) by thinkerbrain68-cpu, 2026-11-02 |
 | Retrace the Light | ✅ Works perfectly | 2.0.8 | v1.1.2755 | DualSense |  | game detechs dualsense ,60 fps https://imgup.uk/v/7ou6FwbT | [#248](https://github.com/bornaradusin/PC5/discussions/248) by volko04, 2026-11-01 |
-| Returnal | ✅ Works perfectly | 2.2.1 | 11083317 | DualSense | O jogo abre roda o início bem tem pequenos bugs de áudio as vezes diria que ta uns 70% jogável | O jogo não funciona na versão 2.2.1 pra cima do PC5 talvez os devs consertem ou talvez não como já e um jogo de ps5 no PC5 pra funciona | [#326](https://github.com/bornaradusin/PC5/discussions/326) by Nebula57-tech, 2026-11-02 |
 | Riddick EFBB | 🧪 Needs testing | 1.8.0 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#91](https://github.com/bornaradusin/PC5/issues/91) by stevewilson159, 2026-10-26 |
 | Risk of Rain 2 | ✅ Works perfectly | 1.4.0 |  | DualSense |  | Seems to work perfectly. I tried the splitscreen mod and it worked with two controllers as well | [#245](https://github.com/bornaradusin/PC5/discussions/245) by xDoughx, 2026-11-01 |
 | Ruined King A League of Legends Story | ✅ Works perfectly | 2.1.9 |  |  |  |  | [#288](https://github.com/bornaradusin/PC5/issues/288) by cerci123, 2026-11-01 |
