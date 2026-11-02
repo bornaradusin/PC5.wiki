@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 116, 🟡 Playable with issues 13, 🔧 Fix out, needs testing 4, 🔍 Being looked at 20, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 8.
+✅ Works perfectly 116, 🟡 Playable with issues 13, 🔧 Fix out, needs testing 4, 🔍 Being looked at 21, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 8.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -49,6 +49,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Dragon Age Origins | ✅ Works perfectly | 2.0.3 | GOG 1.05 | Keyboard & mouse |  | Tested 1080p, Max settings, 60fps | [#195](https://github.com/bornaradusin/PC5/discussions/195) by ReganW0lf, 2026-10-31; issue [#191](https://github.com/bornaradusin/PC5/issues/191) fixed |
 | DRAGON BALL FIGHTER Z | 🏪 Copy needs its store's app |  |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#188](https://github.com/bornaradusin/PC5/issues/188) by perry2323, 2026-10-31 |
 | dragon ball sparking zero | ✅ Works perfectly |  | Update v04.09.2026 | None | active pc5 option cpu sharing On for prevent Random Freezes that's all, The game runs Perfect! |  | [#189](https://github.com/bornaradusin/PC5/discussions/189) by perry2323, 2026-10-31 |
+| Dragon Ball Xenoverse 2 | 🔍 Being looked at | 2.1.3 |  |  |  | stopped with an error | [#293](https://github.com/bornaradusin/PC5/issues/293) by pineda147al-spec, 2026-11-02 |
 | Dune.Awakening-InsaneRamZes | 🔍 Being looked at | 2.1.1 |  |  |  | closed before showing anything | [#264](https://github.com/bornaradusin/PC5/issues/264) by piotr21l, 2026-11-01 |
 | Dying Light 2 Stay Human | 🔍 Being looked at | 2.1.1 |  |  |  | closed before showing anything | [#273](https://github.com/bornaradusin/PC5/issues/273) by testing2233, 2026-11-01 |
 | eFootball PES 2021 Season Update | 🔍 Being looked at | 2.1.1 |  |  |  | Unhandled page fault on read access to FFFFFFFFFFFFFFFF at PES2021.exe+0x3f9a60 (thread 0024); PC5 returned to launcher with a Wine error. | [#268](https://github.com/bornaradusin/PC5/issues/268) by nicolasmardonest-ops, 2026-11-01 |
