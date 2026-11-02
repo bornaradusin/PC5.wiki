@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 134, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 7, 🧪 Needs testing 5, 🏪 Copy needs its store's app 4, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 11.
+✅ Works perfectly 134, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 7, 🧪 Needs testing 5, 🏪 Copy needs its store's app 5, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 10.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -131,7 +131,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | ReCore - Definitive Edition | ✅ Works perfectly |  | CODEX-Last Version | DualSense |  |  | [#274](https://github.com/bornaradusin/PC5/discussions/274) by rifat1616rk-create, 2026-11-01 |
 | Red dead redemption | ✅ Works perfectly |  |  | Xbox controller |  |  | [#196](https://github.com/bornaradusin/PC5/discussions/196) by abdelalidzbmch-crypto, 2026-10-31 |
 | Replaced | ✅ Works perfectly | 1.8.0 | Steam, 1.0.1073 | None | Settings default |  | [#125](https://github.com/bornaradusin/PC5/discussions/125) by Alucard-92, 2026-10-28 |
-| requien | ❌ Unresolved: doesn't run | 1.6.5 |  |  |  | closed before showing anything | [#62](https://github.com/bornaradusin/PC5/issues/62) by TORNADONINJA2215, 2026-10-26 |
+| requien | 🏪 Copy needs its store's app | 1.6.5 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#62](https://github.com/bornaradusin/PC5/issues/62) by TORNADONINJA2215, 2026-10-26 |
 | Resident Evil 0 | ✅ Works perfectly | 2.1.0 | GOG 1.0 GOG HotFix | Xbox controller |  | All controllers work. Tested at 1920x1080, Max settings, 60FPS native. | [#256](https://github.com/bornaradusin/PC5/discussions/256) by ReganW0lf, 2026-11-01 |
 | Resident Evil (1996) | ✅ Works perfectly | 1.9.8 | GOG v1.0 Hotfix 4 | DualSense | 1.Fixed damaged-data error by importing the complete HKCU\Software\CAPCOM\RESIDENT EVIL registry settings from a working Windows installation into PC5's user.reg, changing Install Path to C:\Games\Resident Evil\. 2.Added the following to user.reg to fix black vertical screen line and off-centre videos: [Software\\Wine\\AppDefaults\\ResidentEvil.exe\\DllOverrides] "ddraw"="native,builtin" | 30 FPS, DualSense working, save/load working, videos and gameplay displaying correctly. | [#174](https://github.com/bornaradusin/PC5/discussions/174) by ReganW0lf, 2026-10-30 |
 | Resident Evil 2 Seamless HD v2.0 | ✅ Works perfectly | 2.1.0 | GOG | None |  | Working with xbox controller. Game looks great & runs at 30fps, 60fps with frame gen but slows down fmv. | [#254](https://github.com/bornaradusin/PC5/discussions/254) by ReganW0lf, 2026-11-01 |
