@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 129, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 2, 🔍 Being looked at 10, 🧪 Needs testing 5, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 13.
+✅ Works perfectly 130, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 2, 🔍 Being looked at 9, 🧪 Needs testing 5, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 13.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -75,7 +75,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Gaming Cafe Simulator | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Gaming Cafe Simulator – PC5 Compatibility Test ✅ Game launches successfully on a jailbroken PS5 using PC5. ✅ Main menu displays correctly. ✅ Gameplay works. ✅ Graphics render correctly. ✅ Game is fully playable during testing. ❌ Keyboard input does not work. Overall: The game works very well on PC5. The only issue encountered was the keyboard not responding. No other problems were observed during testing. Status: Playable with issues (keyboard support). | [#154](https://github.com/bornaradusin/PC5/discussions/154) by manoesabourin488-ui, 2026-10-29 |
 | Gears 5 | 🏪 Copy needs its store's app | 2.0.8 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#235](https://github.com/bornaradusin/PC5/issues/235) by zinboq-blip, 2026-11-01 |
 | Gears of War E-Day | 🟡 Playable with issues | 2.1.3 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28 |
-| gears tactics | 🔍 Being looked at | 2.1.1 |  |  |  | Stops with an error | [#279](https://github.com/bornaradusin/PC5/issues/279) by volko04, 2026-11-01 |
+| gears tactics | ✅ Works perfectly | 2.2.2 |  |  |  |  | [#279](https://github.com/bornaradusin/PC5/issues/279) by volko04, 2026-11-01 |
 | GetsuFumaDen: Undying Moon | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | Starts, but isn't playable | [#232](https://github.com/bornaradusin/PC5/issues/232) by codyng, 2026-11-01 |
 | Grand Theft Auto IV - The Complete Edition | ✅ Works perfectly | 2.1.9 |  |  |  |  | [#298](https://github.com/bornaradusin/PC5/issues/298) by sahedmawlod479-glitch, 2026-11-02; also [#270](https://github.com/bornaradusin/PC5/discussions/270) ✅ Works perfectly; issue [#203](https://github.com/bornaradusin/PC5/issues/203) this copy needs its store's app |
 | Grim Dawn | ✅ Works perfectly | 2.0.0 | 1.3.1.1 | Xbox controller | Select the executable in x64/ directory as the program to run. | Check the "Enable non-Steam gamepad" in the game's settings | [#190](https://github.com/bornaradusin/PC5/discussions/190) by SuperLeiyan, 2026-10-31; also [#28](https://github.com/bornaradusin/PC5/discussions/28) ✅ Works perfectly |
