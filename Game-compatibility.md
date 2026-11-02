@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 135, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 7, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 9.
+✅ Works perfectly 136, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 7, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 9.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -152,6 +152,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Serious Sam Shatterverse | ✅ Works perfectly |  | ElAmigos-latest update | DualSense |  |  | [#271](https://github.com/bornaradusin/PC5/discussions/271) by rifat1616rk-create, 2026-11-01 |
 | Shattered Pixel Dungeon | ✅ Works perfectly | 1.8.8 |  |  |  | A new game starts from PC5 1.8.8. | [#93](https://github.com/bornaradusin/PC5/issues/93) by Theuniquejimmy, 2026-10-26 |
 | Silence of the Siren | ✅ Works perfectly | 2.1.8 | 1.0.8 | Keyboard & mouse |  |  | [#310](https://github.com/bornaradusin/PC5/discussions/310) by gaoyimin1980, 2026-11-02 |
+| Silver Pines | ✅ Works perfectly | 2.2.1 | Silver Pines v20261016-P2P | Xbox controller | default | runs solid 60 fps save/load working https://imgup.uk/v/BEulweHN | [#330](https://github.com/bornaradusin/PC5/discussions/330) by volko04, 2026-11-02 |
 | Songs of Conquest Yulan | ✅ Works perfectly | 2.1.8 | 1.10.0 | Xbox controller |  |  | [#309](https://github.com/bornaradusin/PC5/discussions/309) by gaoyimin1980, 2026-11-02 |
 | Sons of the Forest | ✅ Works perfectly | 1.9.2 |  |  | Lower texture quality and the other graphics settings in the game's options. | Very demanding: it uses nearly all 8 GB of graphics memory and crashed loading a new game until the graphics were lowered. | [#139](https://github.com/bornaradusin/PC5/issues/139) by marto2183, 2026-10-28 |
 | Space Channel 5 part 2 | ✅ Works perfectly | 2.0.8 | windows version | None | run framegenerator, because game is running in 30fps |  | [#251](https://github.com/bornaradusin/PC5/discussions/251) by majkpe, 2026-11-01 |
