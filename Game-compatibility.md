@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 117, 🟡 Playable with issues 13, 🔧 Fix out, needs testing 4, 🔍 Being looked at 21, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 8.
+✅ Works perfectly 117, 🟡 Playable with issues 14, 🔧 Fix out, needs testing 4, 🔍 Being looked at 21, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 8.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -42,6 +42,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | clone hero | 🟡 Playable with issues | 2.0.7 | windows store | Keyboard & mouse | dongle is not detected so I cannot play with the guitar |  | [#223](https://github.com/bornaradusin/PC5/discussions/223) by rilho461-boop, 2026-10-31 |
 | Conflict - Desert Storm | ✅ Works perfectly | 1.9.2 | GOG | Keyboard & mouse |  | * Status: 100% Working * Performance: Stable * Stability: Excellent * Controls: Keyboard & Mouse * Crashes: None * Gameplay: No issues encountered | [#147](https://github.com/bornaradusin/PC5/discussions/147) by youss17x, 2026-10-28 |
 | Crashlands 2 | ✅ Works perfectly | 1.6.2 |  | DualSense |  |  | [#48](https://github.com/bornaradusin/PC5/discussions/48) by Theuniquejimmy, 2026-10-25 |
+| Dead Space 2 | 🟡 Playable with issues | 2.1.4 | 1.1 | Xbox controller |  | 能1440p游玩，但不能存档，控制器只能Xbox模式 | [#297](https://github.com/bornaradusin/PC5/discussions/297) by hywei2026, 2026-11-02 |
 | Deep Rock Galactic Survivor | ✅ Works perfectly | 1.6.5 | Steam | DualSense |  |  | [#54](https://github.com/bornaradusin/PC5/discussions/54) by PsiFactors, 2026-10-25 |
 | Diablo 1 HD Mod (Belzebub) | ✅ Works perfectly | 1.6.0 | GOG 1.045 | Keyboard & mouse |  | 1920x1080, native 60fps | [#130](https://github.com/bornaradusin/PC5/discussions/130) by ReganW0lf, 2026-10-28 |
 | Diablo + Hellfire | ✅ Works perfectly | 1.6.0 | GOG 1.09 Hellfire v4 | Mouse & Keyboard |  | 1920x1080, native 60fps | [#129](https://github.com/bornaradusin/PC5/discussions/129) by ReganW0lf, 2026-10-28 |
