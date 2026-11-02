@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 125, 🟡 Playable with issues 14, 🔧 Fix out, needs testing 1, 🔍 Being looked at 14, 🧪 Needs testing 4, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 10.
+✅ Works perfectly 126, 🟡 Playable with issues 14, 🔧 Fix out, needs testing 1, 🔍 Being looked at 14, 🧪 Needs testing 4, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 10.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -77,6 +77,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Grim Dawn | ✅ Works perfectly | 2.0.0 | 1.3.1.1 | Xbox controller | Select the executable in x64/ directory as the program to run. | Check the "Enable non-Steam gamepad" in the game's settings | [#190](https://github.com/bornaradusin/PC5/discussions/190) by SuperLeiyan, 2026-10-31; also [#28](https://github.com/bornaradusin/PC5/discussions/28) ✅ Works perfectly |
 | Halo: Combat Evolved | ✅ Works perfectly | 1.8.7 | GOG with Patch 1.10 | DualSense | Required importing the original Windows product-key registry values (PID and DigitalProductID) into Wine's system.reg to pass the product-key check. | Max settings, 60fps native, Everything works perfect. | [#122](https://github.com/bornaradusin/PC5/discussions/122) by ReganW0lf, 2026-10-28 |
 | Hearts of Iron IV | ✅ Works perfectly | 2.0.5 |  |  |  | Waiting for a test with PC5 2.0.3: its Steam emulator may let this copy start, though its OnlineFix add-on expects the real Steam. | [#39](https://github.com/bornaradusin/PC5/issues/39) by JamessSmith001, 2026-10-25 |
+| Heroes of Might and Magic - Horn of the Abyss | ✅ Works perfectly | 2.1.8 | 1.8.0 | Keyboard & mouse |  |  | [#311](https://github.com/bornaradusin/PC5/discussions/311) by gaoyimin1980, 2026-11-02 |
 | Heroes of Might and Magic: Olden Era | ✅ Works perfectly | 2.0.5 |  |  |  |  | [#160](https://github.com/bornaradusin/PC5/issues/160) by gaoyimin1980, 2026-10-29; issue [#104](https://github.com/bornaradusin/PC5/issues/104) fixed |
 | Hitman: Blood Money | ✅ Works perfectly | 1.7.0 | GOG, 1.2 | Xbox controller | I added Xinput xbox controller support for the game | I tested Hitman: Blood Money on PC5 and it works extremely well. * Performance: Excellent * Stability: Very stable * Graphics: No issues * Controller: No issues * Crashes: None * Overall: 100% Working The game runs perfectly on PC5 without any problems so far. This may also be useful as a compatibility reference when investigating other older PC games. Thank you for the great work on PC5! | [#88](https://github.com/bornaradusin/PC5/discussions/88) by youss17x, 2026-10-26 |
 | Huntdown | ✅ Works perfectly | 2.0.8 | windows version | DualSense |  |  | [#252](https://github.com/bornaradusin/PC5/discussions/252) by majkpe, 2026-11-01 |
