@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 117, 🟡 Playable with issues 14, 🔧 Fix out, needs testing 4, 🔍 Being looked at 22, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 8.
+✅ Works perfectly 118, 🟡 Playable with issues 14, 🔧 Fix out, needs testing 4, 🔍 Being looked at 21, 🧪 Needs testing 1, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 3, ❌ Unresolved: doesn't run 8.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Log Riders | ✅ Works perfectly | 2.0.7 | GOG v1.071 | DualSense | It doesn't detect the Xbox controller mode properly, set it to DualSense. | It runs at 60 fps at any resolution you set. | [#225](https://github.com/bornaradusin/PC5/discussions/225) by JKeyRandom, 2026-10-31 |
 | Lost Eidolons Veil of the Witch | ✅ Works perfectly | 1.6.2 |  | DualSense | added a launch.txt file that contained "-pcplatform steam". |  | [#66](https://github.com/bornaradusin/PC5/discussions/66) by Theuniquejimmy, 2026-10-26 |
 | Majogami | ❌ Unresolved: doesn't run | 1.8.7 |  |  |  | Waiting for a test with PC5 2.0.3: its Steam emulator answers the game's "start through Steam" check. | [#114](https://github.com/bornaradusin/PC5/issues/114) by JKeyRandom, 2026-10-27 |
-| Marvels SpiderMan Remastered | 🔍 Being looked at | 2.1.1 |  |  |  | nothing went wrong that PC5 could see | [#275](https://github.com/bornaradusin/PC5/issues/275) by hauntix, 2026-11-01 |
+| Marvels SpiderMan Remastered | ✅ Works perfectly | 2.1.4 |  |  |  |  | [#275](https://github.com/bornaradusin/PC5/issues/275) by hauntix, 2026-11-01 |
 | Max Payne 3 | 🟡 Playable with issues | 2.1.2 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#262](https://github.com/bornaradusin/PC5/issues/262) by karlik-marx, 2026-11-01; also [#45](https://github.com/bornaradusin/PC5/discussions/45) 🟡 Playable with issues |
 | Megabonk | ✅ Works perfectly | 1.4 | 1.0.69 | Xbox controller |  |  | [#27](https://github.com/bornaradusin/PC5/discussions/27) by Saturianin, 2026-10-25 |
 | Mega Man Regenesis | ✅ Works perfectly | 1.0 | 1.0.5 | DualSense |  |  | [#80](https://github.com/bornaradusin/PC5/discussions/80) by jei987, 2026-10-26 |
