@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 121, 🟡 Playable with issues 14, 🔧 Fix out, needs testing 3, 🔍 Being looked at 17, 🧪 Needs testing 2, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 8.
+✅ Works perfectly 122, 🟡 Playable with issues 14, 🔧 Fix out, needs testing 3, 🔍 Being looked at 16, 🧪 Needs testing 2, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 8.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -168,7 +168,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Trinity Fusion | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#33](https://github.com/bornaradusin/PC5/discussions/33) by Theuniquejimmy, 2026-10-25 |
 | Under the Island | ✅ Works perfectly | 1.8.5 |  | DualSense |  |  | [#107](https://github.com/bornaradusin/PC5/discussions/107) by Theuniquejimmy, 2026-10-27 |
 | The Walking Dead: The Telltale Definitive Edition | ✅ Works perfectly | 2.1.1 |  | DualSense | Fullhd | It works well and is stable. | [#266](https://github.com/bornaradusin/PC5/discussions/266) by KorsanTaksici, 2026-11-01 |
-| Warcraft III Frozen Throne | 🔍 Being looked at | 2.1.3 |  |  |  | closed before showing anything | [#292](https://github.com/bornaradusin/PC5/issues/292) by cupben, 2026-11-02 |
+| Warcraft III Frozen Throne | ✅ Works perfectly | 2.1.8 |  |  |  |  | [#292](https://github.com/bornaradusin/PC5/issues/292) by cupben, 2026-11-02 |
 | Warriors Orochi 3 Ultimate Definitive Edition | ✅ Works perfectly | 1.9.8 | 1.0.0.1 | Xbox controller |  |  | [#172](https://github.com/bornaradusin/PC5/discussions/172) by SuperLeiyan, 2026-10-30 |
 | WheelMates | 🔧 Fix out, needs testing |  |  |  |  | Waiting for a test with PC5 2.0.3, with a steam_appid.txt containing 3905450 beside the game's .exe: its Steam emulator may pass the game's Steam check. | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
 | Windrose | 🔍 Being looked at | 1.9.2 |  |  |  | Closes before showing anything | [#143](https://github.com/bornaradusin/PC5/issues/143) by zedfour, 2026-10-28 |
