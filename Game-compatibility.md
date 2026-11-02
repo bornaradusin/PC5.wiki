@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 126, 🟡 Playable with issues 14, 🔧 Fix out, needs testing 4, 🔍 Being looked at 11, 🧪 Needs testing 4, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 10.
+✅ Works perfectly 127, 🟡 Playable with issues 14, 🔧 Fix out, needs testing 3, 🔍 Being looked at 11, 🧪 Needs testing 4, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 10.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -135,7 +135,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Retrace the Light | ✅ Works perfectly | 2.0.8 | v1.1.2755 | DualSense |  | game detechs dualsense ,60 fps https://imgup.uk/v/7ou6FwbT | [#248](https://github.com/bornaradusin/PC5/discussions/248) by volko04, 2026-11-01 |
 | Riddick EFBB | 🧪 Needs testing | 1.8.0 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#91](https://github.com/bornaradusin/PC5/issues/91) by stevewilson159, 2026-10-26 |
 | Risk of Rain 2 | ✅ Works perfectly | 1.4.0 |  | DualSense |  | Seems to work perfectly. I tried the splitscreen mod and it worked with two controllers as well | [#245](https://github.com/bornaradusin/PC5/discussions/245) by xDoughx, 2026-11-01 |
-| Ruined King A League of Legends Story | 🔧 Fix out, needs testing | 2.1.2 |  |  |  | Closes before showing anything | [#288](https://github.com/bornaradusin/PC5/issues/288) by cerci123, 2026-11-01 |
+| Ruined King A League of Legends Story | ✅ Works perfectly | 2.1.9 |  |  |  |  | [#288](https://github.com/bornaradusin/PC5/issues/288) by cerci123, 2026-11-01 |
 | ryse son of rome | ✅ Works perfectly | 2.1.1 | steam | DualSense |  | somehow game detechs adaptive triggers, tried 2k its works https://imgup.uk/v/XCmd4fJR | [#261](https://github.com/bornaradusin/PC5/discussions/261) by volko04, 2026-11-01 |
 | Sable | ✅ Works perfectly | 2.0.2 |  | DualSense |  | runs well 1080p 60 | [#208](https://github.com/bornaradusin/PC5/discussions/208) by volko04, 2026-10-31 |
 | The Saboteur | ✅ Works perfectly | 1.9.2 | GOG, v1.3 | Xbox controller | Important Setup Note There is a specific procedure that allows the game to run with the desired graphics settings: 1. Before launching the game, go to the game’s settings in PC5. 2. Select Manage. 3. Select Change Program. 4. Choose VideoSetup.exe. 5. Launch it and configure the desired graphics settings and resolution. 6. After configuring the settings, return to Change Program. 7. Change the selected program back to TheSaboteur.exe. 8. Launch the game. | * Status: 100% Playable * Graphics: Maximum settings * Performance: Excellent * FPS: Generally stable, with occasional drops when using maximum graphics settings * Frame Generation: When enabled, the game becomes completely stable at 60 FPS * Stability: Very high * Controller: Xbox Controller works well * Crashes: None * Gameplay: No issues encountered | [#141](https://github.com/bornaradusin/PC5/discussions/141) by youss17x, 2026-10-28 |
