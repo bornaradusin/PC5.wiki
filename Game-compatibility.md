@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 122, 🟡 Playable with issues 14, 🔧 Fix out, needs testing 3, 🔍 Being looked at 16, 🧪 Needs testing 2, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 9.
+✅ Works perfectly 123, 🟡 Playable with issues 14, 🔧 Fix out, needs testing 2, 🔍 Being looked at 16, 🧪 Needs testing 2, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 9.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -89,7 +89,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Last Epoch | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Takes awhile to install since thousands of small files but it's not stuck. | [#151](https://github.com/bornaradusin/PC5/discussions/151) by Theuniquejimmy, 2026-10-28 |
 | The Last of Us Part II | 🔍 Being looked at | 2.1.1 |  |  |  | stopped with an error | [#276](https://github.com/bornaradusin/PC5/issues/276) by mohem8ad, 2026-11-01 |
 | The Legend of Enveloped Demons | ✅ Works perfectly | 2.1.5 |  |  |  |  | [#290](https://github.com/bornaradusin/PC5/issues/290) by cupben, 2026-11-01 |
-| Lego LOTR | 🔧 Fix out, needs testing | 1.9.8 |  |  |  | Closes before showing anything | [#175](https://github.com/bornaradusin/PC5/issues/175) by Theuniquejimmy, 2026-10-30 |
+| Lego LOTR | ✅ Works perfectly | 2.1.8 |  |  |  |  | [#175](https://github.com/bornaradusin/PC5/issues/175) by Theuniquejimmy, 2026-10-30 |
 | Log Riders | ✅ Works perfectly | 2.0.7 | GOG v1.071 | DualSense | It doesn't detect the Xbox controller mode properly, set it to DualSense. | It runs at 60 fps at any resolution you set. | [#225](https://github.com/bornaradusin/PC5/discussions/225) by JKeyRandom, 2026-10-31 |
 | Lost Eidolons Veil of the Witch | ✅ Works perfectly | 1.6.2 |  | DualSense | added a launch.txt file that contained "-pcplatform steam". |  | [#66](https://github.com/bornaradusin/PC5/discussions/66) by Theuniquejimmy, 2026-10-26 |
 | Majogami | ❌ Unresolved: doesn't run | 1.8.7 |  |  |  | Waiting for a test with PC5 2.0.3: its Steam emulator answers the game's "start through Steam" check. | [#114](https://github.com/bornaradusin/PC5/issues/114) by JKeyRandom, 2026-10-27 |
