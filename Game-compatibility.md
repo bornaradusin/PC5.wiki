@@ -2,12 +2,13 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 136, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 8, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 9.
+✅ Works perfectly 137, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 8, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 9.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 007 First Light | ✅ Works perfectly | 2.1.0 |  | Xbox controller | Tested configuration: 1. Start `Retail/007FirstLight.exe`. 2. Graphics API: **Auto**. 3. Resolution: **1920 × 1080**. 4. Frame generation: **On**. 5. CPU sharing: **Off**. 6. Memory: **Auto**. No additional launch arguments. | - **Gameplay:** introduction passed, shader compilation completed and a gameplay session tested. No issues reported during that section. - **Sound:** working. - **Resolution:** 1920 × 1080. - **Performance:** frame generation enabled; FPS and test duration 60 fps. - **Save/load:** not yet confirmed. - **Setup:** PS5 firmware 10.60. | [#258](https://github.com/bornaradusin/PC5/discussions/258) by swizzbeatz, 2026-11-01 |
 | Ace Combat Assault Horizon Enhanced Edition | ✅ Works perfectly | 2.0.7 |  | DualSense |  |  | [#217](https://github.com/bornaradusin/PC5/discussions/217) by swizzbeatz, 2026-10-31 |
+| Age of Barbarians Chronicles | ✅ Works perfectly | 2.2.2 |  | Xbox controller |  |  | [#332](https://github.com/bornaradusin/PC5/discussions/332) by JKeyRandom, 2026-11-02 |
 | Aggelos 2 | ✅ Works perfectly | 2.2.1 |  | Xbox controller |  | Game runs now good. No more slowdon in the menu. | [#327](https://github.com/bornaradusin/PC5/discussions/327) by cerci123, 2026-11-02; issue [#218](https://github.com/bornaradusin/PC5/issues/218) fixed |
 | Alabaster dawn | ❌ Unresolved: doesn't run | 2.1.9 |  |  |  | Closes before showing anything | [#315](https://github.com/bornaradusin/PC5/issues/315) by cerci123, 2026-11-02 |
 | Alice Madness Returns | ✅ Works perfectly | 2.0.4 | Build 20220114 | Xbox controller | On the first launch, you need to select control via keyboard and mouse to enter the name at the very beginning. After that, you can switch to the gamepad. |  | [#202](https://github.com/bornaradusin/PC5/discussions/202) by Saturianin, 2026-10-31 |
