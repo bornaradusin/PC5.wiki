@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 129, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 2, 🔍 Being looked at 10, 🧪 Needs testing 5, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 12.
+✅ Works perfectly 129, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 2, 🔍 Being looked at 11, 🧪 Needs testing 5, 🏪 Copy needs its store's app 3, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 12.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -69,6 +69,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Fallout 4: Game of the Year Edition | ✅ Works perfectly | 1.9.8 | GOG v1.10.163.0 | DualSense |  | Tested 1920x1080, max settings, native 60fps with drops into the 30's in heavy Boston areas. 60fps with frame gen but has character transparency bug when turning the camera at fast speeds in 3rd person. | [#170](https://github.com/bornaradusin/PC5/discussions/170) by ReganW0lf, 2026-10-30 |
 | Far Cry | ✅ Works perfectly | 2.0.5 | Steam, 1.4 | Keyboard & mouse |  | Far Cry now runs perfectly in my testing. The previous texture problems and graphical artifacts are resolved, and performance is very good. | [#205](https://github.com/bornaradusin/PC5/discussions/205) by youss17x, 2026-10-31; issue [#119](https://github.com/bornaradusin/PC5/issues/119) fixed |
 | Far Cry 2 Fortune's Edition | ✅ Works perfectly | 1.8.7 | GOG | DualSense |  | Max settings at 1440p 60fps native, Max 4K 55fps native, Max 4K frame gen 60fps. Movies work. Save & load Working. | [#121](https://github.com/bornaradusin/PC5/discussions/121) by ReganW0lf, 2026-10-28 |
+| Forza Horizon 6 | 🔍 Being looked at | 1.9.8 |  |  |  | closed before showing anything | [#323](https://github.com/bornaradusin/PC5/issues/323) by geektechnophile, 2026-11-02 |
 | forza horzion 6 | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | Freezes, or has to be closed | [#233](https://github.com/bornaradusin/PC5/issues/233) by sahedmawlod479-glitch, 2026-11-01 |
 | Friday night funkin: vs impostor legacy | ✅ Works perfectly | 1.6.5 |  | Keyboard & mouse |  | Não mexi em Nada só abri e funcionou perfeitamente Jogo roda em 60 fps ou mais tranquilamente | [#64](https://github.com/bornaradusin/PC5/discussions/64) by TORNADONINJA2215, 2026-10-26 |
 | Gaming Cafe Simulator | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Gaming Cafe Simulator – PC5 Compatibility Test ✅ Game launches successfully on a jailbroken PS5 using PC5. ✅ Main menu displays correctly. ✅ Gameplay works. ✅ Graphics render correctly. ✅ Game is fully playable during testing. ❌ Keyboard input does not work. Overall: The game works very well on PC5. The only issue encountered was the keyboard not responding. No other problems were observed during testing. Status: Playable with issues (keyboard support). | [#154](https://github.com/bornaradusin/PC5/discussions/154) by manoesabourin488-ui, 2026-10-29 |
