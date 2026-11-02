@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 139, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 9, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 9.
+✅ Works perfectly 140, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 9, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 9.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -96,6 +96,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Killer Instinct | ✅ Works perfectly |  | MULTi8-ElAmigos-latest update | DualSense |  |  | [#269](https://github.com/bornaradusin/PC5/discussions/269) by rifat1616rk-create, 2026-11-01 |
 | Last Epoch | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Takes awhile to install since thousands of small files but it's not stuck. | [#151](https://github.com/bornaradusin/PC5/discussions/151) by Theuniquejimmy, 2026-10-28 |
 | The Last of Us Part II | ❌ Unresolved: doesn't run | 2.1.1 |  |  |  | stopped with an error | [#276](https://github.com/bornaradusin/PC5/issues/276) by mohem8ad, 2026-11-01 |
+| Legacy of Kain - Ascendance | ✅ Works perfectly | 2.2.2 | GOG | DualSense |  |  | [#337](https://github.com/bornaradusin/PC5/discussions/337) by JKeyRandom, 2026-11-02 |
 | The Legend of Enveloped Demons | ✅ Works perfectly | 2.1.5 |  |  |  |  | [#290](https://github.com/bornaradusin/PC5/issues/290) by cupben, 2026-11-01 |
 | Lego LOTR | ✅ Works perfectly | 2.1.8 |  |  |  |  | [#175](https://github.com/bornaradusin/PC5/issues/175) by Theuniquejimmy, 2026-10-30 |
 | Log Riders | ✅ Works perfectly | 2.0.7 | GOG v1.071 | DualSense | It doesn't detect the Xbox controller mode properly, set it to DualSense. | It runs at 60 fps at any resolution you set. | [#225](https://github.com/bornaradusin/PC5/discussions/225) by JKeyRandom, 2026-10-31 |
