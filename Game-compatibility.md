@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 136, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 7, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 9.
+✅ Works perfectly 136, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 8, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 9.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -77,6 +77,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Gears of War E-Day | 🟡 Playable with issues | 2.1.3 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28 |
 | gears tactics | ✅ Works perfectly | 2.2.1 |  |  |  |  | [#279](https://github.com/bornaradusin/PC5/issues/279) by volko04, 2026-11-01 |
 | GetsuFumaDen: Undying Moon | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | Starts, but isn't playable | [#232](https://github.com/bornaradusin/PC5/issues/232) by codyng, 2026-11-01 |
+| Godfall | 🔍 Being looked at | 2.2.1 |  |  |  | Starts, but isn't playable | [#331](https://github.com/bornaradusin/PC5/issues/331) by volko04, 2026-11-02 |
 | Grand Theft Auto IV - The Complete Edition | ✅ Works perfectly | 2.1.9 |  |  |  |  | [#298](https://github.com/bornaradusin/PC5/issues/298) by sahedmawlod479-glitch, 2026-11-02; also [#270](https://github.com/bornaradusin/PC5/discussions/270) ✅ Works perfectly; issue [#203](https://github.com/bornaradusin/PC5/issues/203) this copy needs its store's app |
 | Grim Dawn | ✅ Works perfectly | 2.0.0 | 1.3.1.1 | Xbox controller | Select the executable in x64/ directory as the program to run. | Check the "Enable non-Steam gamepad" in the game's settings | [#190](https://github.com/bornaradusin/PC5/discussions/190) by SuperLeiyan, 2026-10-31; also [#28](https://github.com/bornaradusin/PC5/discussions/28) ✅ Works perfectly |
 | Halo: Combat Evolved | ✅ Works perfectly | 1.8.7 | GOG with Patch 1.10 | DualSense | Required importing the original Windows product-key registry values (PID and DigitalProductID) into Wine's system.reg to pass the product-key check. | Max settings, 60fps native, Everything works perfect. | [#122](https://github.com/bornaradusin/PC5/discussions/122) by ReganW0lf, 2026-10-28 |
