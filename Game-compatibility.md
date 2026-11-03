@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 167, 🟡 Playable with issues 16, 🔧 Fix out, needs testing 1, 🔍 Being looked at 17, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
+✅ Works perfectly 168, 🟡 Playable with issues 16, 🔧 Fix out, needs testing 1, 🔍 Being looked at 17, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -81,6 +81,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Fallout 4: Game of the Year Edition | ✅ Works perfectly | 1.9.8 | GOG v1.10.163.0 | DualSense |  | Tested 1920x1080, max settings, native 60fps with drops into the 30's in heavy Boston areas. 60fps with frame gen but has character transparency bug when turning the camera at fast speeds in 3rd person. | [#170](https://github.com/bornaradusin/PC5/discussions/170) by ReganW0lf, 2026-10-30 |
 | Far Cry | ✅ Works perfectly | 2.2.4 |  |  |  |  | [#358](https://github.com/bornaradusin/PC5/issues/358) by ReganW0lf, 2026-11-03; also [#205](https://github.com/bornaradusin/PC5/discussions/205) ✅ Works perfectly; issue [#119](https://github.com/bornaradusin/PC5/issues/119) fixed |
 | Far Cry 2 Fortune's Edition | ✅ Works perfectly | 1.8.7 | GOG | DualSense |  | Max settings at 1440p 60fps native, Max 4K 55fps native, Max 4K frame gen 60fps. Movies work. Save & load Working. | [#121](https://github.com/bornaradusin/PC5/discussions/121) by ReganW0lf, 2026-10-28 |
+| Final Fight Ultimate LNS | ✅ Works perfectly | 2.2.5 | OpenBOR | Xbox controller |  | Had to manually use a keyboard to map the controller in game settings for it to be playable. Game runs great, hopefully next update can be fully playable with controller enabled. | [#390](https://github.com/bornaradusin/PC5/discussions/390) by randymarshda3rd, 2026-11-03 |
 | Flashing Lights | ✅ Works perfectly | 2.2.4 |  |  |  |  | [#338](https://github.com/bornaradusin/PC5/issues/338) by JKeyRandom, 2026-11-02 |
 | Forza Horizon 6 | ❌ Unresolved: doesn't run | 1.9.8 |  |  |  | Stops a second after Play: its copy protection makes its own system calls, which the PS5 ends at once (kernel log: SYSTEM_ILLEGAL_FUNCTION_CALL inside forzahorizon6.exe) | [#323](https://github.com/bornaradusin/PC5/issues/323) by geektechnophile, 2026-11-02 |
 | forza horzion 6 | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | Freezes, or has to be closed | [#233](https://github.com/bornaradusin/PC5/issues/233) by sahedmawlod479-glitch, 2026-11-01 |
