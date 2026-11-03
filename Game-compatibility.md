@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 160, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 10, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
+✅ Works perfectly 161, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 10, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -49,6 +49,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | clone hero | 🟡 Playable with issues | 2.0.7 | windows store | Keyboard & mouse | dongle is not detected so I cannot play with the guitar |  | [#223](https://github.com/bornaradusin/PC5/discussions/223) by rilho461-boop, 2026-10-31 |
 | Conflict - Desert Storm | ✅ Works perfectly | 1.9.2 | GOG | Keyboard & mouse |  | * Status: 100% Working * Performance: Stable * Stability: Excellent * Controls: Keyboard & Mouse * Crashes: None * Gameplay: No issues encountered | [#147](https://github.com/bornaradusin/PC5/discussions/147) by youss17x, 2026-10-28 |
 | Crashlands 2 | ✅ Works perfectly | 1.6.2 |  | DualSense |  |  | [#48](https://github.com/bornaradusin/PC5/discussions/48) by Theuniquejimmy, 2026-10-25 |
+| Darksiders III | ✅ Works perfectly | 2.2.5 |  | Xbox controller |  |  | [#372](https://github.com/bornaradusin/PC5/discussions/372) by majkpe, 2026-11-03 |
 | Dead Space 2 | 🟡 Playable with issues | 2.1.4 | 1.1 | Xbox controller |  | 能1440p游玩，但不能存档，控制器只能Xbox模式 | [#297](https://github.com/bornaradusin/PC5/discussions/297) by hywei2026, 2026-11-02; issue [#351](https://github.com/bornaradusin/PC5/issues/351) open |
 | Deep Rock Galactic Survivor | ✅ Works perfectly | 1.6.5 | Steam | DualSense |  |  | [#54](https://github.com/bornaradusin/PC5/discussions/54) by PsiFactors, 2026-10-25 |
 | Diablo 1 HD Mod (Belzebub) | ✅ Works perfectly | 1.6.0 | GOG 1.045 | Keyboard & mouse |  | 1920x1080, native 60fps | [#130](https://github.com/bornaradusin/PC5/discussions/130) by ReganW0lf, 2026-10-28 |
