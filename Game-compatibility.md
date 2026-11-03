@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 171, 🟡 Playable with issues 16, 🔧 Fix out, needs testing 1, 🔍 Being looked at 18, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
+✅ Works perfectly 171, 🟡 Playable with issues 16, 🔧 Fix out, needs testing 1, 🔍 Being looked at 19, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -137,6 +137,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Motor slice | ✅ Works perfectly | 1.6.5 |  | Xbox controller | Não mexi em nada só abri e joguei perfeitamente |  | [#63](https://github.com/bornaradusin/PC5/discussions/63) by TORNADONINJA2215, 2026-10-26 |
 | Naruto x Boruto Storm Connections | ✅ Works perfectly | 2.2.4 | Cracked | Xbox controller |  |  | [#359](https://github.com/bornaradusin/PC5/discussions/359) by narilala100, 2026-11-03 |
 | Necesse | 🔍 Being looked at | 1.8.7 |  |  |  | Starts, but isn't playable | [#149](https://github.com/bornaradusin/PC5/issues/149) by Theuniquejimmy, 2026-10-28 |
+| Need for speed heat | 🔍 Being looked at | 2.2.5 |  |  |  | Nothing | [#397](https://github.com/bornaradusin/PC5/issues/397) by Amirhossein9869, 2026-11-03 |
 | Need For Speed: Most Wanted | ✅ Works perfectly | 1.6.2 | v1.3 | Xbox controller | Need to download and paste this into the game directory under prefix. https://github.com/xan1242/NFS-XtendedInput |  | [#40](https://github.com/bornaradusin/PC5/discussions/40) by bornaradusin, 2026-10-25 |
 | Need for Speed Most Wanted (2012) | 🟡 Playable with issues | 1.6.0 |  | Xbox controller |  | Launches and plays fine with some frame dips at maxed out settings. Generally they are negligible | [#46](https://github.com/bornaradusin/PC5/discussions/46) by karlik-marx, 2026-10-25 |
 | Omikron - The Nomad Soul | 🔍 Being looked at | 2.2.5 |  |  |  | stopped with an error | [#375](https://github.com/bornaradusin/PC5/issues/375) by jg88-create, 2026-11-03 |
