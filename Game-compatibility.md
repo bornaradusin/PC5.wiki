@@ -72,7 +72,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Elementallis | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#25](https://github.com/bornaradusin/PC5/discussions/25) by Theuniquejimmy, 2026-10-25 |
 | End of Abyss | ✅ Works perfectly | 2.1.1 | v1.0.1.8 | DualSense |  | 1080p-epic-60 fps https://imgup.uk/v/DkwHCpxP https://www.youtube.com/watch?v=JcdAaA4j5Wc | [#281](https://github.com/bornaradusin/PC5/discussions/281) by volko04, 2026-11-01 |
 | Enlisted | 🛡️ Anti-cheat: can't run | 2.0.8 |  |  |  | It runs anti-cheat, which needs Windows' own kernel and can't run on the PS5, whichever copy. | [#234](https://github.com/bornaradusin/PC5/issues/234) by sahedmawlod479-glitch, 2026-11-01 |
-| Enshrouded | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#30](https://github.com/bornaradusin/PC5/discussions/30) by Theuniquejimmy, 2026-10-25 |
+| Enshrouded | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#30](https://github.com/bornaradusin/PC5/discussions/30) by Theuniquejimmy, 2026-10-25; issue [#400](https://github.com/bornaradusin/PC5/issues/400) open |
 | Enslaved | ✅ Works perfectly | 2.2.2 | Steamrip | Xbox controller |  | Maxima calidad. 60 fps estables | [#350](https://github.com/bornaradusin/PC5/discussions/350) by ronrivas18-jpg, 2026-11-03 |
 | Euro Truck Simulator 2 | ✅ Works perfectly | 2.2.2 |  |  |  |  | [#344](https://github.com/bornaradusin/PC5/issues/344) by AC-Lover, 2026-11-03; also [#237](https://github.com/bornaradusin/PC5/discussions/237) 🟡 Playable with issues |
 | Fallout | ✅ Works perfectly | 1.9.3 |  |  | △ › Graphics › Graphics API: WineD3D. | Fallout and Fallout 2 work from PC5 1.9.3. | [#95](https://github.com/bornaradusin/PC5/issues/95) by ReganW0lf, 2026-10-27 |
