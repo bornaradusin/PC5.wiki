@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 145, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 12, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 9.
+✅ Works perfectly 146, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 12, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 9.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -129,6 +129,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Out of Sight | ✅ Works perfectly | 2.2.2 | Steam | DualSense |  |  | [#336](https://github.com/bornaradusin/PC5/discussions/336) by JKeyRandom, 2026-11-02 |
 | over the hill | ✅ Works perfectly | 1.8 |  | DualSense |  |  | [#133](https://github.com/bornaradusin/PC5/discussions/133) by play2free, 2026-10-28; also [#31](https://github.com/bornaradusin/PC5/discussions/31) ✅ Works perfectly |
 | Pacer | ✅ Works perfectly | 2.1.2 | windows version | Xbox controller |  |  | [#283](https://github.com/bornaradusin/PC5/discussions/283) by majkpe, 2026-11-01 |
+| Papers, Please | ✅ Works perfectly | 2.2.2 |  | Keyboard & mouse |  |  | [#348](https://github.com/bornaradusin/PC5/discussions/348) by WolfgarDrastic, 2026-11-03 |
 | PinballFX | ✅ Works perfectly | 2.0.5 |  |  |  |  | [#186](https://github.com/bornaradusin/PC5/issues/186) by PsiFactors, 2026-10-30 |
 | Pixel Cup Soccer - Ultimate Edition | ✅ Works perfectly | 1.8.5 | Steam | Xbox controller |  |  | [#112](https://github.com/bornaradusin/PC5/discussions/112) by JKeyRandom, 2026-10-27 |
 | Portal | ✅ Works perfectly | 2.1.2 |  | Keyboard & mouse | I had to add launch.txt and put "-game portal" in the root of Portal folder. On PC5, I also had to switch which .exe to boot, from "portal.exe" to "hl2.exe". And in Portal/bin, I had to delete "steam_api.dll" and rename another file called "steam_api.rne" to "steam_api.dll" to get the game to actually boot, as well as add "steam_appid.txt next to that dll with number 400 inside in Portal/bin. It wasn't a smooth configuration, but the game does work. | Only "issue" is that the cross hair of the portal gun is the letter "Q" for some reason, which I think might be a font issue or something. But other than that small thing, the game is flawless, run perfectly. | [#289](https://github.com/bornaradusin/PC5/discussions/289) by JamessSmith001, 2026-11-01 |
