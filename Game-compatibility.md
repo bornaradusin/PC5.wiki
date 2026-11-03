@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 147, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 12, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 9.
+✅ Works perfectly 148, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 12, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 9.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -66,6 +66,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | End of Abyss | ✅ Works perfectly | 2.1.1 | v1.0.1.8 | DualSense |  | 1080p-epic-60 fps https://imgup.uk/v/DkwHCpxP https://www.youtube.com/watch?v=JcdAaA4j5Wc | [#281](https://github.com/bornaradusin/PC5/discussions/281) by volko04, 2026-11-01 |
 | Enlisted | 🛡️ Anti-cheat: can't run | 2.0.8 |  |  |  | It runs anti-cheat, which needs Windows' own kernel and can't run on the PS5, whichever copy. | [#234](https://github.com/bornaradusin/PC5/issues/234) by sahedmawlod479-glitch, 2026-11-01 |
 | Enshrouded | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#30](https://github.com/bornaradusin/PC5/discussions/30) by Theuniquejimmy, 2026-10-25 |
+| Enslaved | ✅ Works perfectly | 2.2.2 | Steamrip | Xbox controller |  | Maxima calidad. 60 fps estables | [#350](https://github.com/bornaradusin/PC5/discussions/350) by ronrivas18-jpg, 2026-11-03 |
 | Euro Truck Simulator 2 | 🟡 Playable with issues | 2.0.8 | No launcher | DualSense | Importing data with previously created career profile data. | When starting the game for the first time, it prompts you to create a career, but it is unable to generate the data. Even if you import data with a previously created career profile, your game progress is not saved because the emulator cannot create or save data. | [#237](https://github.com/bornaradusin/PC5/discussions/237) by qwertyuiop2486, 2026-11-01; issue [#344](https://github.com/bornaradusin/PC5/issues/344) open |
 | Fallout | ✅ Works perfectly | 1.9.3 |  |  | △ › Graphics › Graphics API: WineD3D. | Fallout and Fallout 2 work from PC5 1.9.3. | [#95](https://github.com/bornaradusin/PC5/issues/95) by ReganW0lf, 2026-10-27 |
 | Fallout 2 | ✅ Works perfectly | 1.9.3 |  |  | △ › Graphics › Graphics API: WineD3D. | Fallout and Fallout 2 work from PC5 1.9.3. | [#95](https://github.com/bornaradusin/PC5/issues/95) by ReganW0lf, 2026-10-27 |
