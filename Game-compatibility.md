@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 169, 🟡 Playable with issues 16, 🔧 Fix out, needs testing 1, 🔍 Being looked at 17, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
+✅ Works perfectly 170, 🟡 Playable with issues 16, 🔧 Fix out, needs testing 1, 🔍 Being looked at 17, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -184,6 +184,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Sekiro shadows die twice 1.06 | ✅ Works perfectly | 2.1.1 | Steam (Cracked) | None |  | It works perfectly at 2K resolution with the highest settings. | [#278](https://github.com/bornaradusin/PC5/discussions/278) by mohem8ad, 2026-11-01 |
 | Sephiria | ✅ Works perfectly | 1.8.5 |  | None | Xbox controller. |  | [#105](https://github.com/bornaradusin/PC5/discussions/105) by Theuniquejimmy, 2026-10-27 |
 | Serious Sam Shatterverse | ✅ Works perfectly |  | ElAmigos-latest update | DualSense |  |  | [#271](https://github.com/bornaradusin/PC5/discussions/271) by rifat1616rk-create, 2026-11-01 |
+| Shattered Galaxy | ✅ Works perfectly | 1.009.008 | sgalaxy.com | Keyboard & mouse |  | Runs perfect, am able to log in fine. | [#394](https://github.com/bornaradusin/PC5/discussions/394) by TheSeverinator, 2026-11-03 |
 | Shattered Pixel Dungeon | ✅ Works perfectly | 1.8.8 |  |  |  | A new game starts from PC5 1.8.8. | [#93](https://github.com/bornaradusin/PC5/issues/93) by Theuniquejimmy, 2026-10-26 |
 | Silence of the Siren | ✅ Works perfectly | 2.1.8 | 1.0.8 | Keyboard & mouse |  |  | [#310](https://github.com/bornaradusin/PC5/discussions/310) by gaoyimin1980, 2026-11-02 |
 | Silent Hill 2 Remake | 🟡 Playable with issues | 2.2.5 |  | Xbox controller | For some reason, the game thinks it’s running in a window, which prevents HDR from being enabled (switching to full-screen mode doesn’t help). It averages 30 fps, and lowering the graphics settings pushes it above 40 fps. |  | [#370](https://github.com/bornaradusin/PC5/discussions/370) by majkpe, 2026-11-03 |
