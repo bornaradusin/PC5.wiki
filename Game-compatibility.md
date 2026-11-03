@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 161, 🟡 Playable with issues 16, 🔧 Fix out, needs testing 1, 🔍 Being looked at 10, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
+✅ Works perfectly 161, 🟡 Playable with issues 16, 🔧 Fix out, needs testing 1, 🔍 Being looked at 11, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -132,6 +132,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Necesse | 🔍 Being looked at | 1.8.7 |  |  |  | Starts, but isn't playable | [#149](https://github.com/bornaradusin/PC5/issues/149) by Theuniquejimmy, 2026-10-28 |
 | Need For Speed: Most Wanted | ✅ Works perfectly | 1.6.2 | v1.3 | Xbox controller | Need to download and paste this into the game directory under prefix. https://github.com/xan1242/NFS-XtendedInput |  | [#40](https://github.com/bornaradusin/PC5/discussions/40) by bornaradusin, 2026-10-25 |
 | Need for Speed Most Wanted (2012) | 🟡 Playable with issues | 1.6.0 |  | Xbox controller |  | Launches and plays fine with some frame dips at maxed out settings. Generally they are negligible | [#46](https://github.com/bornaradusin/PC5/discussions/46) by karlik-marx, 2026-10-25 |
+| Omikron - The Nomad Soul | 🔍 Being looked at | 2.2.5 |  |  |  | stopped with an error | [#375](https://github.com/bornaradusin/PC5/issues/375) by jg88-create, 2026-11-03 |
 | Operation Flashpoint: Dragon Rising | ✅ Works perfectly | 1.7.0 |  | Xbox controller |  | I tested Operation Flashpoint: Dragon Rising on PC5 and the game works perfectly. * Status: 100% Working * Performance: Excellent * Stability: Excellent * Graphics: No issues * Controller: No issues * Crashes: None I tested the game during gameplay and did not encounter any problems. The game is extremely stable and runs very well on PC5. Thank you for the great work on PC5! | [#90](https://github.com/bornaradusin/PC5/discussions/90) by youss17x, 2026-10-26 |
 | Order of the Sinking Star | 🔍 Being looked at | 2.2.4 |  |  |  | Closes before showing anything | [#362](https://github.com/bornaradusin/PC5/issues/362) by majkpe, 2026-11-03 |
 | Ori and the Blind Forest: Definitive Edition | ✅ Works perfectly | 1.8.3 |  | Xbox controller | Turn On CPU sharnig (Graphics) | * Status: 100% Working * Performance: Excellent * Stability: Very high * Graphics: No issues * Gameplay: Smooth and fully playable * Crashes: None encountered during testing * Overall experience: Excellent The game runs very smoothly and has been highly stable throughout my testing. I did not encounter any significant performance, graphical, or issues. | [#102](https://github.com/bornaradusin/PC5/discussions/102) by youss17x, 2026-10-27 |
