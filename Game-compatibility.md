@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 166, 🟡 Playable with issues 16, 🔧 Fix out, needs testing 1, 🔍 Being looked at 17, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
+✅ Works perfectly 167, 🟡 Playable with issues 16, 🔧 Fix out, needs testing 1, 🔍 Being looked at 17, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -51,6 +51,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | clone hero | 🟡 Playable with issues | 2.0.7 | windows store | Keyboard & mouse | dongle is not detected so I cannot play with the guitar |  | [#223](https://github.com/bornaradusin/PC5/discussions/223) by rilho461-boop, 2026-10-31 |
 | Company Of Heroes 3 Failed to crate Dump File | 🔍 Being looked at | 2.2.5 |  |  |  | Stops with an error | [#377](https://github.com/bornaradusin/PC5/issues/377) by justfor-coding, 2026-11-03 |
 | Conflict - Desert Storm | ✅ Works perfectly | 1.9.2 | GOG | Keyboard & mouse |  | * Status: 100% Working * Performance: Stable * Stability: Excellent * Controls: Keyboard & Mouse * Crashes: None * Gameplay: No issues encountered | [#147](https://github.com/bornaradusin/PC5/discussions/147) by youss17x, 2026-10-28 |
+| Cookie cutter | ✅ Works perfectly | 2.2.5 |  | Xbox controller | Works fine. No problem. |  | [#388](https://github.com/bornaradusin/PC5/discussions/388) by cerci123, 2026-11-03 |
 | Crashlands 2 | ✅ Works perfectly | 1.6.2 |  | DualSense |  |  | [#48](https://github.com/bornaradusin/PC5/discussions/48) by Theuniquejimmy, 2026-10-25 |
 | Crisol theather of Idols | ✅ Works perfectly | 2.2.5 |  | Xbox controller | Game runs well. When you first boot up and arrive in the mainmenu the FPS drops a little, but ater that everything runs fine. |  | [#386](https://github.com/bornaradusin/PC5/discussions/386) by cerci123, 2026-11-03 |
 | Crypt Custodian | ✅ Works perfectly | 2.2.5 |  | Xbox controller | Game runs very good. Somehow with the duelsense the map doesnt work but you change that or stick to the xbox controller. |  | [#387](https://github.com/bornaradusin/PC5/discussions/387) by cerci123, 2026-11-03 |
