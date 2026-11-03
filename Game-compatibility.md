@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 168, 🟡 Playable with issues 16, 🔧 Fix out, needs testing 1, 🔍 Being looked at 17, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
+✅ Works perfectly 169, 🟡 Playable with issues 16, 🔧 Fix out, needs testing 1, 🔍 Being looked at 17, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -171,6 +171,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Resident Evil 2 Seamless HD v2.0 | ✅ Works perfectly | 2.1.0 | GOG | None |  | Working with xbox controller. Game looks great & runs at 30fps, 60fps with frame gen but slows down fmv. | [#254](https://github.com/bornaradusin/PC5/discussions/254) by ReganW0lf, 2026-11-01 |
 | Resident Evil 3: Nemesis (PC version SOURCENEXT) | ✅ Works perfectly | 2.1.9 |  |  |  |  | [#162](https://github.com/bornaradusin/PC5/issues/162) by cucurus123, 2026-10-29 |
 | RESIDENT EVIL 5 | 🔧 Fix out, needs testing | 2.1.8 |  |  |  | closed before showing anything | [#305](https://github.com/bornaradusin/PC5/issues/305) by thinkerbrain68-cpu, 2026-11-02 |
+| RESONANCE OF FATE EOE ENHANCED REMASTER | ✅ Works perfectly | 2.2.5 | RUNE | Xbox controller | Nothing special. Runs at 4k - 60fps |  | [#393](https://github.com/bornaradusin/PC5/discussions/393) by JSsantana, 2026-11-03 |
 | Retrace the Light | ✅ Works perfectly | 2.0.8 | v1.1.2755 | DualSense |  | game detechs dualsense ,60 fps https://imgup.uk/v/7ou6FwbT | [#248](https://github.com/bornaradusin/PC5/discussions/248) by volko04, 2026-11-01 |
 | Riddick EFBB | 🧪 Needs testing | 1.8.0 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#91](https://github.com/bornaradusin/PC5/issues/91) by stevewilson159, 2026-10-26 |
 | Risk of Rain 2 | ✅ Works perfectly | 1.4.0 |  | DualSense |  | Seems to work perfectly. I tried the splitscreen mod and it worked with two controllers as well | [#245](https://github.com/bornaradusin/PC5/discussions/245) by xDoughx, 2026-11-01 |
