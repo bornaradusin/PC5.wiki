@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 144, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 12, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 9.
+✅ Works perfectly 145, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 12, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 9.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -87,6 +87,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Grim Dawn | ✅ Works perfectly | 2.0.0 | 1.3.1.1 | Xbox controller | Select the executable in x64/ directory as the program to run. | Check the "Enable non-Steam gamepad" in the game's settings | [#190](https://github.com/bornaradusin/PC5/discussions/190) by SuperLeiyan, 2026-10-31; also [#28](https://github.com/bornaradusin/PC5/discussions/28) ✅ Works perfectly |
 | Hades | ✅ Works perfectly | 2.2 | latest pirated from steam | Xbox controller | had to get some launch arguments for the mod to work together, but for the game itself i think you only need to get around the steam initialization maybe | Seemed to work perfectly even with mods. | [#340](https://github.com/bornaradusin/PC5/discussions/340) by xDoughx, 2026-11-03 |
 | Halo: Combat Evolved | ✅ Works perfectly | 1.8.7 | GOG with Patch 1.10 | DualSense | Required importing the original Windows product-key registry values (PID and DigitalProductID) into Wine's system.reg to pass the product-key check. | Max settings, 60fps native, Everything works perfect. | [#122](https://github.com/bornaradusin/PC5/discussions/122) by ReganW0lf, 2026-10-28 |
+| Hatred | ✅ Works perfectly | 2.2.2 |  | Xbox controller | Standart config |  | [#347](https://github.com/bornaradusin/PC5/discussions/347) by WolfgarDrastic, 2026-11-03 |
 | Hearts of Iron IV | ✅ Works perfectly | 2.0.5 |  |  |  | Waiting for a test with PC5 2.0.3: its Steam emulator may let this copy start, though its OnlineFix add-on expects the real Steam. | [#39](https://github.com/bornaradusin/PC5/issues/39) by JamessSmith001, 2026-10-25 |
 | Heroes of Might and Magic - Horn of the Abyss | ✅ Works perfectly | 2.1.8 | 1.8.0 | Keyboard & mouse |  |  | [#311](https://github.com/bornaradusin/PC5/discussions/311) by gaoyimin1980, 2026-11-02 |
 | Heroes of Might and Magic: Olden Era | ✅ Works perfectly | 2.0.5 |  |  |  |  | [#160](https://github.com/bornaradusin/PC5/issues/160) by gaoyimin1980, 2026-10-29; also [#312](https://github.com/bornaradusin/PC5/discussions/312) 🟡 Playable with issues; issue [#104](https://github.com/bornaradusin/PC5/issues/104) fixed |
