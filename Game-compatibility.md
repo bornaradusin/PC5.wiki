@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 149, 🟡 Playable with issues 14, 🔧 Fix out, needs testing 1, 🔍 Being looked at 10, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 12.
+✅ Works perfectly 150, 🟡 Playable with issues 14, 🔧 Fix out, needs testing 1, 🔍 Being looked at 10, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 12.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -197,6 +197,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Under the Island | ✅ Works perfectly | 1.8.5 |  | DualSense |  |  | [#107](https://github.com/bornaradusin/PC5/discussions/107) by Theuniquejimmy, 2026-10-27 |
 | The Walking Dead: The Telltale Definitive Edition | ✅ Works perfectly | 2.1.1 |  | DualSense | Fullhd | It works well and is stable. | [#266](https://github.com/bornaradusin/PC5/discussions/266) by KorsanTaksici, 2026-11-01 |
 | Warcraft III Frozen Throne | ✅ Works perfectly | 2.1.8 | 1.27a | Keyboard & mouse |  | The game's CG cutscenes cannot be centered and scaled up—they play shrunk in the top-left corner at their native resolution. Other than that, everything is perfect. Even after applying the HD resolution patch, it still runs perfectly. | [#308](https://github.com/bornaradusin/PC5/discussions/308) by gaoyimin1980, 2026-11-02; issue [#292](https://github.com/bornaradusin/PC5/issues/292) fixed |
+| Warhammer 40k Rogue Trader | ✅ Works perfectly | 2.2.4 | V 1.6.1.514 | DualSense | Steam emulation OFF this way the DLCS works. | Translation mods works as well. | [#356](https://github.com/bornaradusin/PC5/discussions/356) by Alecsg09, 2026-11-03 |
 | Warriors Orochi 3 Ultimate Definitive Edition | ✅ Works perfectly | 1.9.8 | 1.0.0.1 | Xbox controller |  |  | [#172](https://github.com/bornaradusin/PC5/discussions/172) by SuperLeiyan, 2026-10-30 |
 | WheelMates | 🧪 Needs testing |  |  |  |  | Waiting for a test with PC5 2.0.3, with a steam_appid.txt containing 3905450 beside the game's .exe: its Steam emulator may pass the game's Steam check. | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
 | Windrose | ✅ Works perfectly | 2.2.0 |  |  |  |  | [#143](https://github.com/bornaradusin/PC5/issues/143) by zedfour, 2026-10-28 |
