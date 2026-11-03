@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 164, 🟡 Playable with issues 16, 🔧 Fix out, needs testing 1, 🔍 Being looked at 16, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
+✅ Works perfectly 164, 🟡 Playable with issues 16, 🔧 Fix out, needs testing 1, 🔍 Being looked at 17, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -211,6 +211,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Touhou 12.3 - Hisoutensoku | ✅ Works perfectly | 1.7.0 |  |  | Program: th123.exe. △ › Controller: Xbox controller. | 60 fps. | [#153](https://github.com/bornaradusin/PC5/issues/153) by mikunoises1, 2026-10-28 |
 | Trinity Fusion | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#33](https://github.com/bornaradusin/PC5/discussions/33) by Theuniquejimmy, 2026-10-25 |
 | Under the Island | ✅ Works perfectly | 1.8.5 |  | DualSense |  |  | [#107](https://github.com/bornaradusin/PC5/discussions/107) by Theuniquejimmy, 2026-10-27 |
+| Unicycle.Together.v1.2.1.0 | 🔍 Being looked at | 2.2.5 |  |  |  | closed before showing anything | [#385](https://github.com/bornaradusin/PC5/issues/385) by joker-zone, 2026-11-03 |
 | The Walking Dead: The Telltale Definitive Edition | ✅ Works perfectly | 2.1.1 |  | DualSense | Fullhd | It works well and is stable. | [#266](https://github.com/bornaradusin/PC5/discussions/266) by KorsanTaksici, 2026-11-01 |
 | Warcraft III Frozen Throne | ✅ Works perfectly | 2.1.8 | 1.27a | Keyboard & mouse |  | The game's CG cutscenes cannot be centered and scaled up—they play shrunk in the top-left corner at their native resolution. Other than that, everything is perfect. Even after applying the HD resolution patch, it still runs perfectly. | [#308](https://github.com/bornaradusin/PC5/discussions/308) by gaoyimin1980, 2026-11-02; issue [#292](https://github.com/bornaradusin/PC5/issues/292) fixed |
 | Warhammer 40k Rogue Trader | ✅ Works perfectly | 2.2.4 | V 1.6.1.514 | DualSense | Steam emulation OFF this way the DLCS works. | Translation mods works as well. | [#356](https://github.com/bornaradusin/PC5/discussions/356) by Alecsg09, 2026-11-03 |
