@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 172, 🟡 Playable with issues 17, 🔧 Fix out, needs testing 1, 🔍 Being looked at 19, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
+✅ Works perfectly 173, 🟡 Playable with issues 17, 🔧 Fix out, needs testing 1, 🔍 Being looked at 19, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -210,6 +210,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Streets of Rage 4 | 🔍 Being looked at | 2.2.0 |  |  |  | Stops with an error | [#335](https://github.com/bornaradusin/PC5/issues/335) by majkpe, 2026-11-02 |
 | Streets of Rage Remake | 🟡 Playable with issues | 1.8.7 | Fanmade, 5.2 | DualSense | Needs widescreen mode to run at full speed. | Standard 4:3 aspect ratio runs at 40 fps locked for some reason which means the game runs at 67% speed. Widescreen fixes this issue. | [#117](https://github.com/bornaradusin/PC5/discussions/117) by stevewilson159, 2026-10-28 |
 | STRETCHER.MEN | 🟡 Playable with issues | 2.0.1 |  |  | A launch.txt beside the game's .exe with the line -dx11. | Runs with Direct3D 11; with Direct3D 12 it shows a broken picture. | [#131](https://github.com/bornaradusin/PC5/issues/131) by ZAK-SOLDIER, 2026-10-28 |
+| Tainted Grail Conquest | ✅ Works perfectly | 2.2.5 |  | DualSense |  |  | [#401](https://github.com/bornaradusin/PC5/discussions/401) by Theuniquejimmy, 2026-11-03 |
 | Tainted Grail: The Fall of Avalon | 🟡 Playable with issues | 2.0.3 | v 1.31 Build 26288436 / Excalibur Editi… | Xbox controller | Manage - Steam emulator : off |  | [#194](https://github.com/bornaradusin/PC5/discussions/194) by Saturianin, 2026-10-31 |
 | TakeOver | 🔍 Being looked at | 2.2.4 |  |  |  | Starts, but isn't playable | [#361](https://github.com/bornaradusin/PC5/issues/361) by majkpe, 2026-11-03 |
 | Tales of Eternia Remastered | ✅ Works perfectly | 1.8.5 |  | None |  | Takes awhile to install and looks like it hangs due to 30000 small files. | [#106](https://github.com/bornaradusin/PC5/discussions/106) by Theuniquejimmy, 2026-10-27 |
