@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 148, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 13, 🧪 Needs testing 5, 🏪 Copy needs its store's app 6, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 9.
+✅ Works perfectly 148, 🟡 Playable with issues 15, 🔧 Fix out, needs testing 1, 🔍 Being looked at 10, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 11.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -58,9 +58,9 @@ Which games run in PC5: the games players report running, from the [Game compati
 | DRAGON BALL FIGHTER Z | 🏪 Copy needs its store's app |  |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#188](https://github.com/bornaradusin/PC5/issues/188) by perry2323, 2026-10-31 |
 | dragon ball sparking zero | ✅ Works perfectly |  | Update v04.09.2026 | None | active pc5 option cpu sharing On for prevent Random Freezes that's all, The game runs Perfect! |  | [#189](https://github.com/bornaradusin/PC5/discussions/189) by perry2323, 2026-10-31 |
 | Dragon Ball Xenoverse 2 | 🔍 Being looked at | 2.1.3 |  |  |  | stopped with an error | [#293](https://github.com/bornaradusin/PC5/issues/293) by pineda147al-spec, 2026-11-02 |
-| Dune.Awakening-InsaneRamZes | 🔍 Being looked at | 2.1.1 |  |  |  | closed before showing anything | [#264](https://github.com/bornaradusin/PC5/issues/264) by piotr21l, 2026-11-01 |
+| Dune.Awakening-InsaneRamZes | ❌ Unresolved: doesn't run | 2.1.1 |  |  |  | Starts and runs, but it's online-only: it can't sign in to Funcom's servers, so it can't be played | [#264](https://github.com/bornaradusin/PC5/issues/264) by piotr21l, 2026-11-01 |
 | Dying Light 2 Stay Human | 🔍 Being looked at | 2.1.1 |  |  |  | closed before showing anything | [#273](https://github.com/bornaradusin/PC5/issues/273) by testing2233, 2026-11-01 |
-| EA College Football 27 | 🔍 Being looked at | 2.2.0 |  |  |  | Closes before showing anything | [#322](https://github.com/bornaradusin/PC5/issues/322) by ejmunoz3, 2026-11-02 |
+| EA College Football 27 | 🏪 Copy needs its store's app | 2.2.0 |  |  |  | The copy tested crashes in its EA app replacement (anadius64.dll); EA's games need the EA app running | [#322](https://github.com/bornaradusin/PC5/issues/322) by ejmunoz3, 2026-11-02 |
 | eFootball PES 2021 Season Update | 🛡️ Anti-cheat: can't run | 2.1.1 |  |  |  | It runs anti-cheat, which needs Windows' own kernel and can't run on the PS5, whichever copy. | [#268](https://github.com/bornaradusin/PC5/issues/268) by nicolasmardonest-ops, 2026-11-01 |
 | Elementallis | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#25](https://github.com/bornaradusin/PC5/discussions/25) by Theuniquejimmy, 2026-10-25 |
 | End of Abyss | ✅ Works perfectly | 2.1.1 | v1.0.1.8 | DualSense |  | 1080p-epic-60 fps https://imgup.uk/v/DkwHCpxP https://www.youtube.com/watch?v=JcdAaA4j5Wc | [#281](https://github.com/bornaradusin/PC5/discussions/281) by volko04, 2026-11-01 |
@@ -75,7 +75,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Far Cry | ✅ Works perfectly | 2.0.5 | Steam, 1.4 | Keyboard & mouse |  | Far Cry now runs perfectly in my testing. The previous texture problems and graphical artifacts are resolved, and performance is very good. | [#205](https://github.com/bornaradusin/PC5/discussions/205) by youss17x, 2026-10-31; issue [#119](https://github.com/bornaradusin/PC5/issues/119) fixed |
 | Far Cry 2 Fortune's Edition | ✅ Works perfectly | 1.8.7 | GOG | DualSense |  | Max settings at 1440p 60fps native, Max 4K 55fps native, Max 4K frame gen 60fps. Movies work. Save & load Working. | [#121](https://github.com/bornaradusin/PC5/discussions/121) by ReganW0lf, 2026-10-28 |
 | Flashing Lights | 🔍 Being looked at | 2.2.2 |  |  |  | Starts, but isn't playable | [#338](https://github.com/bornaradusin/PC5/issues/338) by JKeyRandom, 2026-11-02 |
-| Forza Horizon 6 | 🔍 Being looked at | 1.9.8 |  |  |  | closed before showing anything | [#323](https://github.com/bornaradusin/PC5/issues/323) by geektechnophile, 2026-11-02 |
+| Forza Horizon 6 | ❌ Unresolved: doesn't run | 1.9.8 |  |  |  | Stops a second after Play: its copy protection makes its own system calls, which the PS5 ends at once (kernel log: SYSTEM_ILLEGAL_FUNCTION_CALL inside forzahorizon6.exe) | [#323](https://github.com/bornaradusin/PC5/issues/323) by geektechnophile, 2026-11-02 |
 | forza horzion 6 | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | Freezes, or has to be closed | [#233](https://github.com/bornaradusin/PC5/issues/233) by sahedmawlod479-glitch, 2026-11-01 |
 | Friday night funkin: vs impostor legacy | ✅ Works perfectly | 1.6.5 |  | Keyboard & mouse |  | Não mexi em Nada só abri e funcionou perfeitamente Jogo roda em 60 fps ou mais tranquilamente | [#64](https://github.com/bornaradusin/PC5/discussions/64) by TORNADONINJA2215, 2026-10-26 |
 | Gaming Cafe Simulator | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Gaming Cafe Simulator – PC5 Compatibility Test ✅ Game launches successfully on a jailbroken PS5 using PC5. ✅ Main menu displays correctly. ✅ Gameplay works. ✅ Graphics render correctly. ✅ Game is fully playable during testing. ❌ Keyboard input does not work. Overall: The game works very well on PC5. The only issue encountered was the keyboard not responding. No other problems were observed during testing. Status: Playable with issues (keyboard support). | [#154](https://github.com/bornaradusin/PC5/discussions/154) by manoesabourin488-ui, 2026-10-29 |
