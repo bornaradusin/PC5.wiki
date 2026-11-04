@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 194, 🟡 Playable with issues 19, 🔧 Fix out, needs testing 0, 🔍 Being looked at 16, 🧪 Needs testing 4, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 16.
+✅ Works perfectly 196, 🟡 Playable with issues 19, 🔧 Fix out, needs testing 0, 🔍 Being looked at 14, 🧪 Needs testing 4, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 16.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -75,7 +75,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Dragon Ball Xenoverse 2 | 🔍 Being looked at | 2.1.3 |  |  |  | stopped with an error | [#293](https://github.com/bornaradusin/PC5/issues/293) by pineda147al-spec, 2026-11-02 |
 | Dragonloop | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#416](https://github.com/bornaradusin/PC5/discussions/416) by cerci123, 2026-11-04 |
 | Dune.Awakening-InsaneRamZes | ❌ Unresolved: doesn't run | 2.1.1 |  |  |  | Starts and runs, but it's online-only: it can't sign in to Funcom's servers, so it can't be played | [#264](https://github.com/bornaradusin/PC5/issues/264) by piotr21l, 2026-11-01 |
-| Dying Light 2 Stay Human | 🔍 Being looked at | 2.1.1 |  |  |  | closed before showing anything | [#273](https://github.com/bornaradusin/PC5/issues/273) by testing2233, 2026-11-01 |
+| Dying Light 2 Stay Human | ✅ Works perfectly | 2.2.9 |  |  |  |  | [#273](https://github.com/bornaradusin/PC5/issues/273) by testing2233, 2026-11-01 |
 | EA College Football 27 | ❌ Unresolved: doesn't run | 2.2.0 |  |  |  | Closes before showing anything | [#322](https://github.com/bornaradusin/PC5/issues/322) by ejmunoz3, 2026-11-02 |
 | eFootball PES 2021 Season Update | 🛡️ Anti-cheat: can't run | 2.1.1 |  |  |  | It runs anti-cheat, which needs Windows' own kernel and can't run on the PS5, whichever copy. | [#268](https://github.com/bornaradusin/PC5/issues/268) by nicolasmardonest-ops, 2026-11-01 |
 | Elementallis | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#25](https://github.com/bornaradusin/PC5/discussions/25) by Theuniquejimmy, 2026-10-25 |
@@ -150,7 +150,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Mewgenics | ✅ Works perfectly | 2.2.4 |  | Keyboard & mouse |  |  | [#363](https://github.com/bornaradusin/PC5/discussions/363) by majkpe, 2026-11-03 |
 | MIdnight Club Los Angeles recompiled | ❌ Unresolved: doesn't run | 2.2.2 |  |  |  | Stops with an error | [#376](https://github.com/bornaradusin/PC5/issues/376) by karlik-marx, 2026-11-03 |
 | Mina the hollower | ✅ Works perfectly | 2.0.5 |  | DualSense |  |  | [#209](https://github.com/bornaradusin/PC5/discussions/209) by cerci123, 2026-10-31; issue [#200](https://github.com/bornaradusin/PC5/issues/200) fixed |
-| MMW-64 | 🔍 Being looked at | 2.1.2 |  |  |  | nothing went wrong that PC5 could see | [#282](https://github.com/bornaradusin/PC5/issues/282) by jei987, 2026-11-01 |
+| MMW-64 | ✅ Works perfectly | 2.2.9 |  |  |  |  | [#282](https://github.com/bornaradusin/PC5/issues/282) by jei987, 2026-11-01 |
 | Motor slice | ✅ Works perfectly | 1.6.5 |  | Xbox controller | Não mexi em nada só abri e joguei perfeitamente |  | [#63](https://github.com/bornaradusin/PC5/discussions/63) by TORNADONINJA2215, 2026-10-26 |
 | Naruto x Boruto Storm Connections | ✅ Works perfectly | 2.2.4 | Cracked | Xbox controller |  |  | [#359](https://github.com/bornaradusin/PC5/discussions/359) by narilala100, 2026-11-03 |
 | Necesse | 🔍 Being looked at | 1.8.7 |  |  |  | Starts, but isn't playable | [#149](https://github.com/bornaradusin/PC5/issues/149) by Theuniquejimmy, 2026-10-28 |
