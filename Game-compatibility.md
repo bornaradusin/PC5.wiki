@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 176, 🟡 Playable with issues 18, 🔧 Fix out, needs testing 1, 🔍 Being looked at 20, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 14.
+✅ Works perfectly 176, 🟡 Playable with issues 18, 🔧 Fix out, needs testing 1, 🔍 Being looked at 19, 🧪 Needs testing 3, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 15.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -136,7 +136,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | MetalGearOnline2 | ✅ Works perfectly | 2.2.2 | 2.18.8 | DualSense |  |  | [#328](https://github.com/bornaradusin/PC5/discussions/328) by s7007-sudo, 2026-11-02 |
 | Metal Gear Rising: Revengeance | ✅ Works perfectly | 2.1.2 | windows version | Xbox controller |  |  | [#284](https://github.com/bornaradusin/PC5/discussions/284) by majkpe, 2026-11-01 |
 | Mewgenics | ✅ Works perfectly | 2.2.4 |  | Keyboard & mouse |  |  | [#363](https://github.com/bornaradusin/PC5/discussions/363) by majkpe, 2026-11-03 |
-| MIdnight Club Los Angeles recompiled | 🔍 Being looked at | 2.2.2 |  |  |  | Stops with an error | [#376](https://github.com/bornaradusin/PC5/issues/376) by karlik-marx, 2026-11-03 |
+| MIdnight Club Los Angeles recompiled | ❌ Unresolved: doesn't run | 2.2.2 |  |  |  | Stops with an error | [#376](https://github.com/bornaradusin/PC5/issues/376) by karlik-marx, 2026-11-03 |
 | Mina the hollower | ✅ Works perfectly | 2.0.5 |  | DualSense |  |  | [#209](https://github.com/bornaradusin/PC5/discussions/209) by cerci123, 2026-10-31; issue [#200](https://github.com/bornaradusin/PC5/issues/200) fixed |
 | MMW-64 | 🔍 Being looked at | 2.1.2 |  |  |  | nothing went wrong that PC5 could see | [#282](https://github.com/bornaradusin/PC5/issues/282) by jei987, 2026-11-01 |
 | Motor slice | ✅ Works perfectly | 1.6.5 |  | Xbox controller | Não mexi em nada só abri e joguei perfeitamente |  | [#63](https://github.com/bornaradusin/PC5/discussions/63) by TORNADONINJA2215, 2026-10-26 |
