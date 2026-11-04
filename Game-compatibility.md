@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 208, 🟡 Playable with issues 20, 🔧 Fix out, needs testing 0, 🔍 Being looked at 13, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 209, 🟡 Playable with issues 20, 🔧 Fix out, needs testing 0, 🔍 Being looked at 13, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -177,6 +177,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Phantom Blade Zero | 🔍 Being looked at | 2.2.5 |  |  |  | nothing went wrong that PC5 could see | [#395](https://github.com/bornaradusin/PC5/issues/395) by remolatron, 2026-11-03 |
 | PinballFX | ✅ Works perfectly | 2.0.5 |  |  |  |  | [#186](https://github.com/bornaradusin/PC5/issues/186) by PsiFactors, 2026-10-30 |
 | Pixel Cup Soccer - Ultimate Edition | ✅ Works perfectly | 1.8.5 | Steam | Xbox controller |  |  | [#112](https://github.com/bornaradusin/PC5/discussions/112) by JKeyRandom, 2026-10-27 |
+| Pizza Tower | ✅ Works perfectly | 2.3.0 | GOG, Newest version | Xbox controller |  |  | [#456](https://github.com/bornaradusin/PC5/discussions/456) by Wraiax, 2026-11-04 |
 | Portal | ✅ Works perfectly | 2.1.2 |  | Keyboard & mouse | I had to add launch.txt and put "-game portal" in the root of Portal folder. On PC5, I also had to switch which .exe to boot, from "portal.exe" to "hl2.exe". And in Portal/bin, I had to delete "steam_api.dll" and rename another file called "steam_api.rne" to "steam_api.dll" to get the game to actually boot, as well as add "steam_appid.txt next to that dll with number 400 inside in Portal/bin. It wasn't a smooth configuration, but the game does work. | Only "issue" is that the cross hair of the portal gun is the letter "Q" for some reason, which I think might be a font issue or something. But other than that small thing, the game is flawless, run perfectly. | [#289](https://github.com/bornaradusin/PC5/discussions/289) by JamessSmith001, 2026-11-01 |
 | Postal 2 | ✅ Works perfectly | 2.0.3 |  |  |  |  | [#184](https://github.com/bornaradusin/PC5/issues/184) by karlik-marx, 2026-10-30 |
 | Prince of Persia: The Forgotten Sands | ✅ Works perfectly | 1.8.0 | 1.00 | Xbox controller |  | I tested Prince of Persia: The Forgotten Sands on PC5 and the game works exceptionally well. * Status: 100% Working * Performance: Excellent * Stability: Excellent * Graphics: No issues * Controller: Works correctly * Crashes: None during my testing * Overall experience: Excellent The game runs extremely smoothly and has been very stable throughout my testing. I have not encountered any performance, graphical, or gameplay issues. Prince of Persia: The Forgotten Sands is fully playable and works at 100% in my testing on PC5. Thank you for the excellent work on PC5 and for improving compatibility with older PC games! | [#92](https://github.com/bornaradusin/PC5/discussions/92) by youss17x, 2026-10-26 |
