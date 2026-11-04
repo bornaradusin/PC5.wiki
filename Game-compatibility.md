@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 200, 🟡 Playable with issues 19, 🔧 Fix out, needs testing 0, 🔍 Being looked at 12, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 201, 🟡 Playable with issues 19, 🔧 Fix out, needs testing 0, 🔍 Being looked at 11, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -265,7 +265,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Ys IX Monstrum Nox | ✅ Works perfectly | 2.2.6 |  |  |  |  | [#280](https://github.com/bornaradusin/PC5/issues/280) by jei987, 2026-11-01 |
 | Ys IX: Monstrum Nox with patch spanish | ✅ Works perfectly | 2.2.5 | Steam | Xbox controller |  |  | [#381](https://github.com/bornaradusin/PC5/discussions/381) by jei987, 2026-11-03 |
 | Ys I | 🔍 Being looked at | 2.2.5 |  |  |  | stopped with an error | [#378](https://github.com/bornaradusin/PC5/issues/378) by jei987, 2026-11-03 |
-| Ys Seven | 🔍 Being looked at | 2.2.5 |  |  |  | Starts, but isn't playable | [#383](https://github.com/bornaradusin/PC5/issues/383) by jei987, 2026-11-03 |
+| Ys Seven | ✅ Works perfectly | 2.3.0 |  |  |  |  | [#383](https://github.com/bornaradusin/PC5/issues/383) by jei987, 2026-11-03 |
 | Ys The Oath in Felghana | 🔍 Being looked at | 2.2.5 |  |  |  | stopped with an error | [#380](https://github.com/bornaradusin/PC5/issues/380) by jei987, 2026-11-03 |
 | Yu-Gi-Oh Forbidden Memories Recompiled | ✅ Works perfectly | 2.2.1 |  |  |  |  | [#163](https://github.com/bornaradusin/PC5/issues/163) by cucurus123, 2026-10-29 |
 | zelda tears of the kingdom (switch) | ❌ Unresolved: doesn't run | 2.2.2 |  |  |  | Closes before showing anything | [#352](https://github.com/bornaradusin/PC5/issues/352) by perry2323, 2026-11-03 |
