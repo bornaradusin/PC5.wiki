@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 190, 🟡 Playable with issues 19, 🔧 Fix out, needs testing 0, 🔍 Being looked at 17, 🧪 Needs testing 4, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 16.
+✅ Works perfectly 191, 🟡 Playable with issues 19, 🔧 Fix out, needs testing 0, 🔍 Being looked at 17, 🧪 Needs testing 4, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 16.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -59,6 +59,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Crisol theather of Idols | ✅ Works perfectly | 2.2.5 |  | Xbox controller | Game runs well. When you first boot up and arrive in the mainmenu the FPS drops a little, but ater that everything runs fine. |  | [#386](https://github.com/bornaradusin/PC5/discussions/386) by cerci123, 2026-11-03 |
 | Crypt Custodian | ✅ Works perfectly | 2.2.6 |  | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Game works fine | [#414](https://github.com/bornaradusin/PC5/discussions/414) by cerci123, 2026-11-04; also [#387](https://github.com/bornaradusin/PC5/discussions/387) ✅ Works perfectly |
 | Darksiders III | ✅ Works perfectly | 2.2.5 |  | Xbox controller |  |  | [#372](https://github.com/bornaradusin/PC5/discussions/372) by majkpe, 2026-11-03 |
+| Deadpool | ✅ Works perfectly | 2.2.5 |  | DualSense | No changes made. | Runs perfectly with max graphics and full controller support. No issues found | [#430](https://github.com/bornaradusin/PC5/discussions/430) by izx-wav, 2026-11-04 |
 | Dead Space 2 | 🟡 Playable with issues | 2.1.4 | 1.1 | Xbox controller |  | 能1440p游玩，但不能存档，控制器只能Xbox模式 | [#297](https://github.com/bornaradusin/PC5/discussions/297) by hywei2026, 2026-11-02; issue [#351](https://github.com/bornaradusin/PC5/issues/351) open |
 | Deep Rock Galactic Survivor | ✅ Works perfectly | 1.6.5 | Steam | DualSense |  |  | [#54](https://github.com/bornaradusin/PC5/discussions/54) by PsiFactors, 2026-10-25 |
 | Diablo 1 HD Mod (Belzebub) | ✅ Works perfectly | 1.6.0 | GOG 1.045 | Keyboard & mouse |  | 1920x1080, native 60fps | [#130](https://github.com/bornaradusin/PC5/discussions/130) by ReganW0lf, 2026-10-28 |
