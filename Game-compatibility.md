@@ -132,7 +132,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Katana Zero | ✅ Works perfectly | 2.0.8 | windows version | Xbox controller |  |  | [#250](https://github.com/bornaradusin/PC5/discussions/250) by majkpe, 2026-11-01 |
 | Keeper | ✅ Works perfectly | 1.4.0 | 5.5.4.0 | Xbox controller |  |  | [#199](https://github.com/bornaradusin/PC5/discussions/199) by 1crossover, 2026-10-31 |
 | Killer Instinct | ✅ Works perfectly |  | MULTi8-ElAmigos-latest update | DualSense |  |  | [#269](https://github.com/bornaradusin/PC5/discussions/269) by rifat1616rk-create, 2026-11-01 |
-| The Last Caretaker | ✅ Works perfectly |  | Crack-V2026.06.28 | DualSense |  |  | [#367](https://github.com/bornaradusin/PC5/discussions/367) by rifat1616rk-create, 2026-11-03 |
+| The Last Caretaker | ✅ Works perfectly |  | crack-2026.06.28 | Xbox controller |  |  | [#450](https://github.com/bornaradusin/PC5/discussions/450) by rifat1616rk-create, 2026-11-04; also [#367](https://github.com/bornaradusin/PC5/discussions/367) ✅ Works perfectly |
 | Last Epoch | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Takes awhile to install since thousands of small files but it's not stuck. | [#151](https://github.com/bornaradusin/PC5/discussions/151) by Theuniquejimmy, 2026-10-28 |
 | The Last of Us Part II | ❌ Unresolved: doesn't run | 2.1.1 |  |  |  | stopped with an error | [#276](https://github.com/bornaradusin/PC5/issues/276) by mohem8ad, 2026-11-01 |
 | Last vanguard | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#419](https://github.com/bornaradusin/PC5/discussions/419) by cerci123, 2026-11-04 |
