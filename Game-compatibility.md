@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 205, 🟡 Playable with issues 20, 🔧 Fix out, needs testing 0, 🔍 Being looked at 13, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 206, 🟡 Playable with issues 20, 🔧 Fix out, needs testing 0, 🔍 Being looked at 13, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -188,6 +188,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Pumpkin Panic | ✅ Works perfectly | 1.8.6 | itch.io | DualSense |  |  | [#109](https://github.com/bornaradusin/PC5/discussions/109) by syedshaazam6-dev, 2026-10-27 |
 | Quantum Break | ✅ Works perfectly | 2.0.2 | Steam, 1.0.126.0307 | Xbox controller | List notes: Starts with SmartSteamLoader.exe, or after copying the files from the game's dx11 folder over its own. List settings: △ › Manage › Change program: SmartSteamLoader.exe. | Quantum Break works perfectly on PC5. No issues encountered during gameplay. | [#187](https://github.com/bornaradusin/PC5/discussions/187) by youss17x, 2026-10-31; issue [#167](https://github.com/bornaradusin/PC5/issues/167) fixed |
 | Race Driver Grid | ✅ Works perfectly | 2.2.2 | Elamigos | Xbox controller | Install OpenAL first with the game launcher setting before playing |  | [#360](https://github.com/bornaradusin/PC5/discussions/360) by narilala100, 2026-11-03 |
+| Reblade the death spiral Demo | ✅ Works perfectly | 2.3.0 | Steam demo | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Seems work fine for a 30 GB demo | [#452](https://github.com/bornaradusin/PC5/discussions/452) by volko04, 2026-11-04 |
 | ReCore - Definitive Edition | ✅ Works perfectly |  | CODEX-Last Version | DualSense |  |  | [#274](https://github.com/bornaradusin/PC5/discussions/274) by rifat1616rk-create, 2026-11-01 |
 | Red dead redemption | ✅ Works perfectly |  |  | Xbox controller |  |  | [#196](https://github.com/bornaradusin/PC5/discussions/196) by abdelalidzbmch-crypto, 2026-10-31 |
 | Rehaunted | 🔍 Being looked at | 2.2.6 |  |  |  | nothing went wrong that PC5 could see | [#429](https://github.com/bornaradusin/PC5/issues/429) by cerci123, 2026-11-04 |
