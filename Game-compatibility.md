@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 188, 🟡 Playable with issues 19, 🔧 Fix out, needs testing 0, 🔍 Being looked at 16, 🧪 Needs testing 4, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 16.
+✅ Works perfectly 189, 🟡 Playable with issues 19, 🔧 Fix out, needs testing 0, 🔍 Being looked at 15, 🧪 Needs testing 4, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 16.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -109,7 +109,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Hardland | 🟡 Playable with issues | 2.2.6 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#398](https://github.com/bornaradusin/PC5/issues/398) by xk4n5kdjrm-design, 2026-11-03 |
 | Hatred | ✅ Works perfectly | 2.2.2 |  | Xbox controller | Standart config |  | [#347](https://github.com/bornaradusin/PC5/discussions/347) by WolfgarDrastic, 2026-11-03 |
 | Hearts of Iron IV | ✅ Works perfectly | 2.0.5 |  |  |  | Waiting for a test with PC5 2.0.3: its Steam emulator may let this copy start, though its OnlineFix add-on expects the real Steam. | [#39](https://github.com/bornaradusin/PC5/issues/39) by JamessSmith001, 2026-10-25 |
-| he Legend of Heroes: A Tear of Vermillion | 🔍 Being looked at | 2.2.5 |  |  |  | Closes before showing anything | [#402](https://github.com/bornaradusin/PC5/issues/402) by cupben, 2026-11-04 |
+| he Legend of Heroes: A Tear of Vermillion | ✅ Works perfectly | 2.2.6 |  |  |  |  | [#402](https://github.com/bornaradusin/PC5/issues/402) by cupben, 2026-11-04 |
 | Heroes of Might and Magic - Horn of the Abyss | ✅ Works perfectly | 2.1.8 | 1.8.0 | Keyboard & mouse |  |  | [#311](https://github.com/bornaradusin/PC5/discussions/311) by gaoyimin1980, 2026-11-02 |
 | Heroes of Might and Magic: Olden Era | ✅ Works perfectly | 2.0.5 |  |  |  |  | [#160](https://github.com/bornaradusin/PC5/issues/160) by gaoyimin1980, 2026-10-29; also [#312](https://github.com/bornaradusin/PC5/discussions/312) 🟡 Playable with issues; issue [#104](https://github.com/bornaradusin/PC5/issues/104) fixed |
 | Hitman: Blood Money | ✅ Works perfectly | 1.7.0 | GOG, 1.2 | Xbox controller | I added Xinput xbox controller support for the game | I tested Hitman: Blood Money on PC5 and it works extremely well. * Performance: Excellent * Stability: Very stable * Graphics: No issues * Controller: No issues * Crashes: None * Overall: 100% Working The game runs perfectly on PC5 without any problems so far. This may also be useful as a compatibility reference when investigating other older PC games. Thank you for the great work on PC5! | [#88](https://github.com/bornaradusin/PC5/discussions/88) by youss17x, 2026-10-26 |
