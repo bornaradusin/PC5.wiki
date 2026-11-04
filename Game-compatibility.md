@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 176, 🟡 Playable with issues 18, 🔧 Fix out, needs testing 0, 🔍 Being looked at 19, 🧪 Needs testing 4, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 15.
+✅ Works perfectly 177, 🟡 Playable with issues 18, 🔧 Fix out, needs testing 0, 🔍 Being looked at 18, 🧪 Needs testing 4, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 15.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -242,7 +242,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | World of Tanks EU | 🟡 Playable with issues | 2.2.0 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#221](https://github.com/bornaradusin/PC5/issues/221) by gamingpc614-cpu, 2026-10-31 |
 | Wrap House Simulator | ✅ Works perfectly | 1.4.9 |  | DualSense |  | Wrap House Simulator fonctionne parfaitement sur PS5 jailbreakée ! 🎮 Le jeu se lance sans problème, tourne de manière fluide et fonctionne comme prévu. Aucun bug, aucun crash ni ralentissement constaté. Une expérience de jeu impeccable sur PS5 ! | [#158](https://github.com/bornaradusin/PC5/discussions/158) by manoesabourin488-ui, 2026-10-29 |
 | Wreckfest 2 | ✅ Works perfectly |  | Crack-V2025.07.01 | DualSense | Runs flawlessly with sharp, Full HD graphics, even on low system settings. |  | [#382](https://github.com/bornaradusin/PC5/discussions/382) by rifat1616rk-create, 2026-11-03 |
-| Ys IX Monstrum Nox | 🔍 Being looked at | 2.1.2 |  |  |  | nothing went wrong that PC5 could see | [#280](https://github.com/bornaradusin/PC5/issues/280) by jei987, 2026-11-01 |
+| Ys IX Monstrum Nox | ✅ Works perfectly | 2.2.6 |  |  |  |  | [#280](https://github.com/bornaradusin/PC5/issues/280) by jei987, 2026-11-01 |
 | Ys IX: Monstrum Nox with patch spanish | ✅ Works perfectly | 2.2.5 | Steam | Xbox controller |  |  | [#381](https://github.com/bornaradusin/PC5/discussions/381) by jei987, 2026-11-03 |
 | Ys I | 🔍 Being looked at | 2.2.5 |  |  |  | stopped with an error | [#378](https://github.com/bornaradusin/PC5/issues/378) by jei987, 2026-11-03 |
 | Ys Seven | 🔍 Being looked at | 2.2.5 |  |  |  | Starts, but isn't playable | [#383](https://github.com/bornaradusin/PC5/issues/383) by jei987, 2026-11-03 |
