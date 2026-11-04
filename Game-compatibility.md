@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 207, 🟡 Playable with issues 20, 🔧 Fix out, needs testing 0, 🔍 Being looked at 15, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 208, 🟡 Playable with issues 20, 🔧 Fix out, needs testing 0, 🔍 Being looked at 14, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -192,7 +192,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Reblade the death spiral Demo | ✅ Works perfectly | 2.3.0 | Steam demo | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Seems work fine for a 30 GB demo | [#452](https://github.com/bornaradusin/PC5/discussions/452) by volko04, 2026-11-04 |
 | ReCore - Definitive Edition | ✅ Works perfectly |  | CODEX-Last Version | DualSense |  |  | [#274](https://github.com/bornaradusin/PC5/discussions/274) by rifat1616rk-create, 2026-11-01 |
 | Red dead redemption | ✅ Works perfectly |  |  | Xbox controller |  |  | [#196](https://github.com/bornaradusin/PC5/discussions/196) by abdelalidzbmch-crypto, 2026-10-31 |
-| Rehaunted | 🔍 Being looked at | 2.2.6 |  |  |  | nothing went wrong that PC5 could see | [#429](https://github.com/bornaradusin/PC5/issues/429) by cerci123, 2026-11-04 |
+| Rehaunted | ✅ Works perfectly | 2.3.0 |  |  |  |  | [#429](https://github.com/bornaradusin/PC5/issues/429) by cerci123, 2026-11-04 |
 | REPLACED | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#421](https://github.com/bornaradusin/PC5/discussions/421) by cerci123, 2026-11-04; also [#125](https://github.com/bornaradusin/PC5/discussions/125) ✅ Works perfectly |
 | requien | 🏪 Copy needs its store's app | 1.6.5 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#62](https://github.com/bornaradusin/PC5/issues/62) by TORNADONINJA2215, 2026-10-26 |
 | Resident Evil 0 | ✅ Works perfectly | 2.1.0 | GOG 1.0 GOG HotFix | Xbox controller |  | All controllers work. Tested at 1920x1080, Max settings, 60FPS native. | [#256](https://github.com/bornaradusin/PC5/discussions/256) by ReganW0lf, 2026-11-01 |
