@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 187, 🟡 Playable with issues 18, 🔧 Fix out, needs testing 0, 🔍 Being looked at 17, 🧪 Needs testing 4, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 16.
+✅ Works perfectly 188, 🟡 Playable with issues 18, 🔧 Fix out, needs testing 0, 🔍 Being looked at 17, 🧪 Needs testing 4, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 16.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -259,5 +259,6 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Ys The Oath in Felghana | 🔍 Being looked at | 2.2.5 |  |  |  | stopped with an error | [#380](https://github.com/bornaradusin/PC5/issues/380) by jei987, 2026-11-03 |
 | Yu-Gi-Oh Forbidden Memories Recompiled | ✅ Works perfectly | 2.2.1 |  |  |  |  | [#163](https://github.com/bornaradusin/PC5/issues/163) by cucurus123, 2026-10-29 |
 | zelda tears of the kingdom (switch) | ❌ Unresolved: doesn't run | 2.2.2 |  |  |  | Closes before showing anything | [#352](https://github.com/bornaradusin/PC5/issues/352) by perry2323, 2026-11-03 |
+| Zexion | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#425](https://github.com/bornaradusin/PC5/discussions/425) by cerci123, 2026-11-04 |
 
 A game that crashes, doesn't start or isn't playable: open an [issue](https://github.com/bornaradusin/PC5/issues/new/choose) with its log (PC5's **Report on GitHub** writes one for you). The game shows as being looked at while the issue is open (or as a fix out, needing testing, once a PC5 that should fix it is out), then as working perfectly once the issue is closed as completed, or as unresolved (it doesn't run) once it is closed as not planned. A copy of a game that needs its store's app running (Steam, the Xbox app or another), which PC5 can't do, shows as such: another copy of it may run. A game that runs anti-cheat (Easy Anti-Cheat, BattlEye or its own) shows as **anti-cheat: can't run**: anti-cheat needs Windows' own kernel, which the PS5 doesn't have, so no copy of it runs. An issue whose reporter doesn't answer for two days is closed, and the game shows as needing testing: it didn't run for them, but another copy or version of it may. Tested it? Reply on the issue, or open a new one with your log. A game has one row: the best result anyone has had with it (a game that runs for one player can run, given the right copy or version), with its other reports and issues named beside it.
