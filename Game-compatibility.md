@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 211, 🟡 Playable with issues 20, 🔧 Fix out, needs testing 0, 🔍 Being looked at 14, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 211, 🟡 Playable with issues 21, 🔧 Fix out, needs testing 0, 🔍 Being looked at 14, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -59,6 +59,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Cookie cutter | ✅ Works perfectly | 2.2.5 |  | Xbox controller | Works fine. No problem. |  | [#388](https://github.com/bornaradusin/PC5/discussions/388) by cerci123, 2026-11-03 |
 | Cookie.Cutter.Build.13926524 | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 | Game works perfect | [#413](https://github.com/bornaradusin/PC5/discussions/413) by cerci123, 2026-11-04 |
 | Crashlands 2 | ✅ Works perfectly | 1.6.2 |  | DualSense |  |  | [#48](https://github.com/bornaradusin/PC5/discussions/48) by Theuniquejimmy, 2026-10-25 |
+| Crisis Core Final Fantasy 7 Reunion | 🟡 Playable with issues | 2.3.1 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation on; Memory Auto; CPU sharing off | The game works very well, however, there's a small detail: the action buttons (attack, dodge) are shared with the button for using materia; you need to swap the buttons. It works, but you'll need to keep Without two material slots to adjust all the functions, if they can fix that, it will be perfect. | [#463](https://github.com/bornaradusin/PC5/discussions/463) by Darckbreaker, 2026-11-05 |
 | Crisol theather of Idols | ✅ Works perfectly | 2.2.5 |  | Xbox controller | Game runs well. When you first boot up and arrive in the mainmenu the FPS drops a little, but ater that everything runs fine. |  | [#386](https://github.com/bornaradusin/PC5/discussions/386) by cerci123, 2026-11-03 |
 | Crypt Custodian | ✅ Works perfectly | 2.2.6 |  | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Game works fine | [#414](https://github.com/bornaradusin/PC5/discussions/414) by cerci123, 2026-11-04; also [#387](https://github.com/bornaradusin/PC5/discussions/387) ✅ Works perfectly |
 | Darksiders III | ✅ Works perfectly | 2.2.5 |  | Xbox controller |  |  | [#372](https://github.com/bornaradusin/PC5/discussions/372) by majkpe, 2026-11-03 |
