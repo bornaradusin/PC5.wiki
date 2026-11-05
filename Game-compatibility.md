@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 221, 🟡 Playable with issues 23, 🔧 Fix out, needs testing 0, 🔍 Being looked at 21, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 221, 🟡 Playable with issues 24, 🔧 Fix out, needs testing 0, 🔍 Being looked at 21, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -64,6 +64,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Conflict - Desert Storm | ✅ Works perfectly | 1.9.2 | GOG | Keyboard & mouse |  | * Status: 100% Working * Performance: Stable * Stability: Excellent * Controls: Keyboard & Mouse * Crashes: None * Gameplay: No issues encountered | [#147](https://github.com/bornaradusin/PC5/discussions/147) by youss17x, 2026-10-28 |
 | Cookie cutter | ✅ Works perfectly | 2.2.5 |  | Xbox controller | Works fine. No problem. |  | [#388](https://github.com/bornaradusin/PC5/discussions/388) by cerci123, 2026-11-03 |
 | Cookie.Cutter.Build.13926524 | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 | Game works perfect | [#413](https://github.com/bornaradusin/PC5/discussions/413) by cerci123, 2026-11-04 |
+| CORRUPTION 2029 | 🟡 Playable with issues | 2.3.4 | steam | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | At load page A button(X for PS) not functional. i solved press and hold A button then select save slo, quickly press again to A button.Then its select to save.Also when trying to exit game freezes | [#486](https://github.com/bornaradusin/PC5/discussions/486) by volko04, 2026-11-05 |
 | Crashlands 2 | ✅ Works perfectly | 1.6.2 |  | DualSense |  |  | [#48](https://github.com/bornaradusin/PC5/discussions/48) by Theuniquejimmy, 2026-10-25 |
 | Crisis Core Final Fantasy 7 Reunion | 🟡 Playable with issues | 2.3.1 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation on; Memory Auto; CPU sharing off | The game works very well, however, there's a small detail: the action buttons (attack, dodge) are shared with the button for using materia; you need to swap the buttons. It works, but you'll need to keep Without two material slots to adjust all the functions, if they can fix that, it will be perfect. | [#463](https://github.com/bornaradusin/PC5/discussions/463) by Darckbreaker, 2026-11-05 |
 | Crisol theather of Idols | ✅ Works perfectly | 2.2.5 |  | Xbox controller | Game runs well. When you first boot up and arrive in the mainmenu the FPS drops a little, but ater that everything runs fine. |  | [#386](https://github.com/bornaradusin/PC5/discussions/386) by cerci123, 2026-11-03 |
