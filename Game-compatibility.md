@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 219, 🟡 Playable with issues 22, 🔧 Fix out, needs testing 0, 🔍 Being looked at 15, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 220, 🟡 Playable with issues 22, 🔧 Fix out, needs testing 0, 🔍 Being looked at 15, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -227,6 +227,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | SecretsOfGrindea | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 32-bit, draws with Windows; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#422](https://github.com/bornaradusin/PC5/discussions/422) by cerci123, 2026-11-04 |
 | Sekiro shadows die twice 1.06 | ✅ Works perfectly | 2.1.1 | Steam (Cracked) | None |  | It works perfectly at 2K resolution with the highest settings. | [#278](https://github.com/bornaradusin/PC5/discussions/278) by mohem8ad, 2026-11-01 |
 | Sephiria | ✅ Works perfectly | 1.8.5 |  | None | Xbox controller. |  | [#105](https://github.com/bornaradusin/PC5/discussions/105) by Theuniquejimmy, 2026-10-27 |
+| Serious Sam 4 | ✅ Works perfectly |  | GOG-V1.09 | Xbox controller |  | Click 'yes' to bypass the error that appears. | [#477](https://github.com/bornaradusin/PC5/discussions/477) by rifat1616rk-create, 2026-11-05 |
 | Serious Sam Shatterverse | ✅ Works perfectly |  | ElAmigos-latest update | DualSense |  |  | [#271](https://github.com/bornaradusin/PC5/discussions/271) by rifat1616rk-create, 2026-11-01 |
 | Serious Sam Siberian Mayhem | ✅ Works perfectly |  | GOG- Last Version | Xbox controller |  |  | [#449](https://github.com/bornaradusin/PC5/discussions/449) by rifat1616rk-create, 2026-11-04 |
 | Shadow of the Tomb Raider | ✅ Works perfectly | 2.2.5 |  | Keyboard & mouse | must use mouse to bypass the settings configuration menu | 120 FPS! | [#453](https://github.com/bornaradusin/PC5/discussions/453) by majkpe, 2026-11-04 |
