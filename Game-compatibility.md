@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 220, 🟡 Playable with issues 23, 🔧 Fix out, needs testing 0, 🔍 Being looked at 18, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 220, 🟡 Playable with issues 23, 🔧 Fix out, needs testing 0, 🔍 Being looked at 19, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -234,6 +234,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Serious Sam 4 | ✅ Works perfectly |  | GOG-V1.09 | Xbox controller |  | Click 'yes' to bypass the error that appears. | [#477](https://github.com/bornaradusin/PC5/discussions/477) by rifat1616rk-create, 2026-11-05 |
 | Serious Sam Shatterverse | ✅ Works perfectly |  | ElAmigos-latest update | DualSense |  |  | [#271](https://github.com/bornaradusin/PC5/discussions/271) by rifat1616rk-create, 2026-11-01 |
 | Serious Sam Siberian Mayhem | ✅ Works perfectly |  | GOG- Last Version | Xbox controller |  |  | [#449](https://github.com/bornaradusin/PC5/discussions/449) by rifat1616rk-create, 2026-11-04 |
+| Shadow Gambit The Cursed Crew | 🔍 Being looked at | 2.3.4 |  |  |  | nothing went wrong that PC5 could see | [#482](https://github.com/bornaradusin/PC5/issues/482) by volko04, 2026-11-05 |
 | Shadow of the Tomb Raider | ✅ Works perfectly | 2.2.5 |  | Keyboard & mouse | must use mouse to bypass the settings configuration menu | 120 FPS! | [#453](https://github.com/bornaradusin/PC5/discussions/453) by majkpe, 2026-11-04 |
 | Shattered Galaxy | ✅ Works perfectly | 1.009.008 | sgalaxy.com | Keyboard & mouse |  | Runs perfect, am able to log in fine. | [#394](https://github.com/bornaradusin/PC5/discussions/394) by TheSeverinator, 2026-11-03 |
 | Shattered Pixel Dungeon | ✅ Works perfectly | 1.8.8 |  |  |  | A new game starts from PC5 1.8.8. | [#93](https://github.com/bornaradusin/PC5/issues/93) by Theuniquejimmy, 2026-10-26 |
