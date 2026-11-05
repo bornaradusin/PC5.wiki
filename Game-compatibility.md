@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 220, 🟡 Playable with issues 22, 🔧 Fix out, needs testing 0, 🔍 Being looked at 16, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 220, 🟡 Playable with issues 22, 🔧 Fix out, needs testing 0, 🔍 Being looked at 17, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Alabaster dawn | ❌ Unresolved: doesn't run | 2.2.4 |  |  |  | NW.js game: needs several programs running at once, which the PS5 can't do. With --single-process it reaches the loading screen and hangs. | [#354](https://github.com/bornaradusin/PC5/issues/354) by cerci123, 2026-11-03; issue [#315](https://github.com/bornaradusin/PC5/issues/315) doesn't run |
 | Alice Madness Returns | ✅ Works perfectly | 2.0.4 | Build 20220114 | Xbox controller | On the first launch, you need to select control via keyboard and mouse to enter the name at the very beginning. After that, you can switch to the gamepad. |  | [#202](https://github.com/bornaradusin/PC5/discussions/202) by Saturianin, 2026-10-31 |
 | Alien Breed 2 Assault | 🔍 Being looked at | 2.3.4 |  |  |  | ended unexpectedly | [#478](https://github.com/bornaradusin/PC5/issues/478) by volko04, 2026-11-05 |
+| Alien Breed Impact | 🔍 Being looked at | 2.3.4 |  |  |  | ended unexpectedly | [#479](https://github.com/bornaradusin/PC5/issues/479) by volko04, 2026-11-05 |
 | Aliens vs Predator | ✅ Works perfectly | 2.2.8 |  |  |  |  | [#426](https://github.com/bornaradusin/PC5/issues/426) by yaredcf, 2026-11-04 |
 | Alone in the Dark: The New Nightmare | ✅ Works perfectly | 2.3.0 |  |  |  |  | [#239](https://github.com/bornaradusin/PC5/issues/239) by ReganW0lf, 2026-11-01 |
 | Apartement Story | ✅ Works perfectly | 2.2.7 | TENOKE | Xbox controller |  | Everything works | [#431](https://github.com/bornaradusin/PC5/discussions/431) by Kusanagit, 2026-11-04 |
