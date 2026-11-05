@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 224, 🟡 Playable with issues 24, 🔧 Fix out, needs testing 0, 🔍 Being looked at 22, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 224, 🟡 Playable with issues 24, 🔧 Fix out, needs testing 0, 🔍 Being looked at 23, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -136,6 +136,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Heroes of Might and Magic - Horn of the Abyss | ✅ Works perfectly | 2.1.8 | 1.8.0 | Keyboard & mouse |  |  | [#311](https://github.com/bornaradusin/PC5/discussions/311) by gaoyimin1980, 2026-11-02 |
 | Heroes of Might and Magic: Olden Era | ✅ Works perfectly | 2.0.5 |  |  |  |  | [#160](https://github.com/bornaradusin/PC5/issues/160) by gaoyimin1980, 2026-10-29; also [#312](https://github.com/bornaradusin/PC5/discussions/312) 🟡 Playable with issues; issue [#104](https://github.com/bornaradusin/PC5/issues/104) fixed |
 | Hitman: Blood Money | ✅ Works perfectly | 1.7.0 | GOG, 1.2 | Xbox controller | I added Xinput xbox controller support for the game | I tested Hitman: Blood Money on PC5 and it works extremely well. * Performance: Excellent * Stability: Very stable * Graphics: No issues * Controller: No issues * Crashes: None * Overall: 100% Working The game runs perfectly on PC5 without any problems so far. This may also be useful as a compatibility reference when investigating other older PC games. Thank you for the great work on PC5! | [#88](https://github.com/bornaradusin/PC5/discussions/88) by youss17x, 2026-10-26 |
+| Hollowbody | 🔍 Being looked at | 2.3.4 |  |  |  | nothing went wrong that PC5 could see | [#491](https://github.com/bornaradusin/PC5/issues/491) by cerci123, 2026-11-05 |
 | homebrew | 🔍 Being looked at | 2.3.4 |  |  |  | stopped with an error | [#473](https://github.com/bornaradusin/PC5/issues/473) by thinkerbrain68-cpu, 2026-11-05 |
 | House Of Necrosis | ✅ Works perfectly | 2.2.4 | Steam - V. 251105 | DualSense |  |  | [#357](https://github.com/bornaradusin/PC5/discussions/357) by Alecsg09, 2026-11-03 |
 | Huntdown | ✅ Works perfectly | 2.0.8 | windows version | DualSense |  |  | [#252](https://github.com/bornaradusin/PC5/discussions/252) by majkpe, 2026-11-01 |
