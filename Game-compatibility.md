@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 220, 🟡 Playable with issues 23, 🔧 Fix out, needs testing 0, 🔍 Being looked at 19, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 221, 🟡 Playable with issues 23, 🔧 Fix out, needs testing 0, 🔍 Being looked at 19, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -241,6 +241,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Silence of the Siren | ✅ Works perfectly | 2.1.8 | 1.0.8 | Keyboard & mouse |  |  | [#310](https://github.com/bornaradusin/PC5/discussions/310) by gaoyimin1980, 2026-11-02 |
 | Silent Hill 2 Remake | 🟡 Playable with issues | 2.2.5 |  | Xbox controller | For some reason, the game thinks it’s running in a window, which prevents HDR from being enabled (switching to full-screen mode doesn’t help). It averages 30 fps, and lowering the graphics settings pushes it above 40 fps. |  | [#370](https://github.com/bornaradusin/PC5/discussions/370) by majkpe, 2026-11-03 |
 | Silver Pines | ✅ Works perfectly | 2.2.5 |  | DualSense | Game runs very fine. Thanks for everything. |  | [#389](https://github.com/bornaradusin/PC5/discussions/389) by cerci123, 2026-11-03; also [#330](https://github.com/bornaradusin/PC5/discussions/330) ✅ Works perfectly |
+| SKYHILL Black Mist | ✅ Works perfectly | 2.3.4 | steam | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | it runs well | [#483](https://github.com/bornaradusin/PC5/discussions/483) by volko04, 2026-11-05 |
 | Songs of Conquest Yulan | ✅ Works perfectly | 2.1.8 | 1.10.0 | Xbox controller |  |  | [#309](https://github.com/bornaradusin/PC5/discussions/309) by gaoyimin1980, 2026-11-02 |
 | Sons of the Forest | ✅ Works perfectly | 1.9.2 |  |  | Lower texture quality and the other graphics settings in the game's options. | Very demanding: it uses nearly all 8 GB of graphics memory and crashed loading a new game until the graphics were lowered. | [#139](https://github.com/bornaradusin/PC5/issues/139) by marto2183, 2026-10-28 |
 | Sort them Ducks | ✅ Works perfectly | 2.2.5 |  | DualSense |  |  | [#396](https://github.com/bornaradusin/PC5/discussions/396) by Root78, 2026-11-03 |
