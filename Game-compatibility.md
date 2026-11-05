@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 228, 🟡 Playable with issues 23, 🔧 Fix out, needs testing 0, 🔍 Being looked at 23, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 229, 🟡 Playable with issues 23, 🔧 Fix out, needs testing 0, 🔍 Being looked at 23, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -191,6 +191,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Ori and the Will of the Wisps | ✅ Works perfectly | 1.8.1 | V3.1 | Xbox controller | Without frame generation 30-50 fps max graphics With frame generation 60 fps stable max graphics | I tested Ori and the Will of the Wisps on PC5, and the game runs extremely well overall. Test Results * Status: Excellent / Fully Playable * Graphics: Excellent at maximum settings * Stability: Very good * Performance at maximum graphics settings: Approximately 30–50 FPS, with some fluctuations * Performance with Frame Generation enabled: Stable 60 FPS * Gameplay experience: Excellent Performance Observation The game runs very well at maximum graphics settings, but the frame rate fluctuates between approximately 30 and 50 FPS without Frame Generation. After enabling Frame Generation, the frame rate becomes consistently stable at 60 FPS, resulting in a much smoother gameplay experience. Ori and the Will of the Wisps is highly playable on PC5 and delivers an excellent overall experience. Frame Generation makes a significant difference in smoothness when using maximum graphics settings. Thank you for the excellent work on PC5 and for making these PC games playable on PS5! | [#97](https://github.com/bornaradusin/PC5/discussions/97) by youss17x, 2026-10-27; also [#466](https://github.com/bornaradusin/PC5/discussions/466) 🟡 Playable with issues |
 | Origament: A Paper Adventure | ✅ Works perfectly | 2.2.2 | GOG | Xbox controller |  |  | [#333](https://github.com/bornaradusin/PC5/discussions/333) by JKeyRandom, 2026-11-02 |
 | Out of Sight | ✅ Works perfectly | 2.2.2 | Steam | DualSense |  |  | [#336](https://github.com/bornaradusin/PC5/discussions/336) by JKeyRandom, 2026-11-02 |
+| OutRun 2006: Coast 2 Coast | ✅ Works perfectly | 2.3.7 | windows version | Xbox controller |  |  | [#499](https://github.com/bornaradusin/PC5/discussions/499) by majkpe, 2026-11-05 |
 | over the hill | ✅ Works perfectly | 1.8 |  | DualSense |  |  | [#133](https://github.com/bornaradusin/PC5/discussions/133) by play2free, 2026-10-28; also [#31](https://github.com/bornaradusin/PC5/discussions/31) ✅ Works perfectly |
 | Pacer | ✅ Works perfectly | 2.1.2 | windows version | Xbox controller |  |  | [#283](https://github.com/bornaradusin/PC5/discussions/283) by majkpe, 2026-11-01 |
 | Papers, Please | ✅ Works perfectly | 2.2.2 |  | Keyboard & mouse |  |  | [#348](https://github.com/bornaradusin/PC5/discussions/348) by WolfgarDrastic, 2026-11-03 |
