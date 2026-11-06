@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 238, 🟡 Playable with issues 26, 🔧 Fix out, needs testing 0, 🔍 Being looked at 25, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 238, 🟡 Playable with issues 26, 🔧 Fix out, needs testing 0, 🔍 Being looked at 22, 🧪 Needs testing 8, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -84,7 +84,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Diddy kong racing Recomp | ✅ Works perfectly | 2.3.4 | Github ver last | DualSense | Run very well. | Dont can load the texture packs, because this need a new subwindow and the launcher is in first plane always.. out of that 100% playable | [#502](https://github.com/bornaradusin/PC5/discussions/502) by evilyashiro666-art, 2026-11-05 |
 | Dispatch | ✅ Works perfectly | 1.5.0 | Repack | Xbox controller |  |  | [#507](https://github.com/bornaradusin/PC5/discussions/507) by greenarcotics, 2026-11-06 |
 | Divinum | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 | Game works perfect | [#415](https://github.com/bornaradusin/PC5/discussions/415) by cerci123, 2026-11-04 |
-| Dont Scream | 🔍 Being looked at | 2.2.5 |  |  |  | nothing went wrong that PC5 could see | [#408](https://github.com/bornaradusin/PC5/issues/408) by ronancostapereira, 2026-11-04 |
+| Dont Scream | 🧪 Needs testing | 2.2.5 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#408](https://github.com/bornaradusin/PC5/issues/408) by ronancostapereira, 2026-11-04 |
 | DOOMBLADE | ✅ Works perfectly | 2.3.4 | GOG | DualSense | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#489](https://github.com/bornaradusin/PC5/discussions/489) by cerci123, 2026-11-05 |
 | Door Kickers 2 | ✅ Works perfectly | 1.6.0 |  | Keyboard & mouse |  | Works perfectly, haven't noticed any issues | [#49](https://github.com/bornaradusin/PC5/discussions/49) by karlik-marx, 2026-10-25 |
 | Dragon Age Origins | ✅ Works perfectly | 2.0.3 | GOG 1.05 | Keyboard & mouse |  | Tested 1080p, Max settings, 60fps | [#195](https://github.com/bornaradusin/PC5/discussions/195) by ReganW0lf, 2026-10-31; issue [#191](https://github.com/bornaradusin/PC5/issues/191) fixed |
@@ -301,7 +301,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Tunic | ✅ Works perfectly | 2.3.1 |  | Xbox controller |  | 120 fps | [#469](https://github.com/bornaradusin/PC5/discussions/469) by majkpe, 2026-11-05 |
 | Twilight monk | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#423](https://github.com/bornaradusin/PC5/discussions/423) by cerci123, 2026-11-04 |
 | Under the Island | ✅ Works perfectly | 1.8.5 |  | DualSense |  |  | [#107](https://github.com/bornaradusin/PC5/discussions/107) by Theuniquejimmy, 2026-10-27 |
-| Unicycle.Together.v1.2.1.0 | 🔍 Being looked at | 2.2.5 |  |  |  | closed before showing anything | [#385](https://github.com/bornaradusin/PC5/issues/385) by joker-zone, 2026-11-03 |
+| Unicycle.Together.v1.2.1.0 | 🧪 Needs testing | 2.2.5 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#385](https://github.com/bornaradusin/PC5/issues/385) by joker-zone, 2026-11-03 |
 | Vigil longest night | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 32-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#424](https://github.com/bornaradusin/PC5/discussions/424) by cerci123, 2026-11-04 |
 | Voidwrought | ✅ Works perfectly | 2.3.4 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#496](https://github.com/bornaradusin/PC5/discussions/496) by cerci123, 2026-11-05 |
 | The Walking Dead: The Telltale Definitive Edition | ✅ Works perfectly | 2.1.1 |  | DualSense | Fullhd | It works well and is stable. | [#266](https://github.com/bornaradusin/PC5/discussions/266) by KorsanTaksici, 2026-11-01 |
@@ -322,7 +322,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | You Are Empty: Absolute Edition | ✅ Works perfectly | 2.3.0 | Skidrowreloaded v.20261029 | DualSense |  | Everything works as intended; the DualSense is fully supported. | [#447](https://github.com/bornaradusin/PC5/discussions/447) by Kusanagit, 2026-11-04 |
 | Ys IX Monstrum Nox | ✅ Works perfectly | 2.2.6 |  |  |  |  | [#280](https://github.com/bornaradusin/PC5/issues/280) by jei987, 2026-11-01 |
 | Ys IX: Monstrum Nox with patch spanish | ✅ Works perfectly | 2.2.5 | Steam | Xbox controller |  |  | [#381](https://github.com/bornaradusin/PC5/discussions/381) by jei987, 2026-11-03 |
-| Ys I | 🔍 Being looked at | 2.2.5 |  |  |  | stopped with an error | [#378](https://github.com/bornaradusin/PC5/issues/378) by jei987, 2026-11-03 |
+| Ys I | 🧪 Needs testing | 2.2.5 |  |  |  | No reply: another copy or version may run. stopped with an error | [#378](https://github.com/bornaradusin/PC5/issues/378) by jei987, 2026-11-03 |
 | Ys Seven | ✅ Works perfectly | 2.3.0 |  |  |  |  | [#383](https://github.com/bornaradusin/PC5/issues/383) by jei987, 2026-11-03 |
 | Ys The Oath in Felghana | 🟡 Playable with issues | 2.3.4 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#380](https://github.com/bornaradusin/PC5/issues/380) by jei987, 2026-11-03 |
 | Yu-Gi-Oh Forbidden Memories Recompiled | ✅ Works perfectly | 2.2.1 |  |  |  |  | [#163](https://github.com/bornaradusin/PC5/issues/163) by cucurus123, 2026-10-29 |
