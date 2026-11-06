@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 239, 🟡 Playable with issues 26, 🔧 Fix out, needs testing 0, 🔍 Being looked at 25, 🧪 Needs testing 8, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 239, 🟡 Playable with issues 26, 🔧 Fix out, needs testing 0, 🔍 Being looked at 26, 🧪 Needs testing 8, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -203,6 +203,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Origament: A Paper Adventure | ✅ Works perfectly | 2.2.2 | GOG | Xbox controller |  |  | [#333](https://github.com/bornaradusin/PC5/discussions/333) by JKeyRandom, 2026-11-02 |
 | Out of Sight | ✅ Works perfectly | 2.2.2 | Steam | DualSense |  |  | [#336](https://github.com/bornaradusin/PC5/discussions/336) by JKeyRandom, 2026-11-02 |
 | OutRun 2006: Coast 2 Coast | ✅ Works perfectly | 2.3.7 | windows version | Xbox controller |  |  | [#499](https://github.com/bornaradusin/PC5/discussions/499) by majkpe, 2026-11-05 |
+| Overlord | 🔍 Being looked at | 2.3.4 |  |  |  | Closes before showing anything | [#521](https://github.com/bornaradusin/PC5/issues/521) by majkpe, 2026-11-06 |
 | over the hill | ✅ Works perfectly | 1.8 |  | DualSense |  |  | [#133](https://github.com/bornaradusin/PC5/discussions/133) by play2free, 2026-10-28; also [#31](https://github.com/bornaradusin/PC5/discussions/31) ✅ Works perfectly |
 | Pacer | ✅ Works perfectly | 2.1.2 | windows version | Xbox controller |  |  | [#283](https://github.com/bornaradusin/PC5/discussions/283) by majkpe, 2026-11-01 |
 | Papers, Please | ✅ Works perfectly | 2.2.2 |  | Keyboard & mouse |  |  | [#348](https://github.com/bornaradusin/PC5/discussions/348) by WolfgarDrastic, 2026-11-03 |
