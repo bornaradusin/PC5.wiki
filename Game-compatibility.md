@@ -2,12 +2,13 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 238, 🟡 Playable with issues 26, 🔧 Fix out, needs testing 0, 🔍 Being looked at 23, 🧪 Needs testing 8, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 238, 🟡 Playable with issues 26, 🔧 Fix out, needs testing 0, 🔍 Being looked at 24, 🧪 Needs testing 8, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 007 First Light | ✅ Works perfectly | 2.1.0 |  | Xbox controller | Tested configuration: 1. Start `Retail/007FirstLight.exe`. 2. Graphics API: **Auto**. 3. Resolution: **1920 × 1080**. 4. Frame generation: **On**. 5. CPU sharing: **Off**. 6. Memory: **Auto**. No additional launch arguments. | - **Gameplay:** introduction passed, shader compilation completed and a gameplay session tested. No issues reported during that section. - **Sound:** working. - **Resolution:** 1920 × 1080. - **Performance:** frame generation enabled; FPS and test duration 60 fps. - **Save/load:** not yet confirmed. - **Setup:** PS5 firmware 10.60. | [#258](https://github.com/bornaradusin/PC5/discussions/258) by swizzbeatz, 2026-11-01 |
 | Ace Combat Assault Horizon Enhanced Edition | ✅ Works perfectly | 2.0.7 |  | DualSense |  |  | [#217](https://github.com/bornaradusin/PC5/discussions/217) by swizzbeatz, 2026-10-31 |
+| The Adventures of Elliot The Millennium Tales | 🔍 Being looked at | 2.3.5 |  |  |  | nothing went wrong that PC5 could see | [#518](https://github.com/bornaradusin/PC5/issues/518) by cerci123, 2026-11-06 |
 | Age of Barbarians Chronicles | ✅ Works perfectly | 2.2.2 | GOG | Xbox controller |  |  | [#332](https://github.com/bornaradusin/PC5/discussions/332) by JKeyRandom, 2026-11-02 |
 | Age of Empires HD Edition | 🟡 Playable with issues | 2.3.2 |  | Keyboard & mouse |  | Game works fine, mouse works too, but keyboard is not recognized. | [#468](https://github.com/bornaradusin/PC5/discussions/468) by matusewicz, 2026-11-05 |
 | Aggelos 2 | ✅ Works perfectly | 2.2.1 |  | Xbox controller |  | Game runs now good. No more slowdon in the menu. | [#327](https://github.com/bornaradusin/PC5/discussions/327) by cerci123, 2026-11-02; issue [#218](https://github.com/bornaradusin/PC5/issues/218) fixed |
