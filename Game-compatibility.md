@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 232, 🟡 Playable with issues 24, 🔧 Fix out, needs testing 0, 🔍 Being looked at 24, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 233, 🟡 Playable with issues 24, 🔧 Fix out, needs testing 0, 🔍 Being looked at 24, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -267,6 +267,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Spin Rhythm XD | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#34](https://github.com/bornaradusin/PC5/discussions/34) by Theuniquejimmy, 2026-10-25 |
 | Splinter Cell Blacklist | ✅ Works perfectly | 1.8.7 | v1.03 | Xbox controller |  | Test Results * Status: 100% Working * Graphics: Maximum settings * FPS: Stable 60 FPS * Performance: Excellent * Stability: Very high * Gameplay: No issues encountered * Crashes: None | [#118](https://github.com/bornaradusin/PC5/discussions/118) by youss17x, 2026-10-28 |
 | SPRAWL Zero | ✅ Works perfectly | 1.6.5 | v 02 / Build 25787069 | Xbox controller |  |  | [#69](https://github.com/bornaradusin/PC5/discussions/69) by Saturianin, 2026-10-26 |
+| Starbites | ✅ Works perfectly |  | Store | DualSense |  |  | [#505](https://github.com/bornaradusin/PC5/discussions/505) by lucioapply-ux, 2026-11-06 |
 | Star Wars Outlaws | 🏪 Copy needs its store's app | 2.0.8 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#230](https://github.com/bornaradusin/PC5/issues/230) by mohem8ad, 2026-11-01 |
 | State Of Decay 2 | 🏪 Copy needs its store's app | 2.0.5 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#210](https://github.com/bornaradusin/PC5/issues/210) by Matatu111, 2026-10-31 |
 | Stellar Blade | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | closed before showing anything | [#229](https://github.com/bornaradusin/PC5/issues/229) by scscsc6660-eng, 2026-11-01; issue [#65](https://github.com/bornaradusin/PC5/issues/65) doesn't run; issue [#61](https://github.com/bornaradusin/PC5/issues/61) doesn't run |
