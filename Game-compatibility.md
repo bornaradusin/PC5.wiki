@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 236, 🟡 Playable with issues 25, 🔧 Fix out, needs testing 0, 🔍 Being looked at 26, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 236, 🟡 Playable with issues 26, 🔧 Fix out, needs testing 0, 🔍 Being looked at 26, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -75,6 +75,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Crypt Custodian | ✅ Works perfectly | 2.2.6 |  | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Game works fine | [#414](https://github.com/bornaradusin/PC5/discussions/414) by cerci123, 2026-11-04; also [#387](https://github.com/bornaradusin/PC5/discussions/387) ✅ Works perfectly |
 | Darksiders III | ✅ Works perfectly | 2.2.5 |  | Xbox controller |  |  | [#372](https://github.com/bornaradusin/PC5/discussions/372) by majkpe, 2026-11-03 |
 | Deadpool | ✅ Works perfectly | 2.2.5 |  | DualSense | No changes made. | Runs perfectly with max graphics and full controller support. No issues found | [#430](https://github.com/bornaradusin/PC5/discussions/430) by izx-wav, 2026-11-04 |
+| Dead Space | 🟡 Playable with issues | 2.3.4 | GOG 1.0.0.222 | Xbox controller | The game plays perfectly fine, visually you may need to turn the brightness down as the default on the pc version can be set too high | THE GAME WILL CRASH WHEN SAVING to prevent this you will need to add saves for the game to overwrite follow this guide here, i tested this myself and it works https://steamcommunity.com/sharedfiles/filedetails/?id=825754418 | [#513](https://github.com/bornaradusin/PC5/discussions/513) by BelleFoxo, 2026-11-06 |
 | Dead Space 2 | 🟡 Playable with issues | 2.1.4 | 1.1 | Xbox controller |  | 能1440p游玩，但不能存档，控制器只能Xbox模式 | [#297](https://github.com/bornaradusin/PC5/discussions/297) by hywei2026, 2026-11-02; issue [#351](https://github.com/bornaradusin/PC5/issues/351) open |
 | Deep Rock Galactic Survivor | ✅ Works perfectly | 1.6.5 | Steam | DualSense |  |  | [#54](https://github.com/bornaradusin/PC5/discussions/54) by PsiFactors, 2026-10-25 |
 | Devotion | ✅ Works perfectly | 2.2.7 | El Amigos | Keyboard & mouse |  | Everything works perfectly. Key mapping for smooth gameplay. X = E O = Esc ▢ = R △ = T Touchpad = Backspace | [#432](https://github.com/bornaradusin/PC5/discussions/432) by Kusanagit, 2026-11-04 |
