@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 234, 🟡 Playable with issues 24, 🔧 Fix out, needs testing 0, 🔍 Being looked at 24, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 235, 🟡 Playable with issues 24, 🔧 Fix out, needs testing 0, 🔍 Being looked at 24, 🧪 Needs testing 5, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -250,6 +250,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Shadow of the Tomb Raider | ✅ Works perfectly | 2.2.5 |  | Keyboard & mouse | must use mouse to bypass the settings configuration menu | 120 FPS! | [#453](https://github.com/bornaradusin/PC5/discussions/453) by majkpe, 2026-11-04 |
 | Shattered Galaxy | ✅ Works perfectly | 1.009.008 | sgalaxy.com | Keyboard & mouse |  | Runs perfect, am able to log in fine. | [#394](https://github.com/bornaradusin/PC5/discussions/394) by TheSeverinator, 2026-11-03 |
 | Shattered Pixel Dungeon | ✅ Works perfectly | 1.8.8 |  |  |  | A new game starts from PC5 1.8.8. | [#93](https://github.com/bornaradusin/PC5/issues/93) by Theuniquejimmy, 2026-10-26 |
+| Ship of Harkinian (Zelda Ocarina of time recomp) | ✅ Works perfectly | 2.1.0 | Recomp store | DualSense |  |  | [#508](https://github.com/bornaradusin/PC5/discussions/508) by greenarcotics, 2026-11-06 |
 | Silence of the Siren | ✅ Works perfectly | 2.1.8 | 1.0.8 | Keyboard & mouse |  |  | [#310](https://github.com/bornaradusin/PC5/discussions/310) by gaoyimin1980, 2026-11-02 |
 | Silent Hill 2 Remake | 🟡 Playable with issues | 2.2.5 |  | Xbox controller | For some reason, the game thinks it’s running in a window, which prevents HDR from being enabled (switching to full-screen mode doesn’t help). It averages 30 fps, and lowering the graphics settings pushes it above 40 fps. |  | [#370](https://github.com/bornaradusin/PC5/discussions/370) by majkpe, 2026-11-03 |
 | Silica | 🔍 Being looked at | 2.3.4 |  |  |  | Stops with an error | [#501](https://github.com/bornaradusin/PC5/issues/501) by JKeyRandom, 2026-11-05 |
