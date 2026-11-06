@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 242, 🟡 Playable with issues 26, 🔧 Fix out, needs testing 0, 🔍 Being looked at 28, 🧪 Needs testing 8, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 243, 🟡 Playable with issues 26, 🔧 Fix out, needs testing 0, 🔍 Being looked at 28, 🧪 Needs testing 8, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -39,6 +39,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | The Binding of Isaac Complete Edition | ✅ Works perfectly | 1.6.6 | PLAZA | Xbox controller |  | Dualsense doesn't work. | [#73](https://github.com/bornaradusin/PC5/discussions/73) by Theuniquejimmy, 2026-10-26 |
 | The Binding of Isaac: Rebirth | ❌ Unresolved: doesn't run | 1.6.2 |  |  |  | This copy's OnlineFix.dll runs code from memory the PS5 doesn't let a program make runnable. | [#43](https://github.com/bornaradusin/PC5/issues/43) by Theuniquejimmy, 2026-10-25 |
 | The Black Heart (Mugen) | ✅ Works perfectly | 2.2.2 |  | Xbox controller | Standart |  | [#349](https://github.com/bornaradusin/PC5/discussions/349) by WolfgarDrastic, 2026-11-03 |
+| Blood: Flesh Supply | ✅ Works perfectly | 2.2.2 | GOG | Xbox controller |  |  | [#528](https://github.com/bornaradusin/PC5/discussions/528) by WolfgarDrastic, 2026-11-06 |
 | Bloodstained: Ritual of the Night | ✅ Works perfectly | 2.0.3 |  | Xbox controller |  |  | [#198](https://github.com/bornaradusin/PC5/discussions/198) by amazps123-cpu, 2026-10-31 |
 | Bloodstrike | 🛡️ Anti-cheat: can't run | 1.6.5 |  |  |  | Online-only, with anti-cheat, which PC5 can't run. | [#59](https://github.com/bornaradusin/PC5/issues/59) by bornaradusin, 2026-10-26 |
 | Bloomtown | ✅ Works perfectly | 1.6.5 |  | DualSense |  |  | [#52](https://github.com/bornaradusin/PC5/discussions/52) by Theuniquejimmy, 2026-10-25 |
