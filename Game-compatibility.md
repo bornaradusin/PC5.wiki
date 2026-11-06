@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 240, 🟡 Playable with issues 26, 🔧 Fix out, needs testing 0, 🔍 Being looked at 26, 🧪 Needs testing 8, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 241, 🟡 Playable with issues 26, 🔧 Fix out, needs testing 0, 🔍 Being looked at 26, 🧪 Needs testing 8, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -48,6 +48,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | BrokenLore DONT WATCH | ✅ Works perfectly |  | TENOKE-Last Update | DualSense |  |  | [#272](https://github.com/bornaradusin/PC5/discussions/272) by rifat1616rk-create, 2026-11-01 |
 | Broken Sword 3: The Sleeping Dragon | ✅ Works perfectly | 1.6.0 | GOG | DualSense | Just had to map the controls for the Dualsense. | 1920x1080, Max settings, Native 60fps. Save/load working, sound works. | [#128](https://github.com/bornaradusin/PC5/discussions/128) by ReganW0lf, 2026-10-28 |
 | Buckshot Roulette | ✅ Works perfectly | 2.0.5 | 2.3.4 |  |  | The game works great out of the box and doesn't need anything changed. It supports Controller and Keyboard & Mouse. Multi-player doesn't work yet (similar to other games). | [#204](https://github.com/bornaradusin/PC5/discussions/204) by AmirHAskari, 2026-10-31 |
+| Bully Scholarship Edition | ✅ Works perfectly | 2.3.5 | ElAmigos, UP1.200 | Xbox controller | PC5 Graphics mode > Alternative Aspect ratio > Keep (change resolution in game settings) Stutter fix > OFF 60FPS =D | 1080p 60FPS =D | [#524](https://github.com/bornaradusin/PC5/discussions/524) by nyksca, 2026-11-06 |
 | Call of Duty: Modern Warfare 2 Campaign Remastered | ✅ Works perfectly |  | Razor 1911 | Xbox controller |  |  | [#475](https://github.com/bornaradusin/PC5/discussions/475) by Pazuzo, 2026-11-05 |
 | Call of Duty Modern Warfare 2 Remastered PC | ✅ Works perfectly | 2.3.4 |  | None | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing on | o jogo roda muito bem 100% | [#471](https://github.com/bornaradusin/PC5/discussions/471) by nogueiraluciana739-hue, 2026-11-05 |
 | Call of Duty - Modern Warfare 4 (2026) | 🛡️ Anti-cheat: can't run | 2.0.4 |  |  |  | It runs anti-cheat, which needs Windows' own kernel and can't run on the PS5, whichever copy. | [#197](https://github.com/bornaradusin/PC5/issues/197) by MNGPLAYS, 2026-10-31 |
