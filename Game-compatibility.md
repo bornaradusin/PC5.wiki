@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 243, 🟡 Playable with issues 26, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 8, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 243, 🟡 Playable with issues 27, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 8, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -171,6 +171,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Legacy of Kain - Ascendance | ✅ Works perfectly | 2.2.2 | GOG | DualSense |  |  | [#337](https://github.com/bornaradusin/PC5/discussions/337) by JKeyRandom, 2026-11-02 |
 | The Legend of Enveloped Demons | ✅ Works perfectly | 2.1.5 |  |  |  |  | [#290](https://github.com/bornaradusin/PC5/issues/290) by cupben, 2026-11-01 |
 | Lego LOTR | ✅ Works perfectly | 2.1.8 |  |  |  |  | [#175](https://github.com/bornaradusin/PC5/issues/175) by Theuniquejimmy, 2026-10-30 |
+| Lightyear Frontier | 🟡 Playable with issues | 2.3.5 | ElAmigos, up1.0.2540 | Xbox controller | mode>Auto / Graphics memory>5gb / Resolution>1440p / StutterFIX>ON | I recommend running the game at 30 FPS because unfortunately, there is some stuttering, though it's not too abrupt. If you try to set it to 60 FPS, the stuttering becomes more noticeable. On the other hand, feel free to crank up the graphic quality. =D It's completely playable. | [#531](https://github.com/bornaradusin/PC5/discussions/531) by nyksca, 2026-11-06 |
 | Log Riders | ✅ Works perfectly | 2.0.7 | GOG v1.071 | DualSense | It doesn't detect the Xbox controller mode properly, set it to DualSense. | It runs at 60 fps at any resolution you set. | [#225](https://github.com/bornaradusin/PC5/discussions/225) by JKeyRandom, 2026-10-31 |
 | Lost Eidolons Veil of the Witch | ✅ Works perfectly | 1.6.2 |  | DualSense | added a launch.txt file that contained "-pcplatform steam". |  | [#66](https://github.com/bornaradusin/PC5/discussions/66) by Theuniquejimmy, 2026-10-26 |
 | Lucius | ✅ Works perfectly | 2.2.2 | GOG | Xbox controller | Modo gráfico - Compatibilidade ( lento) Resol: 1080p Mem: 4gb Memória gráfica: Max |  | [#346](https://github.com/bornaradusin/PC5/discussions/346) by WolfgarDrastic, 2026-11-03 |
