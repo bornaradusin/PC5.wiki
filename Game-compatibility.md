@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 258, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 31, 🧪 Needs testing 11, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 259, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 31, 🧪 Needs testing 11, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -113,6 +113,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Enshrouded | ✅ Works perfectly | 2.2.6 |  |  |  |  | [#400](https://github.com/bornaradusin/PC5/issues/400) by Theuniquejimmy, 2026-11-03; also [#30](https://github.com/bornaradusin/PC5/discussions/30) ✅ Works perfectly |
 | Enslaved | ✅ Works perfectly | 2.2.2 | Steamrip | Xbox controller |  | Maxima calidad. 60 fps estables | [#350](https://github.com/bornaradusin/PC5/discussions/350) by ronrivas18-jpg, 2026-11-03 |
 | Escape from ever after | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#417](https://github.com/bornaradusin/PC5/discussions/417) by cerci123, 2026-11-04 |
+| The Escapists 2 | ✅ Works perfectly |  |  | DualSense |  |  | [#558](https://github.com/bornaradusin/PC5/discussions/558) by Kusanagit, 2026-11-07 |
 | Eternal Strands | ✅ Works perfectly | 2.2.4 |  | DualSense |  | 1440p 60fps | [#406](https://github.com/bornaradusin/PC5/discussions/406) by binderclips155, 2026-11-04 |
 | Euro Truck Simulator 2 | ✅ Works perfectly | 2.2.2 |  |  |  |  | [#344](https://github.com/bornaradusin/PC5/issues/344) by AC-Lover, 2026-11-03; also [#237](https://github.com/bornaradusin/PC5/discussions/237) 🟡 Playable with issues |
 | The Expanse: A Telltale Series | ✅ Works perfectly | 2.3.5 |  | Xbox controller | You need to activate Stutter Fix or it will freeze from time to time. | At max settings, you will get 45-60 fps, but it feels a little bit stuttery even with VRR. I think it works beter with framegen 40->120Hz. Audio clips sometimes but I don't know if the game is like that. | [#549](https://github.com/bornaradusin/PC5/discussions/549) by GuillermoAVeces, 2026-11-07 |
