@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 261, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 32, 🧪 Needs testing 11, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 262, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 32, 🧪 Needs testing 11, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -290,6 +290,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Shattered Galaxy | ✅ Works perfectly | 1.009.008 | sgalaxy.com | Keyboard & mouse |  | Runs perfect, am able to log in fine. | [#394](https://github.com/bornaradusin/PC5/discussions/394) by TheSeverinator, 2026-11-03 |
 | Shattered Pixel Dungeon | ✅ Works perfectly | 1.8.8 |  |  |  | A new game starts from PC5 1.8.8. | [#93](https://github.com/bornaradusin/PC5/issues/93) by Theuniquejimmy, 2026-10-26 |
 | Ship of Harkinian (Zelda Ocarina of time recomp) | ✅ Works perfectly | 2.1.0 | Recomp store | DualSense |  |  | [#508](https://github.com/bornaradusin/PC5/discussions/508) by greenarcotics, 2026-11-06 |
+| Showgunners | ✅ Works perfectly | 2.3.5 | steam | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | runs well <img width="3840" height="2160" alt="PC5_20261107212244" src="https://github.com/user-attachments/assets/d1452e88-3014-4775-aefb-39160433655d" /> <img width="3840" height="2160" alt="PC5_20261107212256" src="https://github.com/user-attachments/assets/82df2058-96cb-48d3-9a5a-9abb9ba287ad" /> | [#562](https://github.com/bornaradusin/PC5/discussions/562) by volko04, 2026-11-07 |
 | Silence of the Siren | ✅ Works perfectly | 2.1.8 | 1.0.8 | Keyboard & mouse |  |  | [#310](https://github.com/bornaradusin/PC5/discussions/310) by gaoyimin1980, 2026-11-02 |
 | Silent Hill 2 Remake | 🟡 Playable with issues | 2.2.5 |  | Xbox controller | For some reason, the game thinks it’s running in a window, which prevents HDR from being enabled (switching to full-screen mode doesn’t help). It averages 30 fps, and lowering the graphics settings pushes it above 40 fps. |  | [#370](https://github.com/bornaradusin/PC5/discussions/370) by majkpe, 2026-11-03 |
 | Silica | 🔍 Being looked at | 2.3.4 |  |  |  | Stops with an error | [#501](https://github.com/bornaradusin/PC5/issues/501) by JKeyRandom, 2026-11-05 |
