@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 259, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 31, 🧪 Needs testing 11, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 259, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 32, 🧪 Needs testing 11, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -324,6 +324,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Tales of Eternia Remastered | ✅ Works perfectly | 1.8.5 |  | None |  | Takes awhile to install and looks like it hangs due to 30000 small files. | [#106](https://github.com/bornaradusin/PC5/discussions/106) by Theuniquejimmy, 2026-10-27 |
 | TCG CARD SHOP SIMULATOR | ✅ Works perfectly | 1.9.4 | 1.04 | DualSense |  | Status: Works perfectly ✅ Tested TCG Card Shop Simulator on a jailbroken PS5 using PC5 v1.8.0 (firmware 13.59). * ✅ Game launches successfully. * ✅ Main menu displays correctly. * ✅ DualSense controller works. * ✅ Gameplay works. * ✅ Shop interactions work. * ✅ Saving and loading work. * ✅ No issues encountered during testing. * ✅ Game executable can launch without the Steam client on Windows. Overall: Fully playable on PC5. All tested features are working correctly. Performance: No exact FPS measurements recorded. | [#152](https://github.com/bornaradusin/PC5/discussions/152) by manoesabourin488-ui, 2026-10-28 |
 | The Thaumaturge | 🔍 Being looked at | 2.3.0 |  |  |  | nothing went wrong that PC5 could see | [#458](https://github.com/bornaradusin/PC5/issues/458) by volko04, 2026-11-04 |
+| Thief 2: Metal Age | 🔍 Being looked at | 2.3.5 |  |  |  | Starts, but isn't playable | [#559](https://github.com/bornaradusin/PC5/issues/559) by karlik-marx, 2026-11-07 |
 | Thief: Definitive Edition | ✅ Works perfectly | 1.9.8 | v1.7 | Xbox controller |  | * Status: 100% Working * Graphics: Maximum settings * FPS: Very stable * Performance: Excellent * Stability: Excellent * Gameplay: Smooth and responsive * Crashes: None * Stuttering: None encountered * Controller Support Both Xbox Controller and Keyboard & Mouse work perfectly. | [#161](https://github.com/bornaradusin/PC5/discussions/161) by youss17x, 2026-10-29 |
 | Thief Gold | ✅ Works perfectly | 1.6.0 | GOG | Keyboard & mouse |  | Everything plays fine. The only issue I noticed is that it freezes for about 5-10 seconds when quick saving. Hope it's possible to resolve it in future updates | [#47](https://github.com/bornaradusin/PC5/discussions/47) by karlik-marx, 2026-10-25 |
 | Tomb raider 2013 | ✅ Works perfectly |  | Initial release | Xbox controller | Noting to change | It runs good | [#437](https://github.com/bornaradusin/PC5/discussions/437) by dontaisewell17-netizen, 2026-11-04 |
