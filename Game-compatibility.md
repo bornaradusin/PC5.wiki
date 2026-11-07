@@ -218,7 +218,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | over the hill | ✅ Works perfectly | 1.8 |  | DualSense |  |  | [#133](https://github.com/bornaradusin/PC5/discussions/133) by play2free, 2026-10-28; also [#31](https://github.com/bornaradusin/PC5/discussions/31) ✅ Works perfectly |
 | Pacer | ✅ Works perfectly | 2.1.2 | windows version | Xbox controller |  |  | [#283](https://github.com/bornaradusin/PC5/discussions/283) by majkpe, 2026-11-01 |
 | Papers, Please | ✅ Works perfectly | 2.2.2 |  | Keyboard & mouse |  |  | [#348](https://github.com/bornaradusin/PC5/discussions/348) by WolfgarDrastic, 2026-11-03 |
-| Phantom Blade Zero | 🔍 Being looked at | 2.2.5 |  |  |  | nothing went wrong that PC5 could see | [#395](https://github.com/bornaradusin/PC5/issues/395) by remolatron, 2026-11-03 |
+| Phantom blade zero | 🔍 Being looked at | 2.3.5 |  |  |  | Starts, but isn't playable | [#539](https://github.com/bornaradusin/PC5/issues/539) by sjmak, 2026-11-07; issue [#395](https://github.com/bornaradusin/PC5/issues/395) open |
 | PinballFX | ✅ Works perfectly | 2.0.5 |  |  |  |  | [#186](https://github.com/bornaradusin/PC5/issues/186) by PsiFactors, 2026-10-30 |
 | Pixel Cup Soccer - Ultimate Edition | ✅ Works perfectly | 1.8.5 | Steam | Xbox controller |  |  | [#112](https://github.com/bornaradusin/PC5/discussions/112) by JKeyRandom, 2026-10-27 |
 | Pizza Tower | ✅ Works perfectly | 2.3.0 | GOG, Newest version | Xbox controller |  |  | [#456](https://github.com/bornaradusin/PC5/discussions/456) by Wraiax, 2026-11-04 |
