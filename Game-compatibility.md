@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 262, 🟡 Playable with issues 29, 🔧 Fix out, needs testing 0, 🔍 Being looked at 36, 🧪 Needs testing 9, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 263, 🟡 Playable with issues 29, 🔧 Fix out, needs testing 0, 🔍 Being looked at 36, 🧪 Needs testing 9, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -279,6 +279,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Samurai Warriors 4 DX | ✅ Works perfectly | 1.9.8 | 1.0.10 | Xbox controller |  |  | [#173](https://github.com/bornaradusin/PC5/discussions/173) by SuperLeiyan, 2026-10-30 |
 | SAVE AMANI | ✅ Works perfectly | 2.3.5 | Steam | Xbox controller | This needs to be done in order to view the text in the game correctly: Copy arial.ttf, arialbd.ttf, ariali.ttf and arialbi.ttf from C:\Windows\Fonts on any Windows PC to /data/prospero-win/prefixes/save-amani/drive_c/windows/Fonts/, replacing the files there. 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Steam emulator off |  | [#553](https://github.com/bornaradusin/PC5/discussions/553) by JKeyRandom, 2026-11-07 |
 | Saviorless | ✅ Works perfectly | 2.3.4 | GOG | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#494](https://github.com/bornaradusin/PC5/discussions/494) by cerci123, 2026-11-05 |
+| Schedule 1 | ✅ Works perfectly | 2.3.5 | Steam, 0.4, | DualSense |  |  | [#567](https://github.com/bornaradusin/PC5/discussions/567) by LYR1C9, 2026-11-07 |
 | SecretsOfGrindea | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 32-bit, draws with Windows; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#422](https://github.com/bornaradusin/PC5/discussions/422) by cerci123, 2026-11-04 |
 | Sekiro shadows die twice 1.06 | ✅ Works perfectly | 2.1.1 | Steam (Cracked) | None |  | It works perfectly at 2K resolution with the highest settings. | [#278](https://github.com/bornaradusin/PC5/discussions/278) by mohem8ad, 2026-11-01 |
 | Sephiria | ✅ Works perfectly | 1.8.5 |  | None | Xbox controller. |  | [#105](https://github.com/bornaradusin/PC5/discussions/105) by Theuniquejimmy, 2026-10-27 |
