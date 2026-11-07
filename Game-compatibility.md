@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 248, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 30, 🧪 Needs testing 11, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 249, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 30, 🧪 Needs testing 11, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -188,6 +188,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Mafia.Definitive.Edition.v2021.09.23 | 🧪 Needs testing | 2.3.0 |  |  |  | No reply: another copy or version may run. stopped with an error | [#442](https://github.com/bornaradusin/PC5/issues/442) by i-besco, 2026-11-04 |
 | Majogami | 🏪 Copy needs its store's app | 1.8.7 |  |  |  | Waiting for a test with PC5 2.0.3: its Steam emulator answers the game's "start through Steam" check. | [#114](https://github.com/bornaradusin/PC5/issues/114) by JKeyRandom, 2026-10-27 |
 | Marvels SpiderMan Remastered | ✅ Works perfectly | 2.1.4 |  |  |  |  | [#275](https://github.com/bornaradusin/PC5/issues/275) by hauntix, 2026-11-01 |
+| Mask of soul | ✅ Works perfectly | 2.3.5 |  | None | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#546](https://github.com/bornaradusin/PC5/discussions/546) by cerci123, 2026-11-07 |
 | Max Payne 3 | 🟡 Playable with issues | 2.1.2 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#262](https://github.com/bornaradusin/PC5/issues/262) by karlik-marx, 2026-11-01; also [#45](https://github.com/bornaradusin/PC5/discussions/45) 🟡 Playable with issues |
 | Medal of Honor Warfighter PC | ✅ Works perfectly | 2.3.4 |  | None | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing on | roda 100% | [#472](https://github.com/bornaradusin/PC5/discussions/472) by nogueiraluciana739-hue, 2026-11-05 |
 | Megabonk | ✅ Works perfectly | 1.4 | 1.0.69 | Xbox controller |  |  | [#27](https://github.com/bornaradusin/PC5/discussions/27) by Saturianin, 2026-10-25 |
