@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 264, 🟡 Playable with issues 29, 🔧 Fix out, needs testing 0, 🔍 Being looked at 36, 🧪 Needs testing 9, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 264, 🟡 Playable with issues 29, 🔧 Fix out, needs testing 0, 🔍 Being looked at 37, 🧪 Needs testing 9, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -356,6 +356,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | WheelMates | 🧪 Needs testing |  |  |  |  | Waiting for a test with PC5 2.0.3, with a steam_appid.txt containing 3905450 beside the game's .exe: its Steam emulator may pass the game's Steam check. | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
 | Windrose | ✅ Works perfectly | 2.2.0 |  |  |  |  | [#143](https://github.com/bornaradusin/PC5/issues/143) by zedfour, 2026-10-28 |
 | Witcher 3 Remastered | ✅ Works perfectly | 2.0.8 | GOG | DualSense | 1440p High. FSR Balanced. Set Dualsense controller for PS5 button icons. | Ultra or RT or PT causes audio crackling. Frame generation gives shimmering and artifacts. | [#228](https://github.com/bornaradusin/PC5/discussions/228) by silencerbob, 2026-10-31 |
+| The Witcher 3: Wild Hunt | 🔍 Being looked at | 2.3.5 |  |  |  | Starts, but isn't playable | [#569](https://github.com/bornaradusin/PC5/issues/569) by UesleiFerraz, 2026-11-08 |
 | Witchfire | ✅ Works perfectly | 2.0.8 | windows version | DualSense |  |  | [#226](https://github.com/bornaradusin/PC5/discussions/226) by majkpe, 2026-10-31; issue [#474](https://github.com/bornaradusin/PC5/issues/474) open |
 | The Witch Knight | ✅ Works perfectly | 2.2.5 |  | Xbox controller |  | Amazing 120fps, better than ps4 version! | [#371](https://github.com/bornaradusin/PC5/discussions/371) by majkpe, 2026-11-03 |
 | World of Tanks EU | 🟡 Playable with issues | 2.2.0 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#221](https://github.com/bornaradusin/PC5/issues/221) by gamingpc614-cpu, 2026-10-31 |
