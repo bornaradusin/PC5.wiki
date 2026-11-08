@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 271, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 32, 🧪 Needs testing 13, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 272, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 32, 🧪 Needs testing 13, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -271,6 +271,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | RESIDENT EVIL 5 | 🧪 Needs testing | 2.1.8 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#305](https://github.com/bornaradusin/PC5/issues/305) by thinkerbrain68-cpu, 2026-11-02 |
 | RESONANCE OF FATE EOE ENHANCED REMASTER | ✅ Works perfectly | 2.2.5 | RUNE | Xbox controller | Nothing special. Runs at 4k - 60fps |  | [#393](https://github.com/bornaradusin/PC5/discussions/393) by JSsantana, 2026-11-03 |
 | Retrace the Light | ✅ Works perfectly | 2.0.8 | v1.1.2755 | DualSense |  | game detechs dualsense ,60 fps https://imgup.uk/v/7ou6FwbT | [#248](https://github.com/bornaradusin/PC5/discussions/248) by volko04, 2026-11-01 |
+| RetroSpace | ✅ Works perfectly | 2.3.6 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#577](https://github.com/bornaradusin/PC5/discussions/577) by cerci123, 2026-11-08 |
 | Riddick EFBB | 🧪 Needs testing | 1.8.0 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#91](https://github.com/bornaradusin/PC5/issues/91) by stevewilson159, 2026-10-26 |
 | Risk of Rain 2 | ✅ Works perfectly | 1.4.0 |  | DualSense |  | Seems to work perfectly. I tried the splitscreen mod and it worked with two controllers as well | [#245](https://github.com/bornaradusin/PC5/discussions/245) by xDoughx, 2026-11-01 |
 | robocop rogue city unfinished business | 🟡 Playable with issues | 2.2.5 | steam,1.0.3.0 | DualSense |  | it works fine with same farme drops but not that often but it crash every time at end of the chapter/mission | [#409](https://github.com/bornaradusin/PC5/discussions/409) by mustafa-32, 2026-11-04 |
