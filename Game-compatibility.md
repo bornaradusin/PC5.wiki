@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 268, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 31, 🧪 Needs testing 14, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 269, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 30, 🧪 Needs testing 14, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Bastion | ✅ Works perfectly | 2.3.6 |  |  |  |  | [#444](https://github.com/bornaradusin/PC5/issues/444) by volko04, 2026-11-04 |
 | Batman: Arkham Knight | ✅ Works perfectly | 1.8.8 |  |  | △ › Controller: Xbox controller. | The controller works from PC5 1.8.8. | [#89](https://github.com/bornaradusin/PC5/issues/89) by syedshaazam6-dev, 2026-10-26 |
 | Batman: Arkham Origins - Complete Edition | ✅ Works perfectly | 2.3.4 | DODI | Xbox controller | PhysX should be turned off. | The game runs good at 1440p-60fps with all settings maxed out, although there are some stuttering in more demanding open areas. | [#277](https://github.com/bornaradusin/PC5/discussions/277) by AmirHAskari, 2026-11-01 |
-| Batman - Arkham Origins - The Complete Edition | 🔍 Being looked at | 2.3.2 |  |  |  | closed before showing anything | [#467](https://github.com/bornaradusin/PC5/issues/467) by Amirhossein9869, 2026-11-05 |
+| Batman - Arkham Origins - The Complete Edition | ✅ Works perfectly | 2.3.6 |  |  |  |  | [#467](https://github.com/bornaradusin/PC5/issues/467) by Amirhossein9869, 2026-11-05 |
 | Battletoads 2020 | ✅ Works perfectly | 2.2.2 | Fitgirl | Xbox controller | Standart config |  | [#527](https://github.com/bornaradusin/PC5/discussions/527) by WolfgarDrastic, 2026-11-06 |
 | BeamNG.drive | ❌ Unresolved: doesn't run | 1.8.8 |  |  |  | Its menus are a built-in web browser (Chromium), which starts programs of its own: the console can't start a second program. | [#132](https://github.com/bornaradusin/PC5/issues/132) by ahmaaad14311130-star, 2026-10-28 |
 | Big Ambitions – v1.0 (Build 3670, Release) | ✅ Works perfectly | 2.2.5 | Fitgirl | Keyboard & mouse | DualSense controller mapping works when enabled. Game settings: Controller > Keyboard and Mouse <img width="3000" height="4000" alt="17937331801807318056050891824424" src="https://github.com/user-attachments/assets/8dc74b59-f395-4653-b458-67585fb0e0ef" /> |  | [#379](https://github.com/bornaradusin/PC5/discussions/379) by Kusanagit, 2026-11-03 |
