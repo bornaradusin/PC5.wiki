@@ -387,7 +387,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Ys IX Monstrum Nox | ✅ Works perfectly | 2.2.6 |  |  |  |  | [#280](https://github.com/bornaradusin/PC5/issues/280) by jei987, 2026-11-01 |
 | Ys IX: Monstrum Nox with patch spanish | ✅ Works perfectly | 2.2.5 | Steam | Xbox controller |  |  | [#381](https://github.com/bornaradusin/PC5/discussions/381) by jei987, 2026-11-03 |
 | Ys I | 🔍 Being looked at | 2.2.5 |  |  |  | stopped with an error | [#378](https://github.com/bornaradusin/PC5/issues/378) by jei987, 2026-11-03 |
-| Ys Seven | ✅ Works perfectly | 2.3.0 |  |  |  |  | [#383](https://github.com/bornaradusin/PC5/issues/383) by jei987, 2026-11-03 |
+| Ys Seven | ✅ Works perfectly | 2.3.0 |  |  |  |  | [#383](https://github.com/bornaradusin/PC5/issues/383) by jei987, 2026-11-03; issue [#599](https://github.com/bornaradusin/PC5/issues/599) open |
 | Ys The Oath in Felghana | 🟡 Playable with issues | 2.3.4 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#380](https://github.com/bornaradusin/PC5/issues/380) by jei987, 2026-11-03 |
 | Yu-Gi-Oh Forbidden Memories Recompiled | ✅ Works perfectly | 2.2.1 |  |  |  |  | [#163](https://github.com/bornaradusin/PC5/issues/163) by cucurus123, 2026-10-29 |
 | zelda tears of the kingdom (switch) | ❌ Unresolved: doesn't run | 2.2.2 |  |  |  | Closes before showing anything | [#352](https://github.com/bornaradusin/PC5/issues/352) by perry2323, 2026-11-03 |
