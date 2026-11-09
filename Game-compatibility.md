@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 281, 🟡 Playable with issues 29, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 14, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 19.
+✅ Works perfectly 282, 🟡 Playable with issues 29, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 14, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 19.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -53,6 +53,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Breath of Fire IV | ✅ Works perfectly | 1.6.6 |  | None |  |  | [#75](https://github.com/bornaradusin/PC5/discussions/75) by Theuniquejimmy, 2026-10-26 |
 | Brian Lara International Cricket 2007 | ❌ Unresolved: doesn't run |  |  |  |  | The game starts HardwareSetup.exe as a second program, which the console can't start. | [#96](https://github.com/bornaradusin/PC5/issues/96) by jass4l, 2026-10-27 |
 | BrokenLore DONT WATCH | ✅ Works perfectly |  | TENOKE-Last Update | DualSense |  |  | [#272](https://github.com/bornaradusin/PC5/discussions/272) by rifat1616rk-create, 2026-11-01 |
+| Brokenlore unfollow | ✅ Works perfectly | 2.3.7 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#596](https://github.com/bornaradusin/PC5/discussions/596) by cerci123, 2026-11-09 |
 | Broken Sword 3: The Sleeping Dragon | ✅ Works perfectly | 1.6.0 | GOG | DualSense | Just had to map the controls for the Dualsense. | 1920x1080, Max settings, Native 60fps. Save/load working, sound works. | [#128](https://github.com/bornaradusin/PC5/discussions/128) by ReganW0lf, 2026-10-28 |
 | Buckshot Roulette | ✅ Works perfectly | 2.3.6 | 2.2.0.6 |  |  | The game works great out of the box and doesn't need anything changed. It supports Controller and Keyboard & Mouse. | [#204](https://github.com/bornaradusin/PC5/discussions/204) by AmirHAskari, 2026-10-31 |
 | Bully Scholarship Edition | ✅ Works perfectly | 2.3.5 | ElAmigos, UP1.200 | Xbox controller | PC5 Graphics mode > Alternative Aspect ratio > Keep (change resolution in game settings) Stutter fix > OFF 60FPS =D | 1080p 60FPS =D | [#524](https://github.com/bornaradusin/PC5/discussions/524) by nyksca, 2026-11-06 |
