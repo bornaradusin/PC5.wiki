@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 278, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 33, 🧪 Needs testing 13, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 279, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 33, 🧪 Needs testing 13, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -172,6 +172,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Hitman: Blood Money | ✅ Works perfectly | 1.7.0 | GOG, 1.2 | Xbox controller | I added Xinput xbox controller support for the game | I tested Hitman: Blood Money on PC5 and it works extremely well. * Performance: Excellent * Stability: Very stable * Graphics: No issues * Controller: No issues * Crashes: None * Overall: 100% Working The game runs perfectly on PC5 without any problems so far. This may also be useful as a compatibility reference when investigating other older PC games. Thank you for the great work on PC5! | [#88](https://github.com/bornaradusin/PC5/discussions/88) by youss17x, 2026-10-26 |
 | Hollowbody | 🔍 Being looked at | 2.3.4 |  |  |  | nothing went wrong that PC5 could see | [#491](https://github.com/bornaradusin/PC5/issues/491) by cerci123, 2026-11-05 |
 | homebrew | 🧪 Needs testing | 2.3.4 |  |  |  | No reply: another copy or version may run. stopped with an error | [#473](https://github.com/bornaradusin/PC5/issues/473) by thinkerbrain68-cpu, 2026-11-05 |
+| House flipper 2 | ✅ Works perfectly | 1.9.2 | Steam | DualSense |  |  | [#588](https://github.com/bornaradusin/PC5/discussions/588) by Evertonbrc, 2026-11-09 |
 | House Of Necrosis | ✅ Works perfectly | 2.2.4 | Steam - V. 251105 | DualSense |  |  | [#357](https://github.com/bornaradusin/PC5/discussions/357) by Alecsg09, 2026-11-03 |
 | Huntdown | ✅ Works perfectly | 2.0.8 | windows version | DualSense |  |  | [#252](https://github.com/bornaradusin/PC5/discussions/252) by majkpe, 2026-11-01 |
 | Hunt the Night | ✅ Works perfectly | 2.3.4 | GOG | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#492](https://github.com/bornaradusin/PC5/discussions/492) by cerci123, 2026-11-05 |
