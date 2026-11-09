@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 285, 🟡 Playable with issues 29, 🔧 Fix out, needs testing 0, 🔍 Being looked at 33, 🧪 Needs testing 13, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 20.
+✅ Works perfectly 285, 🟡 Playable with issues 29, 🔧 Fix out, needs testing 0, 🔍 Being looked at 34, 🧪 Needs testing 13, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 20.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -204,6 +204,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Last vanguard | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#419](https://github.com/bornaradusin/PC5/discussions/419) by cerci123, 2026-11-04 |
 | Legacy of Kain - Ascendance | ✅ Works perfectly | 2.2.2 | GOG | DualSense |  |  | [#337](https://github.com/bornaradusin/PC5/discussions/337) by JKeyRandom, 2026-11-02 |
 | The Legend of Enveloped Demons | ✅ Works perfectly | 2.1.5 |  |  |  |  | [#290](https://github.com/bornaradusin/PC5/issues/290) by cupben, 2026-11-01 |
+| The Legend of Korra | 🔍 Being looked at | 2.3.7 |  |  |  | Stops with an error | [#606](https://github.com/bornaradusin/PC5/issues/606) by volko04, 2026-11-09 |
 | Lego LOTR | ✅ Works perfectly | 2.1.8 |  |  |  |  | [#175](https://github.com/bornaradusin/PC5/issues/175) by Theuniquejimmy, 2026-10-30 |
 | Lightyear Frontier | 🟡 Playable with issues | 2.3.5 | ElAmigos, up1.0.2540 | Xbox controller | mode>Auto / Graphics memory>5gb / Resolution>1440p / StutterFIX>ON | I recommend running the game at 30 FPS because unfortunately, there is some stuttering, though it's not too abrupt. If you try to set it to 60 FPS, the stuttering becomes more noticeable. On the other hand, feel free to crank up the graphic quality. =D It's completely playable. | [#531](https://github.com/bornaradusin/PC5/discussions/531) by nyksca, 2026-11-06 |
 | Log Riders | ✅ Works perfectly | 2.0.7 | GOG v1.071 | DualSense | It doesn't detect the Xbox controller mode properly, set it to DualSense. | It runs at 60 fps at any resolution you set. | [#225](https://github.com/bornaradusin/PC5/discussions/225) by JKeyRandom, 2026-10-31 |
