@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 282, 🟡 Playable with issues 29, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 14, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 19.
+✅ Works perfectly 282, 🟡 Playable with issues 29, 🔧 Fix out, needs testing 0, 🔍 Being looked at 30, 🧪 Needs testing 13, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 19.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -384,7 +384,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | You Are Empty: Absolute Edition | ✅ Works perfectly | 2.3.0 | Skidrowreloaded v.20261029 | DualSense |  | Everything works as intended; the DualSense is fully supported. | [#447](https://github.com/bornaradusin/PC5/discussions/447) by Kusanagit, 2026-11-04 |
 | Ys IX Monstrum Nox | ✅ Works perfectly | 2.2.6 |  |  |  |  | [#280](https://github.com/bornaradusin/PC5/issues/280) by jei987, 2026-11-01 |
 | Ys IX: Monstrum Nox with patch spanish | ✅ Works perfectly | 2.2.5 | Steam | Xbox controller |  |  | [#381](https://github.com/bornaradusin/PC5/discussions/381) by jei987, 2026-11-03 |
-| Ys I | 🧪 Needs testing | 2.2.5 |  |  |  | No reply: another copy or version may run. stopped with an error | [#378](https://github.com/bornaradusin/PC5/issues/378) by jei987, 2026-11-03 |
+| Ys I | 🔍 Being looked at | 2.2.5 |  |  |  | stopped with an error | [#378](https://github.com/bornaradusin/PC5/issues/378) by jei987, 2026-11-03 |
 | Ys Seven | ✅ Works perfectly | 2.3.0 |  |  |  |  | [#383](https://github.com/bornaradusin/PC5/issues/383) by jei987, 2026-11-03 |
 | Ys The Oath in Felghana | 🟡 Playable with issues | 2.3.4 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#380](https://github.com/bornaradusin/PC5/issues/380) by jei987, 2026-11-03 |
 | Yu-Gi-Oh Forbidden Memories Recompiled | ✅ Works perfectly | 2.2.1 |  |  |  |  | [#163](https://github.com/bornaradusin/PC5/issues/163) by cucurus123, 2026-10-29 |
