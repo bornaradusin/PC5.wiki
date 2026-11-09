@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 282, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 13, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 20.
+✅ Works perfectly 281, 🟡 Playable with issues 29, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 14, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 19.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Clair Obscur: Expedition 33 | ✅ Works perfectly | 2.1.0 |  | Xbox controller | Tested configuration: 1. Start `Sandfall/Binaries/Win64/SandFall-Win64-Shipping.exe`. 2. Graphics API: **Auto**. 3. Resolution: **1920 × 1080**. 4. Frame generation: **On**. 5. CPU sharing: **On**. 6. Memory: **Auto**. No additional launch arguments or environment variables. | - **Gameplay:** introduction played and approximately five minutes of progression tested. Everything appeared to work correctly; no issues noticed during that section. - **Resolution:** 1920 × 1080. - **Audio:** audio activity recorded in the log; no audio problem reported during the test. - **Performance:** frame generation enabled; FPS 60 - **Save/load:** not yet confirmed. - **Setup:** PS5 firmware 10.60, game on USB. <img width="1920" height="1080" alt="PBSStudio-1793538029558445" src="https://github.com/user-attachments/assets/d41faa79-316e-4a02-a8b0-2eb6cafec8b7" /> <img width="1920" height="1080" alt="PBSStudio-1793538150322174" src="https://github.com/user-attachments/assets/35f5ed01-039e-4918-b520-50c043cb8ad6" /> | [#259](https://github.com/bornaradusin/PC5/discussions/259) by swizzbeatz, 2026-11-01 |
 | CLAW-1.4.5.4 | ✅ Works perfectly | 1.8.8 |  |  |  | Works from PC5 1.8.8. | [#94](https://github.com/bornaradusin/PC5/issues/94) by Xmattta, 2026-10-26 |
 | Clive Barker's Jericho | ✅ Works perfectly | 2.1.7 |  |  |  |  | [#301](https://github.com/bornaradusin/PC5/issues/301) by ronancostapereira, 2026-11-02 |
-| Clockwork Ambrosia | ✅ Works perfectly | 2.3.7 |  |  |  |  | [#541](https://github.com/bornaradusin/PC5/issues/541) by cerci123, 2026-11-07 |
+| Clockwork Ambrosia | 🟡 Playable with issues | 2.3.7 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#541](https://github.com/bornaradusin/PC5/issues/541) by cerci123, 2026-11-07 |
 | clone hero | 🟡 Playable with issues | 2.0.7 | windows store | Keyboard & mouse | dongle is not detected so I cannot play with the guitar |  | [#223](https://github.com/bornaradusin/PC5/discussions/223) by rilho461-boop, 2026-10-31 |
 | Company of Heroes 3 | 🔍 Being looked at | 2.2.9 |  |  |  | nothing went wrong that PC5 could see | [#436](https://github.com/bornaradusin/PC5/issues/436) by justfor-coding, 2026-11-04 |
 | Conflict - Desert Storm | ✅ Works perfectly | 1.9.2 | GOG | Keyboard & mouse |  | * Status: 100% Working * Performance: Stable * Stability: Excellent * Controls: Keyboard & Mouse * Crashes: None * Gameplay: No issues encountered | [#147](https://github.com/bornaradusin/PC5/discussions/147) by youss17x, 2026-10-28 |
@@ -217,7 +217,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Metroid Prime 4 Beyond | 🔍 Being looked at | 2.3.6 |  |  |  | nothing went wrong that PC5 could see | [#595](https://github.com/bornaradusin/PC5/issues/595) by cerci123, 2026-11-09 |
 | Mewgenics | ✅ Works perfectly | 2.2.4 |  | Keyboard & mouse |  |  | [#363](https://github.com/bornaradusin/PC5/discussions/363) by majkpe, 2026-11-03 |
 | MIdnight Club Los Angeles recompiled | ❌ Unresolved: doesn't run | 2.2.2 |  |  |  | Stops with an error | [#376](https://github.com/bornaradusin/PC5/issues/376) by karlik-marx, 2026-11-03 |
-| midnightsuns | ❌ Unresolved: doesn't run | 2.3.5 |  |  |  | ended unexpectedly | [#526](https://github.com/bornaradusin/PC5/issues/526) by volko04, 2026-11-06 |
+| midnightsuns | 🧪 Needs testing | 2.3.5 |  |  |  | No reply: another copy or version may run. ended unexpectedly | [#526](https://github.com/bornaradusin/PC5/issues/526) by volko04, 2026-11-06 |
 | Mina the hollower | ✅ Works perfectly | 2.0.5 |  | DualSense |  |  | [#209](https://github.com/bornaradusin/PC5/discussions/209) by cerci123, 2026-10-31; issue [#200](https://github.com/bornaradusin/PC5/issues/200) fixed |
 | Mini Ninjas | 🔍 Being looked at | 2.3.5 |  |  |  | ended unexpectedly | [#533](https://github.com/bornaradusin/PC5/issues/533) by volko04, 2026-11-06 |
 | MMW-64 | ✅ Works perfectly | 2.2.9 |  |  |  |  | [#282](https://github.com/bornaradusin/PC5/issues/282) by jei987, 2026-11-01 |
