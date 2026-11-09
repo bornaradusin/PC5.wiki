@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 279, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 33, 🧪 Needs testing 13, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
+✅ Works perfectly 280, 🟡 Playable with issues 28, 🔧 Fix out, needs testing 0, 🔍 Being looked at 33, 🧪 Needs testing 13, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 17.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -128,6 +128,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Fallout 2 | ✅ Works perfectly | 1.9.3 |  |  | △ › Graphics › Graphics API: WineD3D. | Fallout and Fallout 2 work from PC5 1.9.3. | [#95](https://github.com/bornaradusin/PC5/issues/95) by ReganW0lf, 2026-10-27 |
 | Fallout 3: GOTY | 🟡 Playable with issues | 1.4.0 | Steam | DualSense | Have to edit FalloutPrefs.ini and change: sD3DDevice="You PC GPU" to: sD3DDevice="PS5". For fullscreen, configure: bFull Screen=1 iSize W=1920 iSize H=1080 or your desired resolution. | Native 60 FPS in outdoor gameplay, DualSense controller, Existing PC save files, Developer console tested "tgm" working. Have not tested mods. | [#123](https://github.com/bornaradusin/PC5/discussions/123) by ReganW0lf, 2026-10-28 |
 | Fallout 4: Game of the Year Edition | ✅ Works perfectly | 1.9.8 | GOG v1.10.163.0 | DualSense |  | Tested 1920x1080, max settings, native 60fps with drops into the 30's in heavy Boston areas. 60fps with frame gen but has character transparency bug when turning the camera at fast speeds in 3rd person. | [#170](https://github.com/bornaradusin/PC5/discussions/170) by ReganW0lf, 2026-10-30 |
+| Fallout new Vegas ultimate edition | ✅ Works perfectly | 2.3.6 | Steam version | Keyboard & mouse |  | Stable 60 fps at max settings possibly even 120 with a display supporting it | [#594](https://github.com/bornaradusin/PC5/discussions/594) by danknation27, 2026-11-09 |
 | Far Cry | ✅ Works perfectly | 2.2.4 |  |  |  |  | [#358](https://github.com/bornaradusin/PC5/issues/358) by ReganW0lf, 2026-11-03; also [#205](https://github.com/bornaradusin/PC5/discussions/205) ✅ Works perfectly; issue [#119](https://github.com/bornaradusin/PC5/issues/119) fixed |
 | Far Cry 2 Fortune's Edition | ✅ Works perfectly | 1.8.7 | GOG | DualSense |  | Max settings at 1440p 60fps native, Max 4K 55fps native, Max 4K frame gen 60fps. Movies work. Save & load Working. | [#121](https://github.com/bornaradusin/PC5/discussions/121) by ReganW0lf, 2026-10-28 |
 | Fatal Claw | ✅ Works perfectly | 2.3.5 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#542](https://github.com/bornaradusin/PC5/discussions/542) by cerci123, 2026-11-07 |
