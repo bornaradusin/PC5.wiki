@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 288, 🟡 Playable with issues 30, 🔧 Fix out, needs testing 0, 🔍 Being looked at 30, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 20.
+✅ Works perfectly 288, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 30, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 20.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -141,6 +141,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Fallout new Vegas ultimate edition | ✅ Works perfectly | 2.3.6 | Steam version | Keyboard & mouse |  | Stable 60 fps at max settings possibly even 120 with a display supporting it | [#594](https://github.com/bornaradusin/PC5/discussions/594) by danknation27, 2026-11-09 |
 | Far Cry | ✅ Works perfectly | 2.2.4 |  |  |  |  | [#358](https://github.com/bornaradusin/PC5/issues/358) by ReganW0lf, 2026-11-03; also [#205](https://github.com/bornaradusin/PC5/discussions/205) ✅ Works perfectly; issue [#119](https://github.com/bornaradusin/PC5/issues/119) fixed |
 | Far Cry 2 Fortune's Edition | ✅ Works perfectly | 1.8.7 | GOG | DualSense |  | Max settings at 1440p 60fps native, Max 4K 55fps native, Max 4K frame gen 60fps. Movies work. Save & load Working. | [#121](https://github.com/bornaradusin/PC5/discussions/121) by ReganW0lf, 2026-10-28 |
+| Fast Food Simulator | 🟡 Playable with issues | 2.3.8 |  | Keyboard & mouse |  | Despite having partial xbox controller support, the game doesn't detect the controller, so you have to switch to keyboard and mouse controls | [#615](https://github.com/bornaradusin/PC5/discussions/615) by Root78, 2026-11-10 |
 | Fatal Claw | ✅ Works perfectly | 2.3.5 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#542](https://github.com/bornaradusin/PC5/discussions/542) by cerci123, 2026-11-07 |
 | Fear & Hunger Ver.1.4.1 | 🔍 Being looked at | 2.3.5 |  |  |  | nothing went wrong that PC5 could see | [#534](https://github.com/bornaradusin/PC5/issues/534) by cerci123, 2026-11-06 |
 | Fear The Timeloop | 🔍 Being looked at | 2.3.6 |  |  |  | nothing went wrong that PC5 could see | [#574](https://github.com/bornaradusin/PC5/issues/574) by cerci123, 2026-11-08 |
