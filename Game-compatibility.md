@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 285, 🟡 Playable with issues 29, 🔧 Fix out, needs testing 0, 🔍 Being looked at 35, 🧪 Needs testing 13, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 20.
+✅ Works perfectly 285, 🟡 Playable with issues 29, 🔧 Fix out, needs testing 0, 🔍 Being looked at 30, 🧪 Needs testing 18, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 20.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -195,7 +195,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Jett: The Far Shore + Given Time | ✅ Works perfectly | 2.0.7 | Build.11026697 | DualSense |  | https://streamable.com/xds8yy game detects dualsense, runs mostly 60 fps sometimes 45-50 fps https://imgup.uk/v/qAahMbGk | [#220](https://github.com/bornaradusin/PC5/discussions/220) by volko04, 2026-10-31 |
 | Katana Zero | ✅ Works perfectly | 2.0.8 | windows version | Xbox controller |  |  | [#250](https://github.com/bornaradusin/PC5/discussions/250) by majkpe, 2026-11-01 |
 | Keeper | ✅ Works perfectly | 1.4.0 | 5.5.4.0 | Xbox controller |  |  | [#199](https://github.com/bornaradusin/PC5/discussions/199) by 1crossover, 2026-10-31 |
-| Kenshi | 🔍 Being looked at |  |  |  |  | Closes before showing anything | [#566](https://github.com/bornaradusin/PC5/issues/566) by LYR1C9, 2026-11-07 |
+| Kenshi | 🧪 Needs testing |  |  |  |  | No reply: another copy or version may run. Closes before showing anything | [#566](https://github.com/bornaradusin/PC5/issues/566) by LYR1C9, 2026-11-07 |
 | Killer Instinct | ✅ Works perfectly | 2.3.4 |  | Xbox controller |  |  | [#514](https://github.com/bornaradusin/PC5/discussions/514) by majkpe, 2026-11-06; also [#269](https://github.com/bornaradusin/PC5/discussions/269) ✅ Works perfectly |
 | Kingdoms of Amalur Re-Reckoning | ✅ Works perfectly | 2.3.1 |  | Xbox controller | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation on; Memory Auto; CPU sharing off | Perfeito | [#465](https://github.com/bornaradusin/PC5/discussions/465) by Darckbreaker, 2026-11-05 |
 | Kingdoms of the Dump | ✅ Works perfectly | 2.3.5 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#545](https://github.com/bornaradusin/PC5/discussions/545) by cerci123, 2026-11-07 |
@@ -241,7 +241,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Need for speed underground 2 | ✅ Works perfectly | 1.5 |  | None | Funciona perfecto probado Nfsu2 con mods | Work perfect | [#511](https://github.com/bornaradusin/PC5/discussions/511) by JoseFabio1991, 2026-11-06 |
 | Nex Machina | ✅ Works perfectly | 2.3.4 |  | Xbox controller |  | 120FPS! | [#519](https://github.com/bornaradusin/PC5/discussions/519) by majkpe, 2026-11-06 |
 | No, i'm not a human | ✅ Works perfectly | 2.3.0 | Portable | DualSense |  |  | [#439](https://github.com/bornaradusin/PC5/discussions/439) by jkyoshy, 2026-11-04 |
-| No Mans Sky | 🔍 Being looked at | 2.3.4 |  |  |  | closed before showing anything | [#509](https://github.com/bornaradusin/PC5/issues/509) by lulurigia, 2026-11-06 |
+| No Mans Sky | 🧪 Needs testing | 2.3.4 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#509](https://github.com/bornaradusin/PC5/issues/509) by lulurigia, 2026-11-06 |
 | Noreya.The.Gold.Project.v1.3.43 | ❌ Unresolved: doesn't run | 2.3.5 |  |  |  | ended unexpectedly | [#550](https://github.com/bornaradusin/PC5/issues/550) by volko04, 2026-11-07 |
 | Omikron - The Nomad Soul | ✅ Works perfectly | 2.2.5 |  |  |  | Replace the game's PATCH.dll with the one from omikron-proton-patch v0.1.0 (https://github.com/Usires/omikron-proton-patch/releases/tag/v0.1.0), keeping the old one as PATCH.dll.original. | [#375](https://github.com/bornaradusin/PC5/issues/375) by jg88-create, 2026-11-03 |
 | Operation Flashpoint: Dragon Rising | ✅ Works perfectly | 1.7.0 |  | Xbox controller |  | I tested Operation Flashpoint: Dragon Rising on PC5 and the game works perfectly. * Status: 100% Working * Performance: Excellent * Stability: Excellent * Graphics: No issues * Controller: No issues * Crashes: None I tested the game during gameplay and did not encounter any problems. The game is extremely stable and runs very well on PC5. Thank you for the great work on PC5! | [#90](https://github.com/bornaradusin/PC5/discussions/90) by youss17x, 2026-10-26 |
@@ -251,7 +251,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Origament: A Paper Adventure | ✅ Works perfectly | 2.2.2 | GOG | Xbox controller |  |  | [#333](https://github.com/bornaradusin/PC5/discussions/333) by JKeyRandom, 2026-11-02 |
 | Out of Sight | ✅ Works perfectly | 2.2.2 | Steam | DualSense |  |  | [#336](https://github.com/bornaradusin/PC5/discussions/336) by JKeyRandom, 2026-11-02 |
 | OutRun 2006: Coast 2 Coast | ✅ Works perfectly | 2.3.7 | windows version | Xbox controller |  |  | [#499](https://github.com/bornaradusin/PC5/discussions/499) by majkpe, 2026-11-05 |
-| Overlord | 🔍 Being looked at | 2.3.4 |  |  |  | Closes before showing anything | [#521](https://github.com/bornaradusin/PC5/issues/521) by majkpe, 2026-11-06 |
+| Overlord | 🧪 Needs testing | 2.3.4 |  |  |  | No reply: another copy or version may run. Closes before showing anything | [#521](https://github.com/bornaradusin/PC5/issues/521) by majkpe, 2026-11-06 |
 | over the hill | ✅ Works perfectly | 1.8 |  | DualSense |  |  | [#133](https://github.com/bornaradusin/PC5/discussions/133) by play2free, 2026-10-28; also [#31](https://github.com/bornaradusin/PC5/discussions/31) ✅ Works perfectly |
 | Pacer | ✅ Works perfectly | 2.1.2 | windows version | Xbox controller |  |  | [#283](https://github.com/bornaradusin/PC5/discussions/283) by majkpe, 2026-11-01 |
 | Papers, Please | ✅ Works perfectly | 2.2.2 |  | Keyboard & mouse |  |  | [#348](https://github.com/bornaradusin/PC5/discussions/348) by WolfgarDrastic, 2026-11-03 |
@@ -382,14 +382,14 @@ Which games run in PC5: the games players report running, from the [Game compati
 | WheelMates | 🧪 Needs testing |  |  |  |  | Waiting for a test with PC5 2.0.3, with a steam_appid.txt containing 3905450 beside the game's .exe: its Steam emulator may pass the game's Steam check. | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
 | Windrose | ✅ Works perfectly | 2.2.0 |  |  |  |  | [#143](https://github.com/bornaradusin/PC5/issues/143) by zedfour, 2026-10-28 |
 | Witcher 3 Remastered | ✅ Works perfectly | 2.0.8 | GOG | DualSense | 1440p High. FSR Balanced. Set Dualsense controller for PS5 button icons. | Ultra or RT or PT causes audio crackling. Frame generation gives shimmering and artifacts. | [#228](https://github.com/bornaradusin/PC5/discussions/228) by silencerbob, 2026-10-31 |
-| The Witcher 3: Wild Hunt | 🔍 Being looked at | 2.3.5 |  |  |  | Starts, but isn't playable | [#569](https://github.com/bornaradusin/PC5/issues/569) by UesleiFerraz, 2026-11-08 |
-| Witchfire | ✅ Works perfectly | 2.0.8 | windows version | DualSense |  |  | [#226](https://github.com/bornaradusin/PC5/discussions/226) by majkpe, 2026-10-31; issue [#474](https://github.com/bornaradusin/PC5/issues/474) open |
+| The Witcher 3: Wild Hunt | 🧪 Needs testing | 2.3.5 |  |  |  | No reply: another copy or version may run. Starts, but isn't playable | [#569](https://github.com/bornaradusin/PC5/issues/569) by UesleiFerraz, 2026-11-08 |
+| Witchfire | ✅ Works perfectly | 2.0.8 | windows version | DualSense |  |  | [#226](https://github.com/bornaradusin/PC5/discussions/226) by majkpe, 2026-10-31; issue [#474](https://github.com/bornaradusin/PC5/issues/474) needs testing |
 | The Witch Knight | ✅ Works perfectly | 2.2.5 |  | Xbox controller |  | Amazing 120fps, better than ps4 version! | [#371](https://github.com/bornaradusin/PC5/discussions/371) by majkpe, 2026-11-03 |
 | World of Tanks EU | 🟡 Playable with issues | 2.2.0 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#221](https://github.com/bornaradusin/PC5/issues/221) by gamingpc614-cpu, 2026-10-31 |
 | Wrap House Simulator | ✅ Works perfectly | 1.4.9 |  | DualSense |  | Wrap House Simulator fonctionne parfaitement sur PS5 jailbreakée ! 🎮 Le jeu se lance sans problème, tourne de manière fluide et fonctionne comme prévu. Aucun bug, aucun crash ni ralentissement constaté. Une expérience de jeu impeccable sur PS5 ! | [#158](https://github.com/bornaradusin/PC5/discussions/158) by manoesabourin488-ui, 2026-10-29 |
 | Wreckfest 2 | ✅ Works perfectly |  | Crack-V2025.07.01 | DualSense | Runs flawlessly with sharp, Full HD graphics, even on low system settings. |  | [#382](https://github.com/bornaradusin/PC5/discussions/382) by rifat1616rk-create, 2026-11-03 |
 | Yaiba Ninja Gaiden Z | 🔍 Being looked at | 2.3.4 |  |  |  | ended unexpectedly | [#484](https://github.com/bornaradusin/PC5/issues/484) by volko04, 2026-11-05 |
-| Years of the Kingdom Recomp | 🔍 Being looked at | 2.3.5 |  |  |  | Closes before showing anything | [#520](https://github.com/bornaradusin/PC5/issues/520) by Theuniquejimmy, 2026-11-06 |
+| Years of the Kingdom Recomp | 🧪 Needs testing | 2.3.5 |  |  |  | No reply: another copy or version may run. Closes before showing anything | [#520](https://github.com/bornaradusin/PC5/issues/520) by Theuniquejimmy, 2026-11-06 |
 | You Are Empty: Absolute Edition | ✅ Works perfectly | 2.3.0 | Skidrowreloaded v.20261029 | DualSense |  | Everything works as intended; the DualSense is fully supported. | [#447](https://github.com/bornaradusin/PC5/discussions/447) by Kusanagit, 2026-11-04 |
 | Ys IX Monstrum Nox | ✅ Works perfectly | 2.2.6 |  |  |  |  | [#280](https://github.com/bornaradusin/PC5/issues/280) by jei987, 2026-11-01 |
 | Ys IX: Monstrum Nox with patch spanish | ✅ Works perfectly | 2.2.5 | Steam | Xbox controller |  |  | [#381](https://github.com/bornaradusin/PC5/discussions/381) by jei987, 2026-11-03 |
