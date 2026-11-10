@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 285, 🟡 Playable with issues 29, 🔧 Fix out, needs testing 0, 🔍 Being looked at 31, 🧪 Needs testing 18, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 20.
+✅ Works perfectly 285, 🟡 Playable with issues 29, 🔧 Fix out, needs testing 0, 🔍 Being looked at 32, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 20.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -195,7 +195,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Jett: The Far Shore + Given Time | ✅ Works perfectly | 2.0.7 | Build.11026697 | DualSense |  | https://streamable.com/xds8yy game detects dualsense, runs mostly 60 fps sometimes 45-50 fps https://imgup.uk/v/qAahMbGk | [#220](https://github.com/bornaradusin/PC5/discussions/220) by volko04, 2026-10-31 |
 | Katana Zero | ✅ Works perfectly | 2.0.8 | windows version | Xbox controller |  |  | [#250](https://github.com/bornaradusin/PC5/discussions/250) by majkpe, 2026-11-01 |
 | Keeper | ✅ Works perfectly | 1.4.0 | 5.5.4.0 | Xbox controller |  |  | [#199](https://github.com/bornaradusin/PC5/discussions/199) by 1crossover, 2026-10-31 |
-| Kenshi | 🧪 Needs testing |  |  |  |  | No reply: another copy or version may run. Closes before showing anything | [#566](https://github.com/bornaradusin/PC5/issues/566) by LYR1C9, 2026-11-07 |
+| Kenshi | 🔍 Being looked at |  |  |  |  | Closes before showing anything | [#566](https://github.com/bornaradusin/PC5/issues/566) by LYR1C9, 2026-11-07 |
 | Killer Instinct | ✅ Works perfectly | 2.3.4 |  | Xbox controller |  |  | [#514](https://github.com/bornaradusin/PC5/discussions/514) by majkpe, 2026-11-06; also [#269](https://github.com/bornaradusin/PC5/discussions/269) ✅ Works perfectly |
 | Kingdoms of Amalur Re-Reckoning | ✅ Works perfectly | 2.3.1 |  | Xbox controller | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation on; Memory Auto; CPU sharing off | Perfeito | [#465](https://github.com/bornaradusin/PC5/discussions/465) by Darckbreaker, 2026-11-05 |
 | Kingdoms of the Dump | ✅ Works perfectly | 2.3.5 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#545](https://github.com/bornaradusin/PC5/discussions/545) by cerci123, 2026-11-07 |
