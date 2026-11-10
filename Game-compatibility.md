@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 292, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 27, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 21.
+✅ Works perfectly 293, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 27, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 21.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -367,6 +367,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Thief Gold | ✅ Works perfectly | 1.6.0 | GOG | Keyboard & mouse |  | Everything plays fine. The only issue I noticed is that it freezes for about 5-10 seconds when quick saving. Hope it's possible to resolve it in future updates | [#47](https://github.com/bornaradusin/PC5/discussions/47) by karlik-marx, 2026-10-25 |
 | Tomb raider 2013 | ✅ Works perfectly |  | Initial release | Xbox controller | Noting to change | It runs good | [#437](https://github.com/bornaradusin/PC5/discussions/437) by dontaisewell17-netizen, 2026-11-04 |
 | Tomb Raider - Anniversary | ✅ Works perfectly | 2.2.1 | [R.G. Mechanics] | DualSense | I launched it with the default settings, then set the desired resolution 1920×1080 with a 16:9 aspect ratio from within the game itself. | The game runs perfectly, with no bugs or crashes, and a rock-solid 60 fps at 1080p. I didn’t notice any graphical glitches or artifacts either—I played for several hours and everything was fine. The controller and vibration also work as expected. | [#325](https://github.com/bornaradusin/PC5/discussions/325) by KUBIK93777, 2026-11-02 |
+| Tomb Raider: Legend | ✅ Works perfectly | 2.3.9 | [R.G. Mechanics] | Xbox controller | The game runs perfectly; I’ve completed the whole thing. I played at 1080p, and it ran without any crashes at a stable 60 fps. | However, the aspect ratio would reset to 4:3 whenever I exited the game, so I had to manually change it back to 16:9 in the settings every time I launched it. | [#619](https://github.com/bornaradusin/PC5/discussions/619) by KUBIK93777, 2026-11-10 |
 | Tom Clancy's Splinter Cell: Conviction | ✅ Works perfectly | 2.0.3 |  | Xbox controller | Select Yes on the "256 MB of video memory is required" warning. | Confirmed playable in issue #140. Works from PC5 2.0.3: the game no longer freezes after its intro. https://github.com/bornaradusin/PC5/issues/140 | [#206](https://github.com/bornaradusin/PC5/discussions/206) by youss17x, 2026-10-31; issue [#140](https://github.com/bornaradusin/PC5/issues/140) fixed |
 | Tormentum II | ✅ Works perfectly | 1.9.0 |  | Keyboard & mouse |  |  | [#137](https://github.com/bornaradusin/PC5/discussions/137) by joseandantas-boop, 2026-10-28 |
 | Touhou 12.3 - Hisoutensoku | ✅ Works perfectly | 1.7.0 |  |  | Program: th123.exe. △ › Controller: Xbox controller. | 60 fps. | [#153](https://github.com/bornaradusin/PC5/issues/153) by mikunoises1, 2026-10-28 |
