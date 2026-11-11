@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 302, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 31, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 22.
+✅ Works perfectly 303, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 31, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 22.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -349,6 +349,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Spec ops | 🔍 Being looked at | 2.3.5 |  |  |  | nothing went wrong that PC5 could see | [#563](https://github.com/bornaradusin/PC5/issues/563) by volko04, 2026-11-07 |
 | SP Football Life 2027 | ❌ Unresolved: doesn't run | 2.2.4 |  |  |  | Stops a few seconds after starting: the game's copy protection (from PES 2021) can't run on the PS5. | [#192](https://github.com/bornaradusin/PC5/issues/192) by lizanjadh, 2026-10-31 |
 | Spider-Man: Web of Shadows | 🟡 Playable with issues | 2.2.5 | 1.1 | DualSense |  | Game boots using the main .exe file, but crashes as soon as you press start in the first menu. | [#399](https://github.com/bornaradusin/PC5/discussions/399) by izx-wav, 2026-11-03 |
+| Spindle | ✅ Works perfectly | 2.3.10 | GOG | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#638](https://github.com/bornaradusin/PC5/discussions/638) by cerci123, 2026-11-11 |
 | Spin Rhythm XD | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#34](https://github.com/bornaradusin/PC5/discussions/34) by Theuniquejimmy, 2026-10-25 |
 | Splinter Cell Blacklist | ✅ Works perfectly | 1.8.7 | v1.03 | Xbox controller |  | Test Results * Status: 100% Working * Graphics: Maximum settings * FPS: Stable 60 FPS * Performance: Excellent * Stability: Very high * Gameplay: No issues encountered * Crashes: None | [#118](https://github.com/bornaradusin/PC5/discussions/118) by youss17x, 2026-10-28 |
 | Split/Second | 🔍 Being looked at | 2.3.5 |  |  |  | Closes before showing anything | [#525](https://github.com/bornaradusin/PC5/issues/525) by majkpe, 2026-11-06 |
