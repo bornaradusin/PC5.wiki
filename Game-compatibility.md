@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 299, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 27, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 22.
+✅ Works perfectly 299, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 28, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 22.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -122,6 +122,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Echoes of the living | ✅ Works perfectly | 2.3.7 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#607](https://github.com/bornaradusin/PC5/discussions/607) by cerci123, 2026-11-09 |
 | eFootball PES 2021 Season Update | 🛡️ Anti-cheat: can't run | 2.1.1 |  |  |  | It runs anti-cheat, which needs Windows' own kernel and can't run on the PS5, whichever copy. | [#268](https://github.com/bornaradusin/PC5/issues/268) by nicolasmardonest-ops, 2026-11-01 |
 | Elden Ring | ✅ Works perfectly | 2.3.9 |  |  |  |  | [#612](https://github.com/bornaradusin/PC5/issues/612) by youmessaoudi007-hub, 2026-11-10 |
+| Elden Ring Nightreign | 🔍 Being looked at | 2.3.10 |  |  |  | closed before showing anything | [#631](https://github.com/bornaradusin/PC5/issues/631) by testing2233, 2026-11-11 |
 | Elementallis | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#25](https://github.com/bornaradusin/PC5/discussions/25) by Theuniquejimmy, 2026-10-25 |
 | End of Abyss | ✅ Works perfectly | 2.1.1 | v1.0.1.8 | DualSense |  | 1080p-epic-60 fps https://imgup.uk/v/DkwHCpxP https://www.youtube.com/watch?v=JcdAaA4j5Wc | [#281](https://github.com/bornaradusin/PC5/discussions/281) by volko04, 2026-11-01 |
 | EnGarde | ✅ Works perfectly | 2.3.6 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Another Steamstub error. install on PLAYDEN first then copied again to PC5 | [#582](https://github.com/bornaradusin/PC5/discussions/582) by volko04, 2026-11-08 |
