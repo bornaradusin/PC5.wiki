@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 296, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 26, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 21.
+✅ Works perfectly 297, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 26, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 21.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -297,6 +297,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | RetroSpace | ✅ Works perfectly | 2.3.6 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#577](https://github.com/bornaradusin/PC5/discussions/577) by cerci123, 2026-11-08 |
 | Riddick EFBB | 🧪 Needs testing | 1.8.0 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#91](https://github.com/bornaradusin/PC5/issues/91) by stevewilson159, 2026-10-26 |
 | Risk of Rain 2 | ✅ Works perfectly | 1.4.0 |  | DualSense |  | Seems to work perfectly. I tried the splitscreen mod and it worked with two controllers as well | [#245](https://github.com/bornaradusin/PC5/discussions/245) by xDoughx, 2026-11-01 |
+| Rivage | ✅ Works perfectly | 2.3.5 | v1.3.5 | Xbox controller | Do not set the graphics settings higher than “high” |  | [#626](https://github.com/bornaradusin/PC5/discussions/626) by Kusanagit, 2026-11-11 |
 | robocop rogue city unfinished business | 🟡 Playable with issues | 2.2.5 | steam,1.0.3.0 | DualSense |  | it works fine with same farme drops but not that often but it crash every time at end of the chapter/mission | [#409](https://github.com/bornaradusin/PC5/discussions/409) by mustafa-32, 2026-11-04 |
 | Rogue.Eclipse.Build.24869209 | 🟡 Playable with issues | 2.3.4 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | seems to runs good | [#481](https://github.com/bornaradusin/PC5/discussions/481) by volko04, 2026-11-05 |
 | Ruined King A League of Legends Story | ✅ Works perfectly | 2.1.9 |  |  |  |  | [#288](https://github.com/bornaradusin/PC5/issues/288) by cerci123, 2026-11-01 |
