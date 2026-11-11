@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 299, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 24, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 22.
+✅ Works perfectly 299, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 25, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 22.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -68,6 +68,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Castlevania Dominus Collection | 🟡 Playable with issues | 2.2.5 |  | None | The game launches, but there is an issue with the controls; none of the three schemes (Xbox, DS, keyboard) work correctly. [log-2026-11-03_19-10_castlevania-dominus-collection.zip](https://github.com/user-attachments/files/34334262/log-2026-11-03_19-10_castlevania-dominus-collection.zip) |  | [#373](https://github.com/bornaradusin/PC5/discussions/373) by majkpe, 2026-11-03 |
 | Castlevania Lords of Shadow 2 | ✅ Works perfectly | 2.2.5 | ElAmigos (Spanish version): | Xbox controller | 1. The game's exe did not start as-is, so I patched it with Steamless v3.1.0.5 by atom0s (removes the Steam stub) and launched the patched exe. 2. Graphics: 4K resolution, everything set to Ultra for the options that can be selected, High for the rest. 3. Controls: installed "Castlevania Lords of Shadow 2 DualShock Mod" to map the controls and show PlayStation buttons: https://www.nexusmods.com/castlevanialordsofshadow2/mods/13 | - Gameplay: play 1 hour, no problems - Resolution: 4K - Performance: 60fps - Sound: working - Save/load: working - Setup: PS5 firmware 13.60, game on internal storage | [#407](https://github.com/bornaradusin/PC5/discussions/407) by andrespardotapia, 2026-11-04 |
 | Castlevania Lords of the Shadow - Ultimate Edition | ✅ Works perfectly | 1.8.0 | Steam, (unknown version) | None | Settings default |  | [#124](https://github.com/bornaradusin/PC5/discussions/124) by Alucard-92, 2026-10-28 |
+| Catherine.Classic.Build.4051080 | 🔍 Being looked at | 2.3.10 |  |  |  | nothing went wrong that PC5 could see | [#628](https://github.com/bornaradusin/PC5/issues/628) by george-asda, 2026-11-11 |
 | Cemu | 🔍 Being looked at | 2.3.5 |  |  |  | nothing went wrong that PC5 could see | [#517](https://github.com/bornaradusin/PC5/issues/517) by cerci123, 2026-11-06 |
 | Chaos Breaker | ❌ Unresolved: doesn't run | 2.3.4 |  |  |  | Return to main screen | [#503](https://github.com/bornaradusin/PC5/issues/503) by evilyashiro666-art, 2026-11-05 |
 | Chronicles of the wolf | ✅ Works perfectly | 2.1.1 |  | DualSense |  | Everyting works now. Black screen is fixed | [#265](https://github.com/bornaradusin/PC5/discussions/265) by cerci123, 2026-11-01; issue [#227](https://github.com/bornaradusin/PC5/issues/227) fixed |
