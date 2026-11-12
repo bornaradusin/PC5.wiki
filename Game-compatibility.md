@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 307, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 32, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
+✅ Works perfectly 308, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 32, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -315,6 +315,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | robocop rogue city unfinished business | 🟡 Playable with issues | 2.2.5 | steam,1.0.3.0 | DualSense |  | it works fine with same farme drops but not that often but it crash every time at end of the chapter/mission | [#409](https://github.com/bornaradusin/PC5/discussions/409) by mustafa-32, 2026-11-04 |
 | Rogue.Eclipse.Build.24869209 | 🟡 Playable with issues | 2.3.4 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | seems to runs good | [#481](https://github.com/bornaradusin/PC5/discussions/481) by volko04, 2026-11-05 |
 | Ruined King A League of Legends Story | ✅ Works perfectly | 2.1.9 |  |  |  |  | [#288](https://github.com/bornaradusin/PC5/issues/288) by cerci123, 2026-11-01 |
+| Rune Factory: Guardians of Azuma | ✅ Works perfectly | 2.3.11 |  | DualSense |  |  | [#647](https://github.com/bornaradusin/PC5/discussions/647) by wxtye, 2026-11-12 |
 | ryse son of rome | ✅ Works perfectly | 2.1.1 | steam | DualSense |  | somehow game detechs adaptive triggers, tried 2k its works https://imgup.uk/v/XCmd4fJR | [#261](https://github.com/bornaradusin/PC5/discussions/261) by volko04, 2026-11-01; issue [#617](https://github.com/bornaradusin/PC5/issues/617) doesn't run |
 | Sable | ✅ Works perfectly | 2.0.2 |  | DualSense |  | runs well 1080p 60 | [#208](https://github.com/bornaradusin/PC5/discussions/208) by volko04, 2026-10-31 |
 | The Saboteur | ✅ Works perfectly | 1.9.2 | GOG, v1.3 | Xbox controller | Important Setup Note There is a specific procedure that allows the game to run with the desired graphics settings: 1. Before launching the game, go to the game’s settings in PC5. 2. Select Manage. 3. Select Change Program. 4. Choose VideoSetup.exe. 5. Launch it and configure the desired graphics settings and resolution. 6. After configuring the settings, return to Change Program. 7. Change the selected program back to TheSaboteur.exe. 8. Launch the game. | * Status: 100% Playable * Graphics: Maximum settings * Performance: Excellent * FPS: Generally stable, with occasional drops when using maximum graphics settings * Frame Generation: When enabled, the game becomes completely stable at 60 FPS * Stability: Very high * Controller: Xbox Controller works well * Crashes: None * Gameplay: No issues encountered | [#141](https://github.com/bornaradusin/PC5/discussions/141) by youss17x, 2026-10-28 |
