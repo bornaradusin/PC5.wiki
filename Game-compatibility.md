@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 305, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 32, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 22.
+✅ Works perfectly 306, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 32, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 22.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -376,6 +376,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Takeover 2 | ✅ Works perfectly | 2.3.7 |  | Xbox controller |  | 120FPS | [#614](https://github.com/bornaradusin/PC5/discussions/614) by majkpe, 2026-11-10 |
 | Tales of Eternia Remastered | ✅ Works perfectly | 1.8.5 |  | None |  | Takes awhile to install and looks like it hangs due to 30000 small files. | [#106](https://github.com/bornaradusin/PC5/discussions/106) by Theuniquejimmy, 2026-10-27 |
 | TCG CARD SHOP SIMULATOR | ✅ Works perfectly | 1.9.4 | 1.04 | DualSense |  | Status: Works perfectly ✅ Tested TCG Card Shop Simulator on a jailbroken PS5 using PC5 v1.8.0 (firmware 13.59). * ✅ Game launches successfully. * ✅ Main menu displays correctly. * ✅ DualSense controller works. * ✅ Gameplay works. * ✅ Shop interactions work. * ✅ Saving and loading work. * ✅ No issues encountered during testing. * ✅ Game executable can launch without the Steam client on Windows. Overall: Fully playable on PC5. All tested features are working correctly. Performance: No exact FPS measurements recorded. | [#152](https://github.com/bornaradusin/PC5/discussions/152) by manoesabourin488-ui, 2026-10-28 |
+| Tekken 8 | ✅ Works perfectly | 2.3.10 | Elamigos | Xbox controller |  |  | [#643](https://github.com/bornaradusin/PC5/discussions/643) by narilala100, 2026-11-12 |
 | Test Drive Unlimited 2 | 🔍 Being looked at | 2.3.10 |  |  |  | Log: log-2026-11-11_20-33_test-drive-unlimited-2.zip | [#632](https://github.com/bornaradusin/PC5/issues/632) by japansirvar5-beep, 2026-11-11 |
 | The Thaumaturge | 🔍 Being looked at | 2.3.0 |  |  |  | nothing went wrong that PC5 could see | [#458](https://github.com/bornaradusin/PC5/issues/458) by volko04, 2026-11-04 |
 | Thief 2: Metal Age | 🔍 Being looked at | 2.3.5 |  |  |  | Starts, but isn't playable | [#559](https://github.com/bornaradusin/PC5/issues/559) by karlik-marx, 2026-11-07 |
