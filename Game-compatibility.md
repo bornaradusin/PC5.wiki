@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 304, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 32, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 22.
+✅ Works perfectly 305, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 32, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 22.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -236,6 +236,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Mega Man Regenesis | ✅ Works perfectly | 1.0 | 1.0.5 | DualSense |  |  | [#80](https://github.com/bornaradusin/PC5/discussions/80) by jei987, 2026-10-26 |
 | MetalGearOnline2 | ✅ Works perfectly | 2.2.2 | 2.18.8 | DualSense |  |  | [#328](https://github.com/bornaradusin/PC5/discussions/328) by s7007-sudo, 2026-11-02 |
 | Metal Gear Rising: Revengeance | ✅ Works perfectly | 2.1.2 | windows version | Xbox controller |  |  | [#284](https://github.com/bornaradusin/PC5/discussions/284) by majkpe, 2026-11-01 |
+| Metal Slug SB Fanthology | ✅ Works perfectly | 2.3.4 | Gamejolt last version | Xbox controller | Default settings. | Run excelent, no issues present. | [#641](https://github.com/bornaradusin/PC5/discussions/641) by evilyashiro666-art, 2026-11-12 |
 | Metroid Prime 4 Beyond | 🔍 Being looked at | 2.3.6 |  |  |  | nothing went wrong that PC5 could see | [#595](https://github.com/bornaradusin/PC5/issues/595) by cerci123, 2026-11-09 |
 | Mewgenics | ✅ Works perfectly | 2.2.4 |  | Keyboard & mouse |  |  | [#363](https://github.com/bornaradusin/PC5/discussions/363) by majkpe, 2026-11-03 |
 | MIdnight Club Los Angeles recompiled | ❌ Unresolved: doesn't run | 2.2.2 |  |  |  | Stops with an error | [#376](https://github.com/bornaradusin/PC5/issues/376) by karlik-marx, 2026-11-03 |
