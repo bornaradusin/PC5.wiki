@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 310, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 20, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
+✅ Works perfectly 310, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 30, 🧪 Needs testing 20, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -327,6 +327,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Saviorless | ✅ Works perfectly | 2.3.4 | GOG | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#494](https://github.com/bornaradusin/PC5/discussions/494) by cerci123, 2026-11-05 |
 | Schedule 1 | ✅ Works perfectly | 2.3.5 | Steam, 0.4.7 | DualSense | Haven’t tried any. | Needs a keyboard to name your brand or type anything. | [#567](https://github.com/bornaradusin/PC5/discussions/567) by LYR1C9, 2026-11-07 |
 | SecretsOfGrindea | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 32-bit, draws with Windows; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#422](https://github.com/bornaradusin/PC5/discussions/422) by cerci123, 2026-11-04 |
+| Sekiro | 🔍 Being looked at | 2.3.11 |  |  |  | Stops with an error | [#650](https://github.com/bornaradusin/PC5/issues/650) by youmessaoudi007-hub, 2026-11-12 |
 | Sekiro shadows die twice 1.06 | ✅ Works perfectly | 2.1.1 | Steam (Cracked) | None |  | It works perfectly at 2K resolution with the highest settings. | [#278](https://github.com/bornaradusin/PC5/discussions/278) by mohem8ad, 2026-11-01 |
 | Sephiria | ✅ Works perfectly | 1.8.5 |  | None | Xbox controller. |  | [#105](https://github.com/bornaradusin/PC5/discussions/105) by Theuniquejimmy, 2026-10-27 |
 | Serious Sam 4 | ✅ Works perfectly |  | GOG-V1.09 | Xbox controller |  | Click 'yes' to bypass the error that appears. | [#477](https://github.com/bornaradusin/PC5/discussions/477) by rifat1616rk-create, 2026-11-05 |
