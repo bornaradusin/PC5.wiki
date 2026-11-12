@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 306, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 32, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 22.
+✅ Works perfectly 306, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 33, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 22.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -259,6 +259,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | No Mans Sky | 🧪 Needs testing | 2.3.4 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#509](https://github.com/bornaradusin/PC5/issues/509) by lulurigia, 2026-11-06 |
 | Noreya.The.Gold.Project.v1.3.43 | ❌ Unresolved: doesn't run | 2.3.5 |  |  |  | ended unexpectedly | [#550](https://github.com/bornaradusin/PC5/issues/550) by volko04, 2026-11-07 |
 | Omikron - The Nomad Soul | ✅ Works perfectly | 2.2.5 |  |  |  | Replace the game's PATCH.dll with the one from omikron-proton-patch v0.1.0 (https://github.com/Usires/omikron-proton-patch/releases/tag/v0.1.0), keeping the old one as PATCH.dll.original. | [#375](https://github.com/bornaradusin/PC5/issues/375) by jg88-create, 2026-11-03 |
+| One fenix down | 🔍 Being looked at | 2.3.10 |  |  |  | ended unexpectedly | [#644](https://github.com/bornaradusin/PC5/issues/644) by cerci123, 2026-11-12 |
 | Operation Flashpoint: Dragon Rising | ✅ Works perfectly | 1.7.0 |  | Xbox controller |  | I tested Operation Flashpoint: Dragon Rising on PC5 and the game works perfectly. * Status: 100% Working * Performance: Excellent * Stability: Excellent * Graphics: No issues * Controller: No issues * Crashes: None I tested the game during gameplay and did not encounter any problems. The game is extremely stable and runs very well on PC5. Thank you for the great work on PC5! | [#90](https://github.com/bornaradusin/PC5/discussions/90) by youss17x, 2026-10-26 |
 | Order of the Sinking Star | ✅ Works perfectly | 2.3.1 |  |  |  |  | [#362](https://github.com/bornaradusin/PC5/issues/362) by majkpe, 2026-11-03 |
 | Ori and the Blind Forest: Definitive Edition | ✅ Works perfectly | 1.8.3 |  | Xbox controller | Turn On CPU sharnig (Graphics) | * Status: 100% Working * Performance: Excellent * Stability: Very high * Graphics: No issues * Gameplay: Smooth and fully playable * Crashes: None encountered during testing * Overall experience: Excellent The game runs very smoothly and has been highly stable throughout my testing. I did not encounter any significant performance, graphical, or issues. | [#102](https://github.com/bornaradusin/PC5/discussions/102) by youss17x, 2026-10-27 |
