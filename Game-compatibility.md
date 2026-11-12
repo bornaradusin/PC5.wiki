@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 308, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 20, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
+✅ Works perfectly 309, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 20, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -210,6 +210,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Keeper | ✅ Works perfectly | 1.4.0 | 5.5.4.0 | Xbox controller |  |  | [#199](https://github.com/bornaradusin/PC5/discussions/199) by 1crossover, 2026-10-31 |
 | Kenshi | 🟡 Playable with issues | 2.3.8 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#566](https://github.com/bornaradusin/PC5/issues/566) by LYR1C9, 2026-11-07 |
 | Killer Instinct | ✅ Works perfectly | 2.3.4 |  | Xbox controller |  |  | [#514](https://github.com/bornaradusin/PC5/discussions/514) by majkpe, 2026-11-06; also [#269](https://github.com/bornaradusin/PC5/discussions/269) ✅ Works perfectly |
+| kill it with fire 2 | ✅ Works perfectly | 2.3.10 | 1.00 | Xbox controller |  |  | [#648](https://github.com/bornaradusin/PC5/discussions/648) by mamdreza, 2026-11-12 |
 | Kingdoms of Amalur Re-Reckoning | ✅ Works perfectly | 2.3.1 |  | Xbox controller | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation on; Memory Auto; CPU sharing off | Perfeito | [#465](https://github.com/bornaradusin/PC5/discussions/465) by Darckbreaker, 2026-11-05 |
 | Kingdoms of the Dump | ✅ Works perfectly | 2.3.5 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#545](https://github.com/bornaradusin/PC5/discussions/545) by cerci123, 2026-11-07 |
 | The Last Caretaker | ✅ Works perfectly |  | crack-2026.06.28 | Xbox controller |  |  | [#450](https://github.com/bornaradusin/PC5/discussions/450) by rifat1616rk-create, 2026-11-04; also [#367](https://github.com/bornaradusin/PC5/discussions/367) ✅ Works perfectly |
