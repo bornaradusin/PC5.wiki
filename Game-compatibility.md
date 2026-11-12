@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 309, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 20, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
+✅ Works perfectly 310, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 20, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -346,6 +346,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Silver Pines | ✅ Works perfectly | 2.2.5 |  | DualSense | Game runs very fine. Thanks for everything. |  | [#389](https://github.com/bornaradusin/PC5/discussions/389) by cerci123, 2026-11-03; also [#330](https://github.com/bornaradusin/PC5/discussions/330) ✅ Works perfectly |
 | SKYHILL Black Mist | ✅ Works perfectly | 2.3.4 | steam | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | it runs well | [#483](https://github.com/bornaradusin/PC5/discussions/483) by volko04, 2026-11-05 |
 | Sleeping dogs: definitive edition | ✅ Works perfectly |  | GOG v1.0 | Xbox controller | I started it without tweaking any settings and it appears I don't need to | For fps for me it runs on 60 but I have tv that is capped to 60hz so it may run more than that idk | [#497](https://github.com/bornaradusin/PC5/discussions/497) by japansirvar5-beep, 2026-11-05 |
+| slim rancher 2 | ✅ Works perfectly | 2.3.10 | 1.00 | Xbox controller |  |  | [#649](https://github.com/bornaradusin/PC5/discussions/649) by mamdreza, 2026-11-12 |
 | Solasta 2 | ✅ Works perfectly |  |  | Keyboard & mouse |  |  | [#504](https://github.com/bornaradusin/PC5/discussions/504) by lucioapply-ux, 2026-11-06 |
 | Songs of Conquest Yulan | ✅ Works perfectly | 2.1.8 | 1.10.0 | Xbox controller |  |  | [#309](https://github.com/bornaradusin/PC5/discussions/309) by gaoyimin1980, 2026-11-02 |
 | Sons of the Forest | ✅ Works perfectly | 1.9.2 |  |  | Lower texture quality and the other graphics settings in the game's options. | Very demanding: it uses nearly all 8 GB of graphics memory and crashed loading a new game until the graphics were lowered. | [#139](https://github.com/bornaradusin/PC5/issues/139) by marto2183, 2026-10-28 |
