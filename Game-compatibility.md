@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 304, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 31, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 22.
+✅ Works perfectly 304, 🟡 Playable with issues 31, 🔧 Fix out, needs testing 0, 🔍 Being looked at 32, 🧪 Needs testing 17, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 22.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -402,6 +402,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Warriors Orochi 4 Ultimate Deluxe Edition | ✅ Works perfectly | 2.3.4 | 1.0.0.9 | Xbox controller |  |  | [#515](https://github.com/bornaradusin/PC5/discussions/515) by SuperLeiyan, 2026-11-06 |
 | Well Dweller on Steam | ✅ Works perfectly | 2.2.5 |  | Xbox controller |  |  | [#369](https://github.com/bornaradusin/PC5/discussions/369) by majkpe, 2026-11-03 |
 | WheelMates | 🧪 Needs testing |  |  |  |  | Waiting for a test with PC5 2.0.3, with a steam_appid.txt containing 3905450 beside the game's .exe: its Steam emulator may pass the game's Steam check. | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
+| Where Wind Meets | 🔍 Being looked at | 2.2.4 |  |  |  | Starts, but isn't playable | [#640](https://github.com/bornaradusin/PC5/issues/640) by binderclips155, 2026-11-12 |
 | Windrose | ✅ Works perfectly | 2.2.0 |  |  |  |  | [#143](https://github.com/bornaradusin/PC5/issues/143) by zedfour, 2026-10-28 |
 | Witcher 3 Remastered | ✅ Works perfectly | 2.0.8 | GOG | DualSense | 1440p High. FSR Balanced. Set Dualsense controller for PS5 button icons. | Ultra or RT or PT causes audio crackling. Frame generation gives shimmering and artifacts. | [#228](https://github.com/bornaradusin/PC5/discussions/228) by silencerbob, 2026-10-31 |
 | The Witcher 3: Wild Hunt | 🧪 Needs testing | 2.3.5 |  |  |  | No reply: another copy or version may run. Starts, but isn't playable | [#569](https://github.com/bornaradusin/PC5/issues/569) by UesleiFerraz, 2026-11-08 |
