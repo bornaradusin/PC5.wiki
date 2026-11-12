@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 311, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 20, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
+✅ Works perfectly 312, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 20, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -231,6 +231,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Luto | ✅ Works perfectly | 2.3.6 | Steam | Xbox controller |  | Works great with Medium details in 1080p. Framerate isn’t constantly hitting 60 but it’s absolutely playable. | [#584](https://github.com/bornaradusin/PC5/discussions/584) by dermarder, 2026-11-08 |
 | Mafia.Definitive.Edition.v2021.09.23 | 🧪 Needs testing | 2.3.0 |  |  |  | No reply: another copy or version may run. stopped with an error | [#442](https://github.com/bornaradusin/PC5/issues/442) by i-besco, 2026-11-04 |
 | Majogami | 🏪 Copy needs its store's app | 1.8.7 |  |  |  | Waiting for a test with PC5 2.0.3: its Steam emulator answers the game's "start through Steam" check. | [#114](https://github.com/bornaradusin/PC5/issues/114) by JKeyRandom, 2026-10-27 |
+| Mark.of.the.Deep.Build.23531299 | ✅ Works perfectly | 2.3.11 | Somewhere else | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | [log-2026-11-13_00-02_mark-of-the-deep-build-23531299.zip](https://github.com/user-attachments/files/34770059/log-2026-11-13_00-02_mark-of-the-deep-build-23531299.zip) Runs great <img width="3840" height="2160" alt="20261113_001120_00175119" src="https://github.com/user-attachments/assets/c9754fc7-9bd7-4773-83df-cefc1cb69fb4" /> | [#651](https://github.com/bornaradusin/PC5/discussions/651) by volko04, 2026-11-12 |
 | Marvels SpiderMan Remastered | ✅ Works perfectly | 2.1.4 |  |  |  |  | [#275](https://github.com/bornaradusin/PC5/issues/275) by hauntix, 2026-11-01 |
 | Mask of soul | ✅ Works perfectly | 2.3.5 |  | None | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#546](https://github.com/bornaradusin/PC5/discussions/546) by cerci123, 2026-11-07 |
 | Max Payne 3 | 🟡 Playable with issues | 2.1.2 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#262](https://github.com/bornaradusin/PC5/issues/262) by karlik-marx, 2026-11-01; also [#45](https://github.com/bornaradusin/PC5/discussions/45) 🟡 Playable with issues |
