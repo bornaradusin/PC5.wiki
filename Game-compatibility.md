@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 318, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 25, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 24.
+✅ Works perfectly 318, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 26, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 24.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -167,6 +167,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Friday night funkin: vs impostor legacy | ✅ Works perfectly | 1.6.5 |  | Keyboard & mouse |  | Não mexi em Nada só abri e funcionou perfeitamente Jogo roda em 60 fps ou mais tranquilamente | [#64](https://github.com/bornaradusin/PC5/discussions/64) by TORNADONINJA2215, 2026-10-26 |
 | FUMES | ✅ Works perfectly |  | crack-V0.1 | Xbox controller |  |  | [#451](https://github.com/bornaradusin/PC5/discussions/451) by rifat1616rk-create, 2026-11-04 |
 | Gaming Cafe Simulator | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Gaming Cafe Simulator – PC5 Compatibility Test ✅ Game launches successfully on a jailbroken PS5 using PC5. ✅ Main menu displays correctly. ✅ Gameplay works. ✅ Graphics render correctly. ✅ Game is fully playable during testing. ❌ Keyboard input does not work. Overall: The game works very well on PC5. The only issue encountered was the keyboard not responding. No other problems were observed during testing. Status: Playable with issues (keyboard support). | [#154](https://github.com/bornaradusin/PC5/discussions/154) by manoesabourin488-ui, 2026-10-29 |
+| Gears1_Redux | 🔍 Being looked at | 2.3.11 |  |  |  | nothing went wrong that PC5 could see | [#668](https://github.com/bornaradusin/PC5/issues/668) by mikeshot, 2026-11-13 |
 | Gears 5 | 🏪 Copy needs its store's app | 2.0.8 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#235](https://github.com/bornaradusin/PC5/issues/235) by zinboq-blip, 2026-11-01 |
 | Gears of War 2 Hollow | 🔍 Being looked at | 2.3.11 |  |  |  | stopped with an error | [#667](https://github.com/bornaradusin/PC5/issues/667) by mikeshot, 2026-11-13 |
 | Gears of War E-Day | 🟡 Playable with issues | 2.1.3 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28; issue [#652](https://github.com/bornaradusin/PC5/issues/652) open |
