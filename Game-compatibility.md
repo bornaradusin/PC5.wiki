@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 316, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 22, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
+✅ Works perfectly 316, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 23, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -292,6 +292,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Pro Evolution Soccer 6 | ✅ Works perfectly | 2.1.3 |  | Xbox controller |  |  | [#296](https://github.com/bornaradusin/PC5/discussions/296) by youss17x, 2026-11-02 |
 | Project I.G.I : I’m Going In | 🟡 Playable with issues | 1.9.5 | v1.0 | Keyboard & mouse | going into the game’s Manage menu, selecting Change Program, opening dgVoodooCpl.exe, going to the DirectX tab, enabling Disable and passthrough to real DirectX, clicking Apply then OK, then returning to Manage, choosing Change Program again, selecting IGI.exe, clicking OK, and launching the game successfully | Performance was around 15 FPS in the main menu, fluctuating between 15 and 30 FPS during gameplay without Frame Generation, and reaching around 60 FPS with some drops to 47 to 50 when Frame Generation was enabled. The game is very old, which may be one reason for the low performance. It’s probably not the fault of PC5 itself, but rather compatibility limitations with the game and the software. Hopefully future PC5 updates will bring compatibility fixes that let the game run smoothly with excellent performance. | [#155](https://github.com/bornaradusin/PC5/discussions/155) by youss17x, 2026-10-29 |
 | Project Wingman | 🧪 Needs testing | 2.0.7 |  |  |  | No reply: another copy or version may run. Freezes, or has to be closed | [#224](https://github.com/bornaradusin/PC5/issues/224) by swizzbeatz, 2026-10-31 |
+| publish | 🔍 Being looked at | 2.3.11 |  |  |  | nothing went wrong that PC5 could see | [#660](https://github.com/bornaradusin/PC5/issues/660) by omarxr258-cyber, 2026-11-13 |
 | Pumpkin Panic | ✅ Works perfectly | 1.8.6 | itch.io | DualSense |  |  | [#109](https://github.com/bornaradusin/PC5/discussions/109) by syedshaazam6-dev, 2026-10-27 |
 | Quantum Break | ✅ Works perfectly | 2.3.5 |  |  |  |  | [#522](https://github.com/bornaradusin/PC5/issues/522) by Omidvisler, 2026-11-06; also [#187](https://github.com/bornaradusin/PC5/discussions/187) ✅ Works perfectly; issue [#470](https://github.com/bornaradusin/PC5/issues/470) fixed; issue [#457](https://github.com/bornaradusin/PC5/issues/457) fixed; issue [#167](https://github.com/bornaradusin/PC5/issues/167) fixed |
 | Quarantine Zone The Last Check | 🟡 Playable with issues | 2.3.4 | Steam, 2.0.1.2567 | Xbox controller | 1440p - 30fps - FSR QUALIT - High preset | Don't turn on ray tracing = game crash | [#510](https://github.com/bornaradusin/PC5/discussions/510) by nyksca, 2026-11-06 |
