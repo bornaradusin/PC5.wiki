@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 317, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 26, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
+✅ Works perfectly 318, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 25, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -368,7 +368,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Spindle | ✅ Works perfectly | 2.3.10 | GOG | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#638](https://github.com/bornaradusin/PC5/discussions/638) by cerci123, 2026-11-11 |
 | Spin Rhythm XD | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#34](https://github.com/bornaradusin/PC5/discussions/34) by Theuniquejimmy, 2026-10-25 |
 | Splinter Cell Blacklist | ✅ Works perfectly | 1.8.7 | v1.03 | Xbox controller |  | Test Results * Status: 100% Working * Graphics: Maximum settings * FPS: Stable 60 FPS * Performance: Excellent * Stability: Very high * Gameplay: No issues encountered * Crashes: None | [#118](https://github.com/bornaradusin/PC5/discussions/118) by youss17x, 2026-10-28 |
-| Splinter cell conviction | 🔍 Being looked at |  |  |  |  | Stops with an error | [#666](https://github.com/bornaradusin/PC5/issues/666) by Howzer-00, 2026-11-13 |
+| Splinter cell conviction | ✅ Works perfectly | 2.3.11 |  |  |  |  | [#666](https://github.com/bornaradusin/PC5/issues/666) by Howzer-00, 2026-11-13 |
 | Split/Second | 🧪 Needs testing | 2.3.5 |  |  |  | No reply: another copy or version may run. Closes before showing anything | [#525](https://github.com/bornaradusin/PC5/issues/525) by majkpe, 2026-11-06 |
 | SPRAWL Zero | ✅ Works perfectly | 1.6.5 | v 02 / Build 25787069 | Xbox controller |  |  | [#69](https://github.com/bornaradusin/PC5/discussions/69) by Saturianin, 2026-10-26 |
 | The Stanley Parable: Ultra Deluxe | ✅ Works perfectly | 2.3.5 | GOG | Keyboard & mouse | If the mouse is not visible during initial setup, use the right joystick to highlight the options |  | [#557](https://github.com/bornaradusin/PC5/discussions/557) by Kusanagit, 2026-11-07 |
