@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 315, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 20, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
+✅ Works perfectly 315, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 23, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -105,11 +105,11 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Diablo 1 HD Mod (Belzebub) | ✅ Works perfectly | 1.6.0 | GOG 1.045 | Keyboard & mouse |  | 1920x1080, native 60fps | [#130](https://github.com/bornaradusin/PC5/discussions/130) by ReganW0lf, 2026-10-28 |
 | Diablo + Hellfire | ✅ Works perfectly | 1.6.0 | GOG 1.09 Hellfire v4 | Mouse & Keyboard |  | 1920x1080, native 60fps | [#129](https://github.com/bornaradusin/PC5/discussions/129) by ReganW0lf, 2026-10-28 |
 | Diddy kong racing Recomp | ✅ Works perfectly | 2.3.4 | Github ver last | DualSense | Run very well. | Dont can load the texture packs, because this need a new subwindow and the launcher is in first plane always.. out of that 100% playable | [#502](https://github.com/bornaradusin/PC5/discussions/502) by evilyashiro666-art, 2026-11-05 |
-| Disgaea 4 Complete | 🔍 Being looked at | 2.3.7 |  |  |  | nothing went wrong that PC5 could see | [#601](https://github.com/bornaradusin/PC5/issues/601) by jei987, 2026-11-09 |
-| Disgaea 5 Complete | 🔍 Being looked at | 2.3.7 |  |  |  | nothing went wrong that PC5 could see | [#604](https://github.com/bornaradusin/PC5/issues/604) by jei987, 2026-11-09 |
-| Disgaea 6 Complete | 🔍 Being looked at | 2.3.7 |  |  |  | stopped with an error | [#602](https://github.com/bornaradusin/PC5/issues/602) by jei987, 2026-11-09 |
+| Disgaea 4 Complete | 🧪 Needs testing | 2.3.7 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#601](https://github.com/bornaradusin/PC5/issues/601) by jei987, 2026-11-09 |
+| Disgaea 5 Complete | 🧪 Needs testing | 2.3.7 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#604](https://github.com/bornaradusin/PC5/issues/604) by jei987, 2026-11-09 |
+| Disgaea 6 Complete | 🧪 Needs testing | 2.3.7 |  |  |  | No reply: another copy or version may run. stopped with an error | [#602](https://github.com/bornaradusin/PC5/issues/602) by jei987, 2026-11-09 |
 | Disgaea 7 Vows of the Virtueless | ✅ Works perfectly | 2.3.7 | Steam | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#603](https://github.com/bornaradusin/PC5/discussions/603) by jei987, 2026-11-09 |
-| Disgaea PC | 🔍 Being looked at | 2.3.7 |  |  |  | closed before showing anything | [#605](https://github.com/bornaradusin/PC5/issues/605) by jei987, 2026-11-09 |
+| Disgaea PC | 🧪 Needs testing | 2.3.7 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#605](https://github.com/bornaradusin/PC5/issues/605) by jei987, 2026-11-09 |
 | Dispatch | ✅ Works perfectly | 1.5.0 | Repack | Xbox controller |  |  | [#507](https://github.com/bornaradusin/PC5/discussions/507) by greenarcotics, 2026-11-06 |
 | Divinum | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 | Game works perfect | [#415](https://github.com/bornaradusin/PC5/discussions/415) by cerci123, 2026-11-04 |
 | Dont Scream | 🧪 Needs testing | 2.2.5 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#408](https://github.com/bornaradusin/PC5/issues/408) by ronancostapereira, 2026-11-04 |
@@ -243,7 +243,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | MetalGearOnline2 | ✅ Works perfectly | 2.2.2 | 2.18.8 | DualSense |  |  | [#328](https://github.com/bornaradusin/PC5/discussions/328) by s7007-sudo, 2026-11-02 |
 | Metal Gear Rising: Revengeance | ✅ Works perfectly | 2.1.2 | windows version | Xbox controller |  |  | [#284](https://github.com/bornaradusin/PC5/discussions/284) by majkpe, 2026-11-01 |
 | Metal Slug SB Fanthology | ✅ Works perfectly | 2.3.4 | Gamejolt last version | Xbox controller | Default settings. | Run excelent, no issues present. | [#641](https://github.com/bornaradusin/PC5/discussions/641) by evilyashiro666-art, 2026-11-12 |
-| Metroid Prime 4 Beyond | 🔍 Being looked at | 2.3.6 |  |  |  | nothing went wrong that PC5 could see | [#595](https://github.com/bornaradusin/PC5/issues/595) by cerci123, 2026-11-09 |
+| Metroid Prime 4 Beyond | 🧪 Needs testing | 2.3.6 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#595](https://github.com/bornaradusin/PC5/issues/595) by cerci123, 2026-11-09 |
 | Mewgenics | ✅ Works perfectly | 2.2.4 |  | Keyboard & mouse |  |  | [#363](https://github.com/bornaradusin/PC5/discussions/363) by majkpe, 2026-11-03 |
 | MIdnight Club Los Angeles recompiled | ❌ Unresolved: doesn't run | 2.2.2 |  |  |  | Stops with an error | [#376](https://github.com/bornaradusin/PC5/issues/376) by karlik-marx, 2026-11-03 |
 | midnightsuns | 🧪 Needs testing | 2.3.5 |  |  |  | No reply: another copy or version may run. ended unexpectedly | [#526](https://github.com/bornaradusin/PC5/issues/526) by volko04, 2026-11-06 |
@@ -390,7 +390,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Tekken 8 | ✅ Works perfectly | 2.3.10 | Elamigos | Xbox controller |  |  | [#643](https://github.com/bornaradusin/PC5/discussions/643) by narilala100, 2026-11-12 |
 | Test Drive Unlimited 2 | 🔍 Being looked at | 2.3.10 |  |  |  | Log: log-2026-11-11_20-33_test-drive-unlimited-2.zip | [#632](https://github.com/bornaradusin/PC5/issues/632) by japansirvar5-beep, 2026-11-11 |
 | The Thaumaturge | 🔍 Being looked at | 2.3.0 |  |  |  | nothing went wrong that PC5 could see | [#458](https://github.com/bornaradusin/PC5/issues/458) by volko04, 2026-11-04 |
-| Thief 2: Metal Age | 🔍 Being looked at | 2.3.5 |  |  |  | Starts, but isn't playable | [#559](https://github.com/bornaradusin/PC5/issues/559) by karlik-marx, 2026-11-07 |
+| Thief 2: Metal Age | 🧪 Needs testing | 2.3.5 |  |  |  | No reply: another copy or version may run. Starts, but isn't playable | [#559](https://github.com/bornaradusin/PC5/issues/559) by karlik-marx, 2026-11-07 |
 | Thief: Definitive Edition | ✅ Works perfectly | 1.9.8 | v1.7 | Xbox controller |  | * Status: 100% Working * Graphics: Maximum settings * FPS: Very stable * Performance: Excellent * Stability: Excellent * Gameplay: Smooth and responsive * Crashes: None * Stuttering: None encountered * Controller Support Both Xbox Controller and Keyboard & Mouse work perfectly. | [#161](https://github.com/bornaradusin/PC5/discussions/161) by youss17x, 2026-10-29 |
 | Thief Gold | ✅ Works perfectly | 1.6.0 | GOG | Keyboard & mouse |  | Everything plays fine. The only issue I noticed is that it freezes for about 5-10 seconds when quick saving. Hope it's possible to resolve it in future updates | [#47](https://github.com/bornaradusin/PC5/discussions/47) by karlik-marx, 2026-10-25 |
 | Tomb raider 2013 | ✅ Works perfectly |  | Initial release | Xbox controller | Noting to change | It runs good | [#437](https://github.com/bornaradusin/PC5/discussions/437) by dontaisewell17-netizen, 2026-11-04 |
