@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 312, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 20, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
+✅ Works perfectly 313, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 29, 🧪 Needs testing 20, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -274,6 +274,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Overlord | 🧪 Needs testing | 2.3.4 |  |  |  | No reply: another copy or version may run. Closes before showing anything | [#521](https://github.com/bornaradusin/PC5/issues/521) by majkpe, 2026-11-06 |
 | over the hill | ✅ Works perfectly | 1.8 |  | DualSense |  |  | [#133](https://github.com/bornaradusin/PC5/discussions/133) by play2free, 2026-10-28; also [#31](https://github.com/bornaradusin/PC5/discussions/31) ✅ Works perfectly |
 | Pacer | ✅ Works perfectly | 2.1.2 | windows version | Xbox controller |  |  | [#283](https://github.com/bornaradusin/PC5/discussions/283) by majkpe, 2026-11-01 |
+| Painkiller Black Edition | ✅ Works perfectly | 2.3.4 | PainKiller, elamigo google its your fri… | Keyboard & mouse | On PC5 choose the control to "keyboard and mouse" , the game will run windowed low resolution, change it in Options--->Video |  | [#653](https://github.com/bornaradusin/PC5/discussions/653) by evilyashiro666-art, 2026-11-13 |
 | Papers, Please | ✅ Works perfectly | 2.2.2 |  | Keyboard & mouse |  |  | [#348](https://github.com/bornaradusin/PC5/discussions/348) by WolfgarDrastic, 2026-11-03 |
 | Phantom blade zero | 🔍 Being looked at | 2.3.5 |  |  |  | Starts, but isn't playable | [#539](https://github.com/bornaradusin/PC5/issues/539) by sjmak, 2026-11-07; issue [#395](https://github.com/bornaradusin/PC5/issues/395) needs testing |
 | PinballFX | ✅ Works perfectly | 2.0.5 |  |  |  |  | [#186](https://github.com/bornaradusin/PC5/issues/186) by PsiFactors, 2026-10-30 |
