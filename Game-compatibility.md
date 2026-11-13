@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 318, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 20, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 29.
+✅ Works perfectly 318, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 18, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -168,7 +168,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | FUMES | ✅ Works perfectly |  | crack-V0.1 | Xbox controller |  |  | [#451](https://github.com/bornaradusin/PC5/discussions/451) by rifat1616rk-create, 2026-11-04 |
 | Gaming Cafe Simulator | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Gaming Cafe Simulator – PC5 Compatibility Test ✅ Game launches successfully on a jailbroken PS5 using PC5. ✅ Main menu displays correctly. ✅ Gameplay works. ✅ Graphics render correctly. ✅ Game is fully playable during testing. ❌ Keyboard input does not work. Overall: The game works very well on PC5. The only issue encountered was the keyboard not responding. No other problems were observed during testing. Status: Playable with issues (keyboard support). | [#154](https://github.com/bornaradusin/PC5/discussions/154) by manoesabourin488-ui, 2026-10-29 |
 | Gears 5 | 🏪 Copy needs its store's app | 2.0.8 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#235](https://github.com/bornaradusin/PC5/issues/235) by zinboq-blip, 2026-11-01 |
-| Gears of War 2 Hollow | 🔍 Being looked at | 2.3.11 |  |  |  | stopped with an error | [#667](https://github.com/bornaradusin/PC5/issues/667) by mikeshot, 2026-11-13 |
+| Gears of War 2 Hollow | ❌ Unresolved: doesn't run | 2.3.11 |  |  |  | stopped with an error | [#667](https://github.com/bornaradusin/PC5/issues/667) by mikeshot, 2026-11-13 |
 | Gears of War E-Day | 🟡 Playable with issues | 2.1.3 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28; issue [#652](https://github.com/bornaradusin/PC5/issues/652) open |
 | Gears of War Redux | 🔍 Being looked at | 2.3.11 |  |  |  | nothing went wrong that PC5 could see | [#668](https://github.com/bornaradusin/PC5/issues/668) by mikeshot, 2026-11-13 |
 | gears tactics | ✅ Works perfectly | 2.2.1 |  |  |  |  | [#279](https://github.com/bornaradusin/PC5/issues/279) by volko04, 2026-11-01 |
@@ -431,7 +431,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | World of Tanks EU | 🟡 Playable with issues | 2.2.0 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#221](https://github.com/bornaradusin/PC5/issues/221) by gamingpc614-cpu, 2026-10-31 |
 | Wrap House Simulator | ✅ Works perfectly | 1.4.9 |  | DualSense |  | Wrap House Simulator fonctionne parfaitement sur PS5 jailbreakée ! 🎮 Le jeu se lance sans problème, tourne de manière fluide et fonctionne comme prévu. Aucun bug, aucun crash ni ralentissement constaté. Une expérience de jeu impeccable sur PS5 ! | [#158](https://github.com/bornaradusin/PC5/discussions/158) by manoesabourin488-ui, 2026-10-29 |
 | Wreckfest 2 | ✅ Works perfectly |  | Crack-V2025.07.01 | DualSense | Runs flawlessly with sharp, Full HD graphics, even on low system settings. |  | [#382](https://github.com/bornaradusin/PC5/discussions/382) by rifat1616rk-create, 2026-11-03 |
-| Yaiba Ninja Gaiden Z | 🔍 Being looked at | 2.3.4 |  |  |  | ended unexpectedly | [#484](https://github.com/bornaradusin/PC5/issues/484) by volko04, 2026-11-05 |
+| Yaiba Ninja Gaiden Z | ❌ Unresolved: doesn't run | 2.3.4 |  |  |  | ended unexpectedly | [#484](https://github.com/bornaradusin/PC5/issues/484) by volko04, 2026-11-05 |
 | Years of the Kingdom Recomp | 🧪 Needs testing | 2.3.5 |  |  |  | No reply: another copy or version may run. Closes before showing anything | [#520](https://github.com/bornaradusin/PC5/issues/520) by Theuniquejimmy, 2026-11-06 |
 | You Are Empty: Absolute Edition | ✅ Works perfectly | 2.3.0 | Skidrowreloaded v.20261029 | DualSense |  | Everything works as intended; the DualSense is fully supported. | [#447](https://github.com/bornaradusin/PC5/discussions/447) by Kusanagit, 2026-11-04 |
 | Ys IX Monstrum Nox | ✅ Works perfectly | 2.2.6 |  |  |  |  | [#280](https://github.com/bornaradusin/PC5/issues/280) by jei987, 2026-11-01 |
