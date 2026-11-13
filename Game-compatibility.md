@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 317, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 24, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
+✅ Works perfectly 317, 🟡 Playable with issues 32, 🔧 Fix out, needs testing 0, 🔍 Being looked at 25, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 23.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -393,6 +393,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Tekken 8 | ✅ Works perfectly | 2.3.10 | Elamigos | Xbox controller |  |  | [#643](https://github.com/bornaradusin/PC5/discussions/643) by narilala100, 2026-11-12 |
 | Test Drive Unlimited 2 | 🔍 Being looked at | 2.3.10 |  |  |  | Log: log-2026-11-11_20-33_test-drive-unlimited-2.zip | [#632](https://github.com/bornaradusin/PC5/issues/632) by japansirvar5-beep, 2026-11-11 |
 | The Thaumaturge | 🔍 Being looked at | 2.3.0 |  |  |  | nothing went wrong that PC5 could see | [#458](https://github.com/bornaradusin/PC5/issues/458) by volko04, 2026-11-04 |
+| Them & Us | 🔍 Being looked at | 2.3.11 |  |  |  | nothing went wrong that PC5 could see | [#664](https://github.com/bornaradusin/PC5/issues/664) by cerci123, 2026-11-13 |
 | Thief 2: Metal Age | 🧪 Needs testing | 2.3.5 |  |  |  | No reply: another copy or version may run. Starts, but isn't playable | [#559](https://github.com/bornaradusin/PC5/issues/559) by karlik-marx, 2026-11-07 |
 | Thief: Definitive Edition | ✅ Works perfectly | 1.9.8 | v1.7 | Xbox controller |  | * Status: 100% Working * Graphics: Maximum settings * FPS: Very stable * Performance: Excellent * Stability: Excellent * Gameplay: Smooth and responsive * Crashes: None * Stuttering: None encountered * Controller Support Both Xbox Controller and Keyboard & Mouse work perfectly. | [#161](https://github.com/bornaradusin/PC5/discussions/161) by youss17x, 2026-10-29 |
 | Thief Gold | ✅ Works perfectly | 1.6.0 | GOG | Keyboard & mouse |  | Everything plays fine. The only issue I noticed is that it freezes for about 5-10 seconds when quick saving. Hope it's possible to resolve it in future updates | [#47](https://github.com/bornaradusin/PC5/discussions/47) by karlik-marx, 2026-10-25 |
