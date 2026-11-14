@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 322, 🟡 Playable with issues 34, 🔧 Fix out, needs testing 0, 🔍 Being looked at 26, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
+✅ Works perfectly 323, 🟡 Playable with issues 34, 🔧 Fix out, needs testing 0, 🔍 Being looked at 25, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -255,7 +255,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Metroid Prime 4 Beyond | 🧪 Needs testing | 2.3.6 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#595](https://github.com/bornaradusin/PC5/issues/595) by cerci123, 2026-11-09 |
 | Mewgenics | ✅ Works perfectly | 2.2.4 |  | Keyboard & mouse |  |  | [#363](https://github.com/bornaradusin/PC5/discussions/363) by majkpe, 2026-11-03 |
 | MIdnight Club Los Angeles recompiled | ❌ Unresolved: doesn't run | 2.2.2 |  |  |  | Stops with an error | [#376](https://github.com/bornaradusin/PC5/issues/376) by karlik-marx, 2026-11-03 |
-| midnightsuns | 🔍 Being looked at | 2.3.5 |  |  |  | ended unexpectedly | [#526](https://github.com/bornaradusin/PC5/issues/526) by volko04, 2026-11-06 |
+| midnightsuns | ✅ Works perfectly | 2.3.13 |  |  |  |  | [#526](https://github.com/bornaradusin/PC5/issues/526) by volko04, 2026-11-06 |
 | Mina the hollower | ✅ Works perfectly | 2.0.5 |  | DualSense |  |  | [#209](https://github.com/bornaradusin/PC5/discussions/209) by cerci123, 2026-10-31; issue [#200](https://github.com/bornaradusin/PC5/issues/200) fixed |
 | Mini Ninjas | 🔍 Being looked at | 2.3.5 |  |  |  | ended unexpectedly | [#533](https://github.com/bornaradusin/PC5/issues/533) by volko04, 2026-11-06 |
 | MMW-64 | ✅ Works perfectly | 2.2.9 |  |  |  |  | [#282](https://github.com/bornaradusin/PC5/issues/282) by jei987, 2026-11-01 |
