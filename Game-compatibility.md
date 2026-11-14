@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 319, 🟡 Playable with issues 33, 🔧 Fix out, needs testing 0, 🔍 Being looked at 21, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
+✅ Works perfectly 319, 🟡 Playable with issues 33, 🔧 Fix out, needs testing 0, 🔍 Being looked at 22, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -39,6 +39,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Batman - Arkham Origins - The Complete Edition | ✅ Works perfectly | 2.3.6 |  |  |  |  | [#467](https://github.com/bornaradusin/PC5/issues/467) by Amirhossein9869, 2026-11-05 |
 | Battletoads | ✅ Works perfectly | 2.3.6 | (UNKNOWN) | None | Default |  | [#585](https://github.com/bornaradusin/PC5/discussions/585) by Alucard-92, 2026-11-09 |
 | Battletoads 2020 | ✅ Works perfectly | 2.2.2 | Fitgirl | Xbox controller | Standart config |  | [#527](https://github.com/bornaradusin/PC5/discussions/527) by WolfgarDrastic, 2026-11-06 |
+| BaWang HD-2D-0.3.5-win-x64 | 🔍 Being looked at | 2.3.13 |  |  |  | stopped with an error | [#677](https://github.com/bornaradusin/PC5/issues/677) by tutu7452, 2026-11-14 |
 | BeamNG.drive | ❌ Unresolved: doesn't run | 1.8.8 |  |  |  | Its menus are a built-in web browser (Chromium), which starts programs of its own: the console can't start a second program. | [#132](https://github.com/bornaradusin/PC5/issues/132) by ahmaaad14311130-star, 2026-10-28 |
 | Big Ambitions – v1.0 (Build 3670, Release) | ✅ Works perfectly | 2.2.5 | Fitgirl | Keyboard & mouse | DualSense controller mapping works when enabled. Game settings: Controller > Keyboard and Mouse <img width="3000" height="4000" alt="17937331801807318056050891824424" src="https://github.com/user-attachments/assets/8dc74b59-f395-4653-b458-67585fb0e0ef" /> |  | [#379](https://github.com/bornaradusin/PC5/discussions/379) by Kusanagit, 2026-11-03 |
 | The Binding of Isaac Complete Edition | ✅ Works perfectly | 1.6.6 | PLAZA | Xbox controller |  | Dualsense doesn't work. | [#73](https://github.com/bornaradusin/PC5/discussions/73) by Theuniquejimmy, 2026-10-26 |
