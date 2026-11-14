@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 319, 🟡 Playable with issues 33, 🔧 Fix out, needs testing 0, 🔍 Being looked at 22, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
+✅ Works perfectly 319, 🟡 Playable with issues 33, 🔧 Fix out, needs testing 0, 🔍 Being looked at 23, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -446,6 +446,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Ys Seven | ✅ Works perfectly | 2.3.0 |  |  |  |  | [#383](https://github.com/bornaradusin/PC5/issues/383) by jei987, 2026-11-03; issue [#599](https://github.com/bornaradusin/PC5/issues/599) open |
 | Ys The Oath in Felghana | 🟡 Playable with issues | 2.3.4 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#380](https://github.com/bornaradusin/PC5/issues/380) by jei987, 2026-11-03 |
 | Yu-Gi-Oh Forbidden Memories Recompiled | ✅ Works perfectly | 2.2.1 |  |  |  |  | [#163](https://github.com/bornaradusin/PC5/issues/163) by cucurus123, 2026-10-29 |
+| Yu gi oh power of chaos | 🔍 Being looked at |  |  |  |  | Starts, but isn't playable | [#678](https://github.com/bornaradusin/PC5/issues/678) by Howzer-00, 2026-11-14 |
 | zelda tears of the kingdom (switch) | ❌ Unresolved: doesn't run | 2.2.2 |  |  |  | Closes before showing anything | [#352](https://github.com/bornaradusin/PC5/issues/352) by perry2323, 2026-11-03 |
 | Zexion | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#425](https://github.com/bornaradusin/PC5/discussions/425) by cerci123, 2026-11-04 |
 | 夏日狂想曲 Summer Memories | 🔍 Being looked at | 2.3.7 |  |  |  | Kept by PC5 2.3.7 for a report. | [#610](https://github.com/bornaradusin/PC5/issues/610) by Zhuwenxue2002, 2026-11-10 |
