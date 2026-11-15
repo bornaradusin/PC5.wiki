@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 328, 🟡 Playable with issues 34, 🔧 Fix out, needs testing 0, 🔍 Being looked at 27, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
+✅ Works perfectly 329, 🟡 Playable with issues 34, 🔧 Fix out, needs testing 0, 🔍 Being looked at 27, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -332,6 +332,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | RESONANCE OF FATE EOE ENHANCED REMASTER | ✅ Works perfectly | 2.2.5 | RUNE | Xbox controller | Nothing special. Runs at 4k - 60fps |  | [#393](https://github.com/bornaradusin/PC5/discussions/393) by JSsantana, 2026-11-03 |
 | Retrace the Light | ✅ Works perfectly | 2.0.8 | v1.1.2755 | DualSense |  | game detechs dualsense ,60 fps https://imgup.uk/v/7ou6FwbT | [#248](https://github.com/bornaradusin/PC5/discussions/248) by volko04, 2026-11-01 |
 | RetroSpace | ✅ Works perfectly | 2.3.6 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#577](https://github.com/bornaradusin/PC5/discussions/577) by cerci123, 2026-11-08 |
+| Returnal | ✅ Works perfectly | 2.3.10 | steam | Xbox controller | game runs fine (60 fps), but dont try use epic graphics settings - game will crush. |  | [#694](https://github.com/bornaradusin/PC5/discussions/694) by majkpe, 2026-11-15 |
 | Riddick EFBB | 🧪 Needs testing | 1.8.0 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#91](https://github.com/bornaradusin/PC5/issues/91) by stevewilson159, 2026-10-26 |
 | Risk of Rain 2 | ✅ Works perfectly | 1.4.0 |  | DualSense |  | Seems to work perfectly. I tried the splitscreen mod and it worked with two controllers as well | [#245](https://github.com/bornaradusin/PC5/discussions/245) by xDoughx, 2026-11-01 |
 | Rivage | ✅ Works perfectly | 2.3.5 | v1.3.5 | Xbox controller | Do not set the graphics settings higher than “high” |  | [#626](https://github.com/bornaradusin/PC5/discussions/626) by Kusanagit, 2026-11-11 |
