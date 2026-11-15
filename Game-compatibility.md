@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 327, 🟡 Playable with issues 34, 🔧 Fix out, needs testing 0, 🔍 Being looked at 26, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
+✅ Works perfectly 328, 🟡 Playable with issues 34, 🔧 Fix out, needs testing 0, 🔍 Being looked at 26, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -346,6 +346,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Santa Claus in Trouble | ✅ Works perfectly | 2.3.10 |  | None | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Works perfectly | [#634](https://github.com/bornaradusin/PC5/discussions/634) by b0xeR4et0-ui, 2026-11-11 |
 | SAVE AMANI | ✅ Works perfectly | 2.3.5 | Steam | Xbox controller | This needs to be done in order to view the text in the game correctly: Copy arial.ttf, arialbd.ttf, ariali.ttf and arialbi.ttf from C:\Windows\Fonts on any Windows PC to /data/prospero-win/prefixes/save-amani/drive_c/windows/Fonts/, replacing the files there. 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Steam emulator off |  | [#553](https://github.com/bornaradusin/PC5/discussions/553) by JKeyRandom, 2026-11-07 |
 | Saviorless | ✅ Works perfectly | 2.3.4 | GOG | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#494](https://github.com/bornaradusin/PC5/discussions/494) by cerci123, 2026-11-05 |
+| Scarecrow 90s Crime Story | ✅ Works perfectly | 2.3.10 | steam | Xbox controller |  |  | [#691](https://github.com/bornaradusin/PC5/discussions/691) by majkpe, 2026-11-15 |
 | Schedule 1 | ✅ Works perfectly | 2.3.5 | Steam, 0.4.7 | DualSense | Haven’t tried any. | Needs a keyboard to name your brand or type anything. | [#567](https://github.com/bornaradusin/PC5/discussions/567) by LYR1C9, 2026-11-07 |
 | SecretsOfGrindea | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 32-bit, draws with Windows; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#422](https://github.com/bornaradusin/PC5/discussions/422) by cerci123, 2026-11-04 |
 | Sekiro | 🔍 Being looked at | 2.3.11 |  |  |  | Stops with an error | [#650](https://github.com/bornaradusin/PC5/issues/650) by youmessaoudi007-hub, 2026-11-12 |
