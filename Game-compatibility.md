@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 330, 🟡 Playable with issues 34, 🔧 Fix out, needs testing 0, 🔍 Being looked at 27, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
+✅ Works perfectly 331, 🟡 Playable with issues 34, 🔧 Fix out, needs testing 0, 🔍 Being looked at 28, 🧪 Needs testing 26, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -65,6 +65,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Buckshot Roulette | ✅ Works perfectly | 2.3.6 | 2.2.0.6 |  |  | The game works great out of the box and doesn't need anything changed. It supports Controller and Keyboard & Mouse. | [#204](https://github.com/bornaradusin/PC5/discussions/204) by AmirHAskari, 2026-10-31 |
 | Bully Scholarship Edition | ✅ Works perfectly | 2.3.5 | ElAmigos, UP1.200 | Xbox controller | PC5 Graphics mode > Alternative Aspect ratio > Keep (change resolution in game settings) Stutter fix > OFF 60FPS =D | 1080p 60FPS =D | [#524](https://github.com/bornaradusin/PC5/discussions/524) by nyksca, 2026-11-06 |
 | Cairn | ✅ Works perfectly | 2.3.5 | Steam | DualSense |  |  | [#535](https://github.com/bornaradusin/PC5/discussions/535) by JKeyRandom, 2026-11-06 |
+| Call of Duty 2 | ✅ Works perfectly | 2.3.13 |  | Keyboard & mouse | 32-bit, draws with DirectX 9; Graphics mode WineD3D; Controller Keyboard & mouse; Frame generation off; Memory 4 GB; CPU sharing on |  | [#696](https://github.com/bornaradusin/PC5/discussions/696) by leojake479-hub, 2026-11-16 |
 | Call of Duty: Modern Warfare 2 Campaign Remastered | ✅ Works perfectly |  | Razor 1911 | Xbox controller |  |  | [#475](https://github.com/bornaradusin/PC5/discussions/475) by Pazuzo, 2026-11-05 |
 | Call of Duty Modern Warfare 2 Remastered PC | ✅ Works perfectly | 2.3.4 |  | None | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing on | o jogo roda muito bem 100% | [#471](https://github.com/bornaradusin/PC5/discussions/471) by nogueiraluciana739-hue, 2026-11-05 |
 | Call of Duty - Modern Warfare 4 (2026) | 🛡️ Anti-cheat: can't run | 2.0.4 |  |  |  | It runs anti-cheat, which needs Windows' own kernel and can't run on the PS5, whichever copy. | [#197](https://github.com/bornaradusin/PC5/issues/197) by MNGPLAYS, 2026-10-31 |
@@ -440,6 +441,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Warhammer 40k Rogue Trader | ✅ Works perfectly | 2.2.4 | V 1.6.1.514 | DualSense | Steam emulation OFF this way the DLCS works. | Translation mods works as well. | [#356](https://github.com/bornaradusin/PC5/discussions/356) by Alecsg09, 2026-11-03 |
 | Warriors Orochi 3 Ultimate Definitive Edition | ✅ Works perfectly | 1.9.8 | 1.0.0.1 | Xbox controller |  |  | [#172](https://github.com/bornaradusin/PC5/discussions/172) by SuperLeiyan, 2026-10-30 |
 | Warriors Orochi 4 Ultimate Deluxe Edition | ✅ Works perfectly | 2.3.4 | 1.0.0.9 | Xbox controller |  |  | [#515](https://github.com/bornaradusin/PC5/discussions/515) by SuperLeiyan, 2026-11-06 |
+| Well Dweller | 🔍 Being looked at | 2.3.13 |  |  |  | stopped with an error | [#697](https://github.com/bornaradusin/PC5/issues/697) by MicaelSMello, 2026-11-16 |
 | Well Dweller on Steam | ✅ Works perfectly | 2.2.5 |  | Xbox controller |  |  | [#369](https://github.com/bornaradusin/PC5/discussions/369) by majkpe, 2026-11-03 |
 | WheelMates | 🧪 Needs testing |  |  |  |  | Waiting for a test with PC5 2.0.3, with a steam_appid.txt containing 3905450 beside the game's .exe: its Steam emulator may pass the game's Steam check. | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
 | Where Wind Meets | 🔍 Being looked at | 2.2.4 |  |  |  | Starts, but isn't playable | [#640](https://github.com/bornaradusin/PC5/issues/640) by binderclips155, 2026-11-12 |
