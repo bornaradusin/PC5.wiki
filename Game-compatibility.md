@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 337, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 17, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
+✅ Works perfectly 338, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 17, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -110,6 +110,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Dead Space (2008) | ✅ Works perfectly | 2.3.5 |  | Xbox controller | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Flawless 60 fps with everything as high as possible. | [#568](https://github.com/bornaradusin/PC5/discussions/568) by anon76476, 2026-11-07 |
 | Dead Space 3 | ✅ Works perfectly | 2.3.11 | Steam Version | Xbox controller | Works at 4K 60 Hz, Very High quality, with PlayStation buttons mod Status: ✅ Playable / Works In-game graphics settings (see screenshot): Resolution: 3840x2160 60Hz VSync: No Display mode: Fullscreen Graphics quality: Very high Controller: The game shows Xbox-style button prompts by default. I installed the PlayStation buttons mod so the prompts match the DualSense: https://www.nexusmods.com/deadspace3/mods/85 <img width="3840" height="2160" alt="PC5_20261113163043" src="https://github.com/user-attachments/assets/19a75c9e-16cf-4953-99ac-b6839f8d00a6" /> |  | [#663](https://github.com/bornaradusin/PC5/discussions/663) by andrespardotapia, 2026-11-13 |
 | Deep Rock Galactic Survivor | ✅ Works perfectly | 1.6.5 | Steam | DualSense |  |  | [#54](https://github.com/bornaradusin/PC5/discussions/54) by PsiFactors, 2026-10-25 |
+| DERELIKT | ✅ Works perfectly | 2.4.2 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#700](https://github.com/bornaradusin/PC5/discussions/700) by cerci123, 2026-11-16 |
 | Devotion | ✅ Works perfectly | 2.3.13 |  |  |  |  | [#692](https://github.com/bornaradusin/PC5/issues/692) by cerci123, 2026-11-15; also [#432](https://github.com/bornaradusin/PC5/discussions/432) ✅ Works perfectly |
 | Diablo 1 HD Mod (Belzebub) | ✅ Works perfectly | 1.6.0 | GOG 1.045 | Keyboard & mouse |  | 1920x1080, native 60fps | [#130](https://github.com/bornaradusin/PC5/discussions/130) by ReganW0lf, 2026-10-28 |
 | Diablo + Hellfire | ✅ Works perfectly | 1.6.0 | GOG 1.09 Hellfire v4 | Mouse & Keyboard |  | 1920x1080, native 60fps | [#129](https://github.com/bornaradusin/PC5/discussions/129) by ReganW0lf, 2026-10-28 |
