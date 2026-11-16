@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 333, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 18, 🧪 Needs testing 29, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
+✅ Works perfectly 334, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 17, 🧪 Needs testing 29, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -400,7 +400,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Streets of Rage 4 | ✅ Works perfectly | 2.3.4 |  |  |  |  | [#335](https://github.com/bornaradusin/PC5/issues/335) by majkpe, 2026-11-02 |
 | Streets of Rage Remake | 🟡 Playable with issues | 1.8.7 | Fanmade, 5.2 | DualSense | Needs widescreen mode to run at full speed. | Standard 4:3 aspect ratio runs at 40 fps locked for some reason which means the game runs at 67% speed. Widescreen fixes this issue. | [#117](https://github.com/bornaradusin/PC5/discussions/117) by stevewilson159, 2026-10-28 |
 | STRETCHER.MEN | 🟡 Playable with issues | 2.0.1 |  |  | A launch.txt beside the game's .exe with the line -dx11. | Runs with Direct3D 11; with Direct3D 12 it shows a broken picture. | [#131](https://github.com/bornaradusin/PC5/issues/131) by ZAK-SOLDIER, 2026-10-28 |
-| Stronghold 2 | 🔍 Being looked at |  |  |  |  | Starts, but isn't playable | [#675](https://github.com/bornaradusin/PC5/issues/675) by Howzer-00, 2026-11-14 |
+| Stronghold 2 | ✅ Works perfectly | 2.4.0 |  |  |  |  | [#675](https://github.com/bornaradusin/PC5/issues/675) by Howzer-00, 2026-11-14 |
 | Stronghold Definitive Edition | 🟡 Playable with issues | 1.33 | dlpsgame.com | Keyboard & mouse |  | When the game starts up, it works fine, but the menus only work once I enter a level; then it suddenly crashes. I've tried this with all versions. | [#445](https://github.com/bornaradusin/PC5/discussions/445) by gadafe69, 2026-11-04 |
 | Sumerian.Six.v1.0.3-P2P | 🧪 Needs testing | 2.3.6 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#580](https://github.com/bornaradusin/PC5/issues/580) by volko04, 2026-11-08 |
 | Sunset Overdrive | ✅ Works perfectly | 2.3.5 | 1.0 | DualSense |  | Just working in steam rip (codex) version! | [#571](https://github.com/bornaradusin/PC5/discussions/571) by Madrugabiel, 2026-11-08 |
