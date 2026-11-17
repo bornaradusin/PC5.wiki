@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 342, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 18, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
+✅ Works perfectly 343, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 18, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -234,6 +234,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Last Epoch | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Takes awhile to install since thousands of small files but it's not stuck. | [#151](https://github.com/bornaradusin/PC5/discussions/151) by Theuniquejimmy, 2026-10-28 |
 | The Last of Us Part II | ❌ Unresolved: doesn't run | 2.1.1 |  |  |  | stopped with an error | [#276](https://github.com/bornaradusin/PC5/issues/276) by mohem8ad, 2026-11-01 |
 | Last vanguard | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#419](https://github.com/bornaradusin/PC5/discussions/419) by cerci123, 2026-11-04 |
+| Leafy Corner | ✅ Works perfectly | 2.4.2 | GOG | Xbox controller |  |  | [#709](https://github.com/bornaradusin/PC5/discussions/709) by GabrielSilla, 2026-11-17 |
 | Legacy of Kain - Ascendance | ✅ Works perfectly | 2.2.2 | GOG | DualSense |  |  | [#337](https://github.com/bornaradusin/PC5/discussions/337) by JKeyRandom, 2026-11-02 |
 | The Legend of Enveloped Demons | ✅ Works perfectly | 2.1.5 |  |  |  |  | [#290](https://github.com/bornaradusin/PC5/issues/290) by cupben, 2026-11-01 |
 | The Legend of Korra | ✅ Works perfectly | 2.3.9 |  |  |  |  | [#606](https://github.com/bornaradusin/PC5/issues/606) by volko04, 2026-11-09 |
