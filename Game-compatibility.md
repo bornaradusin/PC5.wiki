@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 339, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 18, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
+✅ Works perfectly 340, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 18, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -440,6 +440,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | VED: Recure | 🟡 Playable with issues | 2.3.13 | Steam (latest version) | Xbox controller | Not much you can tweak for this title. The performance you get is what it is, and it crashes a ton. | Game does not run very well, seems to run around 40-55 FPS regardless of resolution, and stutters a lot during combat. It also crashes a lot, and I mean a lot, to the point that I don't think it's very playable in my opinion. It seems like the crashes are due to a memory leak of some sort. Even at maximum memory allocation in PC5 settings the game would crash. Doesn't seem like a very promising title for PC5 to run. | [#674](https://github.com/bornaradusin/PC5/discussions/674) by ExplodingFistz, 2026-11-14 |
 | Vigil longest night | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 32-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#424](https://github.com/bornaradusin/PC5/discussions/424) by cerci123, 2026-11-04 |
 | Voidwrought | ✅ Works perfectly | 2.3.4 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#496](https://github.com/bornaradusin/PC5/discussions/496) by cerci123, 2026-11-05 |
+| Waifu tournament | ✅ Works perfectly | 2.3.4 |  | DualSense |  |  | [#705](https://github.com/bornaradusin/PC5/discussions/705) by evilyashiro666-art, 2026-11-17 |
 | The Walking Dead: The Telltale Definitive Edition | ✅ Works perfectly | 2.1.1 |  | DualSense | Fullhd | It works well and is stable. | [#266](https://github.com/bornaradusin/PC5/discussions/266) by KorsanTaksici, 2026-11-01 |
 | Wand Wars | ✅ Works perfectly | 2.3.13 |  | Xbox controller |  | Works no problem | [#689](https://github.com/bornaradusin/PC5/discussions/689) by xDoughx, 2026-11-15 |
 | Warcraft III Frozen Throne | ✅ Works perfectly | 2.1.8 | 1.27a | Keyboard & mouse |  | The game's CG cutscenes cannot be centered and scaled up—they play shrunk in the top-left corner at their native resolution. Other than that, everything is perfect. Even after applying the HD resolution patch, it still runs perfectly. | [#308](https://github.com/bornaradusin/PC5/discussions/308) by gaoyimin1980, 2026-11-02; issue [#292](https://github.com/bornaradusin/PC5/issues/292) fixed |
