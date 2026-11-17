@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 339, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 17, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
+✅ Works perfectly 339, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 18, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -262,6 +262,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | MIdnight Club Los Angeles recompiled | ❌ Unresolved: doesn't run | 2.2.2 |  |  |  | Stops with an error | [#376](https://github.com/bornaradusin/PC5/issues/376) by karlik-marx, 2026-11-03 |
 | midnightsuns | ✅ Works perfectly | 2.3.13 |  |  |  |  | [#526](https://github.com/bornaradusin/PC5/issues/526) by volko04, 2026-11-06 |
 | Mina the hollower | ✅ Works perfectly | 2.0.5 |  | DualSense |  |  | [#209](https://github.com/bornaradusin/PC5/discussions/209) by cerci123, 2026-10-31; issue [#200](https://github.com/bornaradusin/PC5/issues/200) fixed |
+| Minecraft Bedrock Edition | 🔍 Being looked at | 2.4.2 |  |  |  | stopped with an error | [#704](https://github.com/bornaradusin/PC5/issues/704) by syedshaazam6-dev, 2026-11-17 |
 | Mini Ninjas | 🔍 Being looked at | 2.3.5 |  |  |  | ended unexpectedly | [#533](https://github.com/bornaradusin/PC5/issues/533) by volko04, 2026-11-06 |
 | MMW-64 | ✅ Works perfectly | 2.2.9 |  |  |  |  | [#282](https://github.com/bornaradusin/PC5/issues/282) by jei987, 2026-11-01 |
 | The Mortuary Assistant Definitive Edition | ✅ Works perfectly | 2.3.13 |  | None | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#683](https://github.com/bornaradusin/PC5/discussions/683) by cerci123, 2026-11-14 |
