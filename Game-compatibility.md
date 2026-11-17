@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 343, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 18, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
+✅ Works perfectly 344, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 18, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -230,6 +230,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | kill it with fire 2 | ✅ Works perfectly | 2.3.10 | 1.00 | Xbox controller |  |  | [#648](https://github.com/bornaradusin/PC5/discussions/648) by mamdreza, 2026-11-12 |
 | Kingdoms of Amalur Re-Reckoning | ✅ Works perfectly | 2.3.1 |  | Xbox controller | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation on; Memory Auto; CPU sharing off | Perfeito | [#465](https://github.com/bornaradusin/PC5/discussions/465) by Darckbreaker, 2026-11-05 |
 | Kingdoms of the Dump | ✅ Works perfectly | 2.3.5 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#545](https://github.com/bornaradusin/PC5/discussions/545) by cerci123, 2026-11-07 |
+| LamplightersLeague | ✅ Works perfectly | 2.4.2 | Steam | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Fps not stable around 20~60 | [#712](https://github.com/bornaradusin/PC5/discussions/712) by volko04, 2026-11-17 |
 | The Last Caretaker | ✅ Works perfectly |  | crack-2026.06.28 | Xbox controller |  |  | [#450](https://github.com/bornaradusin/PC5/discussions/450) by rifat1616rk-create, 2026-11-04; also [#367](https://github.com/bornaradusin/PC5/discussions/367) ✅ Works perfectly |
 | Last Epoch | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Takes awhile to install since thousands of small files but it's not stuck. | [#151](https://github.com/bornaradusin/PC5/discussions/151) by Theuniquejimmy, 2026-10-28 |
 | The Last of Us Part II | ❌ Unresolved: doesn't run | 2.1.1 |  |  |  | stopped with an error | [#276](https://github.com/bornaradusin/PC5/issues/276) by mohem8ad, 2026-11-01 |
