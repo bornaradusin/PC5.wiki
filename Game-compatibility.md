@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 346, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 18, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
+✅ Works perfectly 346, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 19, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -116,6 +116,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Diablo 1 HD Mod (Belzebub) | ✅ Works perfectly | 1.6.0 | GOG 1.045 | Keyboard & mouse |  | 1920x1080, native 60fps | [#130](https://github.com/bornaradusin/PC5/discussions/130) by ReganW0lf, 2026-10-28 |
 | Diablo + Hellfire | ✅ Works perfectly | 1.6.0 | GOG 1.09 Hellfire v4 | Mouse & Keyboard |  | 1920x1080, native 60fps | [#129](https://github.com/bornaradusin/PC5/discussions/129) by ReganW0lf, 2026-10-28 |
 | Diddy kong racing Recomp | ✅ Works perfectly | 2.3.4 | Github ver last | DualSense | Run very well. | Dont can load the texture packs, because this need a new subwindow and the launcher is in first plane always.. out of that 100% playable | [#502](https://github.com/bornaradusin/PC5/discussions/502) by evilyashiro666-art, 2026-11-05 |
+| Digimon Story - Time Stranger | 🔍 Being looked at | 2.4.2 |  |  |  | stopped with an error | [#716](https://github.com/bornaradusin/PC5/issues/716) by wxtye, 2026-11-18 |
 | Disgaea 4 Complete | 🧪 Needs testing | 2.3.7 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#601](https://github.com/bornaradusin/PC5/issues/601) by jei987, 2026-11-09 |
 | Disgaea 5 Complete | 🧪 Needs testing | 2.3.7 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#604](https://github.com/bornaradusin/PC5/issues/604) by jei987, 2026-11-09 |
 | Disgaea 6 Complete | 🧪 Needs testing | 2.3.7 |  |  |  | No reply: another copy or version may run. stopped with an error | [#602](https://github.com/bornaradusin/PC5/issues/602) by jei987, 2026-11-09 |
