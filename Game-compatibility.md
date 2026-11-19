@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 350, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 14, 🧪 Needs testing 32, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
+✅ Works perfectly 350, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 15, 🧪 Needs testing 32, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -202,6 +202,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | The Gunk | ✅ Works perfectly | 2.3.5 | steam | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | runs well <img width="3840" height="2160" alt="20261107_203626_00929041" src="https://github.com/user-attachments/assets/38cd84da-ad8d-43c8-8e80-f8c000abd465" /> <img width="3840" height="2160" alt="20261107_203636_00589468" src="https://github.com/user-attachments/assets/00a36bb0-8037-4314-a7d5-4109d5132955" /> <img width="3840" height="2160" alt="PC5_20261107200120" src="https://github.com/user-attachments/assets/4df942e6-e3b3-40d3-9238-bdb7591c8198" /> | [#554](https://github.com/bornaradusin/PC5/discussions/554) by volko04, 2026-11-07 |
 | Hades | ✅ Works perfectly | 2.2 | latest pirated from steam | Xbox controller | had to get some launch arguments for the mod to work together, but for the game itself i think you only need to get around the steam initialization maybe | Seemed to work perfectly even with mods. | [#340](https://github.com/bornaradusin/PC5/discussions/340) by xDoughx, 2026-11-03 |
 | Halo: Combat Evolved | ✅ Works perfectly | 1.8.7 | GOG with Patch 1.10 | DualSense | Required importing the original Windows product-key registry values (PID and DigitalProductID) into Wine's system.reg to pass the product-key check. | Max settings, 60fps native, Everything works perfect. | [#122](https://github.com/bornaradusin/PC5/discussions/122) by ReganW0lf, 2026-10-28 |
+| Halo The Master Chief Collection | 🔍 Being looked at | 2.4.2 |  |  |  | nothing went wrong that PC5 could see | [#723](https://github.com/bornaradusin/PC5/issues/723) by hnk9dnjgvt-web, 2026-11-19 |
 | Hardland | 🟡 Playable with issues | 2.2.6 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#398](https://github.com/bornaradusin/PC5/issues/398) by xk4n5kdjrm-design, 2026-11-03 |
 | Hatred | ✅ Works perfectly | 2.2.2 |  | Xbox controller | Standart config |  | [#347](https://github.com/bornaradusin/PC5/discussions/347) by WolfgarDrastic, 2026-11-03 |
 | Hearts of Iron IV | ✅ Works perfectly | 2.0.5 |  |  |  | Waiting for a test with PC5 2.0.3: its Steam emulator may let this copy start, though its OnlineFix add-on expects the real Steam. | [#39](https://github.com/bornaradusin/PC5/issues/39) by JamessSmith001, 2026-10-25 |
