@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 347, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 19, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
+✅ Works perfectly 348, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 19, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -57,6 +57,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Blossom.Tales.The.Sleeping.King | 🔍 Being looked at | 2.3.10 |  |  |  | ended unexpectedly | [#635](https://github.com/bornaradusin/PC5/issues/635) by cerci123, 2026-11-11 |
 | Blur | ✅ Works perfectly | 2.2.4 |  |  |  |  | [#343](https://github.com/bornaradusin/PC5/issues/343) by AC-Lover, 2026-11-03; also [#22](https://github.com/bornaradusin/PC5/discussions/22) ✅ Works perfectly; also [#244](https://github.com/bornaradusin/PC5/discussions/244) ✅ Works perfectly; also [#353](https://github.com/bornaradusin/PC5/discussions/353) 🟡 Playable with issues |
 | Bodycam | ✅ Works perfectly |  | Steam | DualSense |  |  | [#157](https://github.com/bornaradusin/PC5/discussions/157) by angelsanchez21872-afk, 2026-10-29 |
+| Bopl Battle | ✅ Works perfectly | 2.4.2 |  | DualSense |  |  | [#718](https://github.com/bornaradusin/PC5/discussions/718) by xDoughx, 2026-11-19 |
 | Breath of Fire IV | ✅ Works perfectly | 1.6.6 |  | None |  |  | [#75](https://github.com/bornaradusin/PC5/discussions/75) by Theuniquejimmy, 2026-10-26 |
 | Brian Lara International Cricket 2007 | ❌ Unresolved: doesn't run |  |  |  |  | The game starts HardwareSetup.exe as a second program, which the console can't start. | [#96](https://github.com/bornaradusin/PC5/issues/96) by jass4l, 2026-10-27 |
 | BrokenLore DONT WATCH | ✅ Works perfectly |  | TENOKE-Last Update | DualSense |  |  | [#272](https://github.com/bornaradusin/PC5/discussions/272) by rifat1616rk-create, 2026-11-01 |
