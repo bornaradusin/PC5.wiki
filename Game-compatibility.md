@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 348, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 19, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
+✅ Works perfectly 349, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 19, 🧪 Needs testing 27, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -217,6 +217,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | House Of Necrosis | ✅ Works perfectly | 2.2.4 | Steam - V. 251105 | DualSense |  |  | [#357](https://github.com/bornaradusin/PC5/discussions/357) by Alecsg09, 2026-11-03 |
 | House Party | ✅ Works perfectly | 2.3.5 | v1.5.2.14242 | Xbox controller | 6 GB of graphics memory. The text in the main menu does not display, but the buttons are clickable. The game is fully functional, and saves work fine. On the start menu, from the top: - First button = Start a New Game - Second button = Continue Game |  | [#627](https://github.com/bornaradusin/PC5/discussions/627) by Kusanagit, 2026-11-11 |
 | Huntdown | ✅ Works perfectly | 2.0.8 | windows version | DualSense |  |  | [#252](https://github.com/bornaradusin/PC5/discussions/252) by majkpe, 2026-11-01 |
+| Hunter x Hunter: Nen Impact | ✅ Works perfectly | 2.4.2 |  | DualSense |  | works fine | [#719](https://github.com/bornaradusin/PC5/discussions/719) by xDoughx, 2026-11-19 |
 | Hunt the Night | ✅ Works perfectly | 2.3.4 | GOG | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#492](https://github.com/bornaradusin/PC5/discussions/492) by cerci123, 2026-11-05 |
 | I.G.I. 2: Covert Strike | ✅ Works perfectly | 1.8.6 | GOG, 1.3 | Keyboard & mouse |  | * Status: 100% Working * Performance: Excellent * Stability: Excellent and completely stable * Gameplay: No issues encountered * Crashes: None * Keyboard & Mouse: Works perfectly * DualSense: ❌ Not natively supported by the game * Xbox Controller: ❌ Not natively supported by the game | [#110](https://github.com/bornaradusin/PC5/discussions/110) by youss17x, 2026-10-27 |
 | Ikenfell | ✅ Works perfectly | 2.3.5 |  |  |  |  | [#493](https://github.com/bornaradusin/PC5/issues/493) by cerci123, 2026-11-05 |
