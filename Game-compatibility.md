@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 352, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 14, 🧪 Needs testing 32, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
+✅ Works perfectly 353, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 14, 🧪 Needs testing 32, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -286,6 +286,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Need for Speed Most Wanted (2012) | 🟡 Playable with issues | 1.6.0 |  | Xbox controller |  | Launches and plays fine with some frame dips at maxed out settings. Generally they are negligible | [#46](https://github.com/bornaradusin/PC5/discussions/46) by karlik-marx, 2026-10-25 |
 | Need for speed: Porsche Unleashed | ✅ Works perfectly | 2.3.9 | 3.5 | Keyboard & mouse |  |  | [#622](https://github.com/bornaradusin/PC5/discussions/622) by denimade, 2026-11-11 |
 | Need for speed underground 2 | ✅ Works perfectly | 1.5 |  | None | Funciona perfecto probado Nfsu2 con mods | Work perfect | [#511](https://github.com/bornaradusin/PC5/discussions/511) by JoseFabio1991, 2026-11-06 |
+| Neighbours Back From Hell | ✅ Works perfectly | 2.4.4 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off |  | [#730](https://github.com/bornaradusin/PC5/discussions/730) by S-Mohammad-A, 2026-11-20 |
 | Nex Machina | ✅ Works perfectly | 2.3.4 |  | Xbox controller |  | 120FPS! | [#519](https://github.com/bornaradusin/PC5/discussions/519) by majkpe, 2026-11-06 |
 | NFSMW | ❌ Unresolved: doesn't run | 2.3.13 |  |  |  | closed before showing anything | [#671](https://github.com/bornaradusin/PC5/issues/671) by hmedhamen31-bit, 2026-11-14 |
 | Nocturnal 2 | ✅ Works perfectly | 2.3.10 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#637](https://github.com/bornaradusin/PC5/discussions/637) by cerci123, 2026-11-11 |
