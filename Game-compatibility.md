@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 352, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 14, 🧪 Needs testing 32, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
+✅ Works perfectly 352, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 15, 🧪 Needs testing 32, 🏪 Copy needs its store's app 7, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -390,6 +390,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Sleeping dogs: definitive edition | ✅ Works perfectly |  | GOG v1.0 | Xbox controller | I started it without tweaking any settings and it appears I don't need to | For fps for me it runs on 60 but I have tv that is capped to 60hz so it may run more than that idk | [#497](https://github.com/bornaradusin/PC5/discussions/497) by japansirvar5-beep, 2026-11-05 |
 | slim rancher 2 | ✅ Works perfectly | 2.3.10 | 1.00 | Xbox controller |  |  | [#649](https://github.com/bornaradusin/PC5/discussions/649) by mamdreza, 2026-11-12 |
 | Solasta 2 | ✅ Works perfectly |  |  | Keyboard & mouse |  |  | [#504](https://github.com/bornaradusin/PC5/discussions/504) by lucioapply-ux, 2026-11-06 |
+| Solo Leveling Arise Overdrive | 🔍 Being looked at | 2.4.3 |  |  |  | closed before showing anything | [#728](https://github.com/bornaradusin/PC5/issues/728) by jgutierrez4201-hash, 2026-11-20 |
 | Songs of Conquest Yulan | ✅ Works perfectly | 2.1.8 | 1.10.0 | Xbox controller |  |  | [#309](https://github.com/bornaradusin/PC5/discussions/309) by gaoyimin1980, 2026-11-02 |
 | Sons of the Forest | ✅ Works perfectly | 1.9.2 |  |  | Lower texture quality and the other graphics settings in the game's options. | Very demanding: it uses nearly all 8 GB of graphics memory and crashed loading a new game until the graphics were lowered. | [#139](https://github.com/bornaradusin/PC5/issues/139) by marto2183, 2026-10-28 |
 | Sort them Ducks | ✅ Works perfectly | 2.2.5 |  | DualSense |  |  | [#396](https://github.com/bornaradusin/PC5/discussions/396) by Root78, 2026-11-03 |
