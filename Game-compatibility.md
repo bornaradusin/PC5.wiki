@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 354, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 12, 🧪 Needs testing 32, 🏪 Copy needs its store's app 9, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 355, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 11, 🧪 Needs testing 32, 🏪 Copy needs its store's app 9, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -188,7 +188,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Gears of War Redux | 🟡 Playable with issues | 2.4.0 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#668](https://github.com/bornaradusin/PC5/issues/668) by mikeshot, 2026-11-13 |
 | gears tactics | ✅ Works perfectly | 2.2.1 |  |  |  |  | [#279](https://github.com/bornaradusin/PC5/issues/279) by volko04, 2026-11-01 |
 | GetsuFumaDen: Undying Moon | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | Starts, but isn't playable | [#232](https://github.com/bornaradusin/PC5/issues/232) by codyng, 2026-11-01 |
-| GIGASWORD | 🔍 Being looked at | 2.3.4 |  |  |  | ended unexpectedly | [#485](https://github.com/bornaradusin/PC5/issues/485) by cerci123, 2026-11-05 |
+| GIGASWORD | ✅ Works perfectly | 2.4.5 |  |  |  |  | [#485](https://github.com/bornaradusin/PC5/issues/485) by cerci123, 2026-11-05 |
 | Godfall | 🏪 Copy needs its store's app | 2.2.1 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#331](https://github.com/bornaradusin/PC5/issues/331) by volko04, 2026-11-02 |
 | God of War | ✅ Works perfectly | 2.3.7 | windows version | None |  | 60-80fps | [#498](https://github.com/bornaradusin/PC5/discussions/498) by majkpe, 2026-11-05 |
 | Gord | ✅ Works perfectly | 2.3.7 |  |  |  |  | [#455](https://github.com/bornaradusin/PC5/issues/455) by volko04, 2026-11-04 |
