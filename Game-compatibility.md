@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 359, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 16, 🧪 Needs testing 32, 🏪 Copy needs its store's app 9, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
+✅ Works perfectly 360, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 16, 🧪 Needs testing 32, 🏪 Copy needs its store's app 9, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -95,6 +95,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Company of Heroes 3 | ❌ Unresolved: doesn't run | 2.2.9 |  |  |  | nothing went wrong that PC5 could see | [#436](https://github.com/bornaradusin/PC5/issues/436) by justfor-coding, 2026-11-04 |
 | Conflict - Desert Storm | ✅ Works perfectly | 1.9.2 | GOG | Keyboard & mouse |  | * Status: 100% Working * Performance: Stable * Stability: Excellent * Controls: Keyboard & Mouse * Crashes: None * Gameplay: No issues encountered | [#147](https://github.com/bornaradusin/PC5/discussions/147) by youss17x, 2026-10-28 |
 | Conker LR Recomp | ✅ Works perfectly | 2.3.4 | Conker live Recomp github | Xbox controller | Just launch in pc the recomp launcher for cock the game, after finish... just launch it in pc, after copy the folder "Game" in your favorite usb and install it on pc5, three doritos after just play it. | In the time ( i play for 30 min) see eveeything ok, no error in the game play. | [#695](https://github.com/bornaradusin/PC5/discussions/695) by evilyashiro666-art, 2026-11-15 |
+| CONSTANCE.exe | ✅ Works perfectly | 2.4.5 | Somewhereonthenet | Xbox controller |  | Run great. | [#753](https://github.com/bornaradusin/PC5/discussions/753) by evilyashiro666-art, 2026-11-21 |
 | Contra evolution | 🧪 Needs testing | 2.3.4 |  |  |  | No reply: another copy or version may run. Return to main pc5 screen and show log error route ^^* | [#500](https://github.com/bornaradusin/PC5/issues/500) by evilyashiro666-art, 2026-11-05 |
 | Cookie cutter | ✅ Works perfectly | 2.2.5 |  | Xbox controller | Works fine. No problem. |  | [#388](https://github.com/bornaradusin/PC5/discussions/388) by cerci123, 2026-11-03 |
 | Cookie.Cutter.Build.13926524 | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 | Game works perfect | [#413](https://github.com/bornaradusin/PC5/discussions/413) by cerci123, 2026-11-04 |
