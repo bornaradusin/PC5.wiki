@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 358, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 18, 🧪 Needs testing 32, 🏪 Copy needs its store's app 9, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
+✅ Works perfectly 359, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 0, 🔍 Being looked at 17, 🧪 Needs testing 32, 🏪 Copy needs its store's app 9, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -431,7 +431,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Stronghold 2 | ✅ Works perfectly | 2.4.0 |  |  |  |  | [#675](https://github.com/bornaradusin/PC5/issues/675) by Howzer-00, 2026-11-14 |
 | Stronghold Definitive Edition | 🟡 Playable with issues | 1.33 | dlpsgame.com | Keyboard & mouse |  | When the game starts up, it works fine, but the menus only work once I enter a level; then it suddenly crashes. I've tried this with all versions. | [#445](https://github.com/bornaradusin/PC5/discussions/445) by gadafe69, 2026-11-04 |
 | Sumerian Six | ✅ Works perfectly | 2.4.5 | v1.0.3-P2P | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Use pc5 newest update | [#735](https://github.com/bornaradusin/PC5/discussions/735) by volko04, 2026-11-20 |
-| Sumerian.Six.v1.0.3-P2P | 🔍 Being looked at | 2.3.6 |  |  |  | nothing went wrong that PC5 could see | [#580](https://github.com/bornaradusin/PC5/issues/580) by volko04, 2026-11-08 |
+| Sumerian.Six.v1.0.3-P2P | ✅ Works perfectly | 2.4.5 |  |  |  |  | [#580](https://github.com/bornaradusin/PC5/issues/580) by volko04, 2026-11-08 |
 | Sunset Overdrive | ✅ Works perfectly | 2.3.5 | 1.0 | DualSense |  | Just working in steam rip (codex) version! | [#571](https://github.com/bornaradusin/PC5/discussions/571) by Madrugabiel, 2026-11-08 |
 | Super Bomberman Collection | ✅ Works perfectly | 2.4.2 |  | DualSense |  |  | [#717](https://github.com/bornaradusin/PC5/discussions/717) by xDoughx, 2026-11-19 |
 | Super Mario Odyssey | ❌ Unresolved: doesn't run | 2.3.6 |  |  |  | nothing went wrong that PC5 could see | [#572](https://github.com/bornaradusin/PC5/issues/572) by cerci123, 2026-11-08 |
