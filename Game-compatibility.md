@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 363, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 13, 🧪 Needs testing 32, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
+✅ Works perfectly 364, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 13, 🧪 Needs testing 32, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -280,6 +280,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Mina the hollower | ✅ Works perfectly | 2.0.5 |  | DualSense |  |  | [#209](https://github.com/bornaradusin/PC5/discussions/209) by cerci123, 2026-10-31; issue [#200](https://github.com/bornaradusin/PC5/issues/200) fixed |
 | Minecraft Bedrock Edition | 🏪 Copy needs its store's app | 2.4.2 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#704](https://github.com/bornaradusin/PC5/issues/704) by syedshaazam6-dev, 2026-11-17 |
 | Mini Ninjas | ✅ Works perfectly | 2.4.2 | Steam | Xbox controller | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | [Mini-Ninjas-PC5-Fix.zip](https://github.com/user-attachments/files/35100088/Mini-Ninjas-PC5-Fix.zip) Extract and copy both files (d3dx9_34.dll and d3dx9_31.dll) directly into the Mini Ninjas folder beside ninja.exe. Thanks to @youss17x | [#725](https://github.com/bornaradusin/PC5/discussions/725) by volko04, 2026-11-19; issue [#533](https://github.com/bornaradusin/PC5/issues/533) fixed |
+| Mixtape | ✅ Works perfectly | 2.4.5 | 1.1 (65148.395) (Build 23580846) | DualSense |  |  | [#756](https://github.com/bornaradusin/PC5/discussions/756) by Vladi2700, 2026-11-22 |
 | MkkE | 🟡 Playable with issues | 2.4.5 | B344915 | Xbox controller | Default settings | Dont left you change video options, in tournament battle dont show the screen for choose fighter, history mode playable | [#752](https://github.com/bornaradusin/PC5/discussions/752) by evilyashiro666-art, 2026-11-21 |
 | MMW-64 | ✅ Works perfectly | 2.2.9 |  |  |  |  | [#282](https://github.com/bornaradusin/PC5/issues/282) by jei987, 2026-11-01 |
 | The Mortuary Assistant Definitive Edition | ✅ Works perfectly | 2.3.13 |  | None | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#683](https://github.com/bornaradusin/PC5/discussions/683) by cerci123, 2026-11-14 |
