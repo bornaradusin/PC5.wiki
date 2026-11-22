@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 370, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 11, 🧪 Needs testing 33, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
+✅ Works perfectly 371, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 10, 🧪 Needs testing 33, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -68,7 +68,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Buckshot Roulette | ✅ Works perfectly | 2.3.6 | 2.2.0.6 |  |  | The game works great out of the box and doesn't need anything changed. It supports Controller and Keyboard & Mouse. | [#204](https://github.com/bornaradusin/PC5/discussions/204) by AmirHAskari, 2026-10-31 |
 | Bully Scholarship Edition | ✅ Works perfectly | 2.3.5 | ElAmigos, UP1.200 | Xbox controller | PC5 Graphics mode > Alternative Aspect ratio > Keep (change resolution in game settings) Stutter fix > OFF 60FPS =D | 1080p 60FPS =D | [#524](https://github.com/bornaradusin/PC5/discussions/524) by nyksca, 2026-11-06 |
 | BULT HuntingSimulator | ✅ Works perfectly | 2.4.2 |  |  |  |  | [#706](https://github.com/bornaradusin/PC5/issues/706) by zolfa-56, 2026-11-17 |
-| Burning sword death sun | 🔍 Being looked at | 2.4.4 |  |  |  | nothing went wrong that PC5 could see | [#733](https://github.com/bornaradusin/PC5/issues/733) by cerci123, 2026-11-20 |
+| Burning sword death sun | ✅ Works perfectly | 2.4.7 |  |  |  |  | [#733](https://github.com/bornaradusin/PC5/issues/733) by cerci123, 2026-11-20 |
 | Cairn | ✅ Works perfectly | 2.3.5 | Steam | DualSense |  |  | [#535](https://github.com/bornaradusin/PC5/discussions/535) by JKeyRandom, 2026-11-06 |
 | Call of Duty 2 | ✅ Works perfectly | 2.3.13 |  | Keyboard & mouse | 32-bit, draws with DirectX 9; Graphics mode WineD3D; Controller Keyboard & mouse; Frame generation off; Memory 4 GB; CPU sharing on |  | [#696](https://github.com/bornaradusin/PC5/discussions/696) by leojake479-hub, 2026-11-16 |
 | Call of Duty: Modern Warfare 2 Campaign Remastered | ✅ Works perfectly |  | Razor 1911 | Xbox controller |  |  | [#475](https://github.com/bornaradusin/PC5/discussions/475) by Pazuzo, 2026-11-05 |
