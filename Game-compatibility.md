@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 366, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 12, 🧪 Needs testing 32, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
+✅ Works perfectly 366, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 13, 🧪 Needs testing 32, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -300,6 +300,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Nocturnal 2 | ✅ Works perfectly | 2.3.10 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#637](https://github.com/bornaradusin/PC5/discussions/637) by cerci123, 2026-11-11 |
 | No, i'm not a human | ✅ Works perfectly | 2.3.0 | Portable | DualSense |  |  | [#439](https://github.com/bornaradusin/PC5/discussions/439) by jkyoshy, 2026-11-04 |
 | No Mans Sky | 🧪 Needs testing | 2.3.4 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#509](https://github.com/bornaradusin/PC5/issues/509) by lulurigia, 2026-11-06 |
+| NoRestForTheWicked | 🔍 Being looked at | 2.4.6 |  |  |  | stopped with an error | [#760](https://github.com/bornaradusin/PC5/issues/760) by tutu7452, 2026-11-22 |
 | Noreya | 🔍 Being looked at | 2.3.13 |  |  |  | ended unexpectedly | [#693](https://github.com/bornaradusin/PC5/issues/693) by cerci123, 2026-11-15 |
 | Noreya.The.Gold.Project.v1.3.43 | ❌ Unresolved: doesn't run | 2.3.5 |  |  |  | ended unexpectedly | [#550](https://github.com/bornaradusin/PC5/issues/550) by volko04, 2026-11-07 |
 | Ogu and the Secret Forest | ✅ Works perfectly | 2.4.5 |  |  |  |  | [#676](https://github.com/bornaradusin/PC5/issues/676) by cerci123, 2026-11-14 |
