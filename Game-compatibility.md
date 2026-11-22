@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 367, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 13, 🧪 Needs testing 32, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
+✅ Works perfectly 368, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 13, 🧪 Needs testing 32, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -259,6 +259,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Lucius | ✅ Works perfectly | 2.2.2 | GOG | Xbox controller | Modo gráfico - Compatibilidade ( lento) Resol: 1080p Mem: 4gb Memória gráfica: Max |  | [#346](https://github.com/bornaradusin/PC5/discussions/346) by WolfgarDrastic, 2026-11-03 |
 | Lunacid | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#420](https://github.com/bornaradusin/PC5/discussions/420) by cerci123, 2026-11-04 |
 | Luto | ✅ Works perfectly | 2.3.6 | Steam | Xbox controller |  | Works great with Medium details in 1080p. Framerate isn’t constantly hitting 60 but it’s absolutely playable. | [#584](https://github.com/bornaradusin/PC5/discussions/584) by dermarder, 2026-11-08 |
+| Mad Max | ✅ Works perfectly | 2.4.6 | GOG | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Works 4k almost 120 fps locked, max settings | [#764](https://github.com/bornaradusin/PC5/discussions/764) by b0xeR4et0-ui, 2026-11-22 |
 | Mafia II Definitive Edition | ✅ Works perfectly | 2.4.2 | ElAmigos | Xbox controller | Nothing special. Runs at 4k - 60fps | دوستان فارسی زبان میتوند دوبله فارسی روی بازی بزنید و بازی رو به زبان فارسی تجربه کنید | [#715](https://github.com/bornaradusin/PC5/discussions/715) by chekelo110-sketch, 2026-11-18 |
 | Mafia.Definitive.Edition.v2021.09.23 | 🧪 Needs testing | 2.3.0 |  |  |  | No reply: another copy or version may run. stopped with an error | [#442](https://github.com/bornaradusin/PC5/issues/442) by i-besco, 2026-11-04 |
 | Majogami | 🏪 Copy needs its store's app | 1.8.7 |  |  |  | Waiting for a test with PC5 2.0.3: its Steam emulator answers the game's "start through Steam" check. | [#114](https://github.com/bornaradusin/PC5/issues/114) by JKeyRandom, 2026-10-27 |
