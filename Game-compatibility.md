@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 365, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 13, 🧪 Needs testing 32, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
+✅ Works perfectly 366, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 12, 🧪 Needs testing 32, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Alabaster dawn | ❌ Unresolved: doesn't run | 2.2.4 |  |  |  | NW.js game: needs several programs running at once, which the PS5 can't do. With --single-process it reaches the loading screen and hangs. | [#354](https://github.com/bornaradusin/PC5/issues/354) by cerci123, 2026-11-03; issue [#315](https://github.com/bornaradusin/PC5/issues/315) doesn't run |
 | Alice Madness Returns | ✅ Works perfectly | 2.0.4 | Build 20220114 | Xbox controller | On the first launch, you need to select control via keyboard and mouse to enter the name at the very beginning. After that, you can switch to the gamepad. |  | [#202](https://github.com/bornaradusin/PC5/discussions/202) by Saturianin, 2026-10-31 |
 | Alien Breed 2 Assault | 🧪 Needs testing | 2.3.4 |  |  |  | No reply: another copy or version may run. ended unexpectedly | [#478](https://github.com/bornaradusin/PC5/issues/478) by volko04, 2026-11-05 |
-| Alien Breed Impact | 🔍 Being looked at | 2.3.4 |  |  |  | ended unexpectedly | [#479](https://github.com/bornaradusin/PC5/issues/479) by volko04, 2026-11-05 |
+| Alien Breed Impact | ✅ Works perfectly | 2.4.6 |  |  |  |  | [#479](https://github.com/bornaradusin/PC5/issues/479) by volko04, 2026-11-05 |
 | Alien: Isolation | ✅ Works perfectly | 2.3.5 | Steam Version | Xbox controller | Works great at 4K, max settings, with PlayStation controller mod Video settings used (in-game): Fullscreen Resolution: 3840x2160 Screen Size: Fullscreen Deep Color: On Vertical Sync: On Level of Detail: Nightmare Shadow Map Resolution: 16K Shadow Mapping: Maximum Field of View: 47 Controller: The game shows Xbox-style button prompts by default. I used the PlayStation controller mod so the on-screen prompts match the DualSense (✕ ○ □ △, L3/R3, etc.): https://www.nexusmods.com/alienisolation/mods/40 Notes: Everything is set to the highest options available in the menu. The controls screen (attached) shows the PlayStation button layout working correctly with the mod. 60fps stables no issues |  | [#581](https://github.com/bornaradusin/PC5/discussions/581) by andrespardotapia, 2026-11-08 |
 | Aliens vs Predator | ✅ Works perfectly | 2.2.8 |  |  |  |  | [#426](https://github.com/bornaradusin/PC5/issues/426) by yaredcf, 2026-11-04; issue [#642](https://github.com/bornaradusin/PC5/issues/642) needs testing |
 | Alone in the Dark: The New Nightmare | ✅ Works perfectly | 2.3.0 |  |  |  |  | [#239](https://github.com/bornaradusin/PC5/issues/239) by ReganW0lf, 2026-11-01 |
