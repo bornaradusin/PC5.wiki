@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 365, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 12, 🧪 Needs testing 32, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
+✅ Works perfectly 365, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 13, 🧪 Needs testing 32, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -353,6 +353,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Resident Evil 2 Seamless HD v2.0 | ✅ Works perfectly | 2.1.0 | GOG | None |  | Working with xbox controller. Game looks great & runs at 30fps, 60fps with frame gen but slows down fmv. | [#254](https://github.com/bornaradusin/PC5/discussions/254) by ReganW0lf, 2026-11-01 |
 | Resident Evil 3: Nemesis (PC version SOURCENEXT) | ✅ Works perfectly | 2.1.9 |  |  |  |  | [#162](https://github.com/bornaradusin/PC5/issues/162) by cucurus123, 2026-10-29 |
 | Resident Evil 4 | ❌ Unresolved: doesn't run | 2.3.10 |  |  |  | closed before showing anything | [#630](https://github.com/bornaradusin/PC5/issues/630) by Amirhossein9869, 2026-11-11 |
+| Resident Evil 4 2023 | 🔍 Being looked at | 2.4.5 |  |  |  | stopped with an error | [#757](https://github.com/bornaradusin/PC5/issues/757) by alimiglo05-beep, 2026-11-22 |
 | Resident Evil 4 Remake | 🏪 Copy needs its store's app | 2.4.5 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#744](https://github.com/bornaradusin/PC5/issues/744) by alimiglo05-beep, 2026-11-21 |
 | RESIDENT EVIL 5 | 🧪 Needs testing | 2.1.8 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#305](https://github.com/bornaradusin/PC5/issues/305) by thinkerbrain68-cpu, 2026-11-02 |
 | RESONANCE OF FATE EOE ENHANCED REMASTER | ✅ Works perfectly | 2.2.5 | RUNE | Xbox controller | Nothing special. Runs at 4k - 60fps |  | [#393](https://github.com/bornaradusin/PC5/discussions/393) by JSsantana, 2026-11-03 |
