@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 370, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 10, 🧪 Needs testing 33, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
+✅ Works perfectly 370, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 11, 🧪 Needs testing 33, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -483,6 +483,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Warriors Orochi 4 Ultimate Deluxe Edition | ✅ Works perfectly | 2.3.4 | 1.0.0.9 | Xbox controller |  |  | [#515](https://github.com/bornaradusin/PC5/discussions/515) by SuperLeiyan, 2026-11-06 |
 | Well Dweller | 🔍 Being looked at | 2.3.13 |  |  |  | stopped with an error | [#697](https://github.com/bornaradusin/PC5/issues/697) by MicaelSMello, 2026-11-16 |
 | Well Dweller on Steam | ✅ Works perfectly | 2.2.5 |  | Xbox controller |  |  | [#369](https://github.com/bornaradusin/PC5/discussions/369) by majkpe, 2026-11-03 |
+| Werewolf the inner beast | 🔍 Being looked at | 2.4.6 |  |  |  | nothing went wrong that PC5 could see | [#765](https://github.com/bornaradusin/PC5/issues/765) by cerci123, 2026-11-22 |
 | WheelMates | 🧪 Needs testing |  |  |  |  | Waiting for a test with PC5 2.0.3, with a steam_appid.txt containing 3905450 beside the game's .exe: its Steam emulator may pass the game's Steam check. | [#100](https://github.com/bornaradusin/PC5/issues/100) by onedawns, 2026-10-27 |
 | Where Wind Meets | 🧪 Needs testing | 2.2.4 |  |  |  | No reply: another copy or version may run. Starts, but isn't playable | [#640](https://github.com/bornaradusin/PC5/issues/640) by binderclips155, 2026-11-12 |
 | Windrose | ✅ Works perfectly | 2.2.0 |  |  |  |  | [#143](https://github.com/bornaradusin/PC5/issues/143) by zedfour, 2026-10-28 |
