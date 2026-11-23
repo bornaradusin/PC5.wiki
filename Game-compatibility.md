@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 377, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 8, 🧪 Needs testing 32, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 378, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 8, 🧪 Needs testing 32, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -370,6 +370,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Riverfront Rumble-win32-x64 | ✅ Works perfectly | 2.4.6 |  |  |  |  | [#754](https://github.com/bornaradusin/PC5/issues/754) by crj858585-coder, 2026-11-22; issue [#750](https://github.com/bornaradusin/PC5/issues/750) open |
 | robocop rogue city unfinished business | 🟡 Playable with issues | 2.2.5 | steam,1.0.3.0 | DualSense |  | it works fine with same farme drops but not that often but it crash every time at end of the chapter/mission | [#409](https://github.com/bornaradusin/PC5/discussions/409) by mustafa-32, 2026-11-04 |
 | Rogue.Eclipse.Build.24869209 | 🟡 Playable with issues | 2.3.4 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | seems fine | [#481](https://github.com/bornaradusin/PC5/discussions/481) by volko04, 2026-11-05 |
+| Routine | ✅ Works perfectly | 2.4.7 | somewhere else | Xbox controller | everything on default except gpu memory (6gb). | so far so good on base ps5 . 1080p max settings with taa on 100% scale , 50 to 60 fps no framegen. | [#771](https://github.com/bornaradusin/PC5/discussions/771) by SRFNSS, 2026-11-23 |
 | Ruined King A League of Legends Story | ✅ Works perfectly | 2.1.9 |  |  |  |  | [#288](https://github.com/bornaradusin/PC5/issues/288) by cerci123, 2026-11-01 |
 | Rune Factory: Guardians of Azuma | ✅ Works perfectly | 2.3.11 |  | DualSense |  |  | [#647](https://github.com/bornaradusin/PC5/discussions/647) by wxtye, 2026-11-12 |
 | ryse son of rome | ✅ Works perfectly | 2.1.1 | steam | DualSense |  | somehow game detechs adaptive triggers, tried 2k its works https://imgup.uk/v/XCmd4fJR | [#261](https://github.com/bornaradusin/PC5/discussions/261) by volko04, 2026-11-01; issue [#617](https://github.com/bornaradusin/PC5/issues/617) doesn't run |
