@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 374, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 8, 🧪 Needs testing 33, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
+✅ Works perfectly 375, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 0, 🔍 Being looked at 7, 🧪 Needs testing 33, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Bloodstrike | 🛡️ Anti-cheat: can't run | 1.6.5 |  |  |  | Online-only, with anti-cheat, which PC5 can't run. | [#59](https://github.com/bornaradusin/PC5/issues/59) by bornaradusin, 2026-10-26 |
 | Bloomtown | ✅ Works perfectly | 1.6.5 |  | DualSense |  |  | [#52](https://github.com/bornaradusin/PC5/discussions/52) by Theuniquejimmy, 2026-10-25 |
 | Blossom.Tales.2.The.Minotaur.Prince.v13.12.2022 | ✅ Works perfectly | 2.4.2 |  |  |  |  | [#636](https://github.com/bornaradusin/PC5/issues/636) by cerci123, 2026-11-11 |
-| Blossom.Tales.The.Sleeping.King | 🔍 Being looked at | 2.3.10 |  |  |  | ended unexpectedly | [#635](https://github.com/bornaradusin/PC5/issues/635) by cerci123, 2026-11-11 |
+| Blossom.Tales.The.Sleeping.King | ✅ Works perfectly | 2.4.7 |  |  |  |  | [#635](https://github.com/bornaradusin/PC5/issues/635) by cerci123, 2026-11-11 |
 | Blur | ✅ Works perfectly | 2.2.4 |  |  |  |  | [#343](https://github.com/bornaradusin/PC5/issues/343) by AC-Lover, 2026-11-03; also [#22](https://github.com/bornaradusin/PC5/discussions/22) ✅ Works perfectly; also [#244](https://github.com/bornaradusin/PC5/discussions/244) ✅ Works perfectly; also [#353](https://github.com/bornaradusin/PC5/discussions/353) 🟡 Playable with issues |
 | Bodycam | ✅ Works perfectly |  | Steam | DualSense |  |  | [#157](https://github.com/bornaradusin/PC5/discussions/157) by angelsanchez21872-afk, 2026-10-29 |
 | Bopl Battle | ✅ Works perfectly | 2.4.2 |  | DualSense |  |  | [#718](https://github.com/bornaradusin/PC5/discussions/718) by xDoughx, 2026-11-19 |
