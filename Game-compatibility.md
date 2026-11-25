@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 380, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 5, 🔍 Being looked at 6, 🧪 Needs testing 33, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 379, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 5, 🔍 Being looked at 7, 🧪 Needs testing 33, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -195,7 +195,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Gears of War 2 Hollow | ❌ Unresolved: doesn't run | 2.3.11 |  |  |  | stopped with an error | [#667](https://github.com/bornaradusin/PC5/issues/667) by mikeshot, 2026-11-13 |
 | Gears of War E-Day | 🟡 Playable with issues | 2.1.3 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28; issue [#652](https://github.com/bornaradusin/PC5/issues/652) doesn't run |
 | Gears of War Redux | 🟡 Playable with issues | 2.4.0 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#668](https://github.com/bornaradusin/PC5/issues/668) by mikeshot, 2026-11-13 |
-| gears tactics | ✅ Works perfectly | 2.2.1 |  |  |  |  | [#279](https://github.com/bornaradusin/PC5/issues/279) by volko04, 2026-11-01 |
+| gears tactics | 🏪 Copy needs its store's app | 2.1.1 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#279](https://github.com/bornaradusin/PC5/issues/279) by volko04, 2026-11-01 |
 | GetsuFumaDen: Undying Moon | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | Starts, but isn't playable | [#232](https://github.com/bornaradusin/PC5/issues/232) by codyng, 2026-11-01 |
 | GIGASWORD | ✅ Works perfectly | 2.4.5 |  |  |  |  | [#485](https://github.com/bornaradusin/PC5/issues/485) by cerci123, 2026-11-05 |
 | Godfall | 🏪 Copy needs its store's app | 2.2.1 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#331](https://github.com/bornaradusin/PC5/issues/331) by volko04, 2026-11-02 |
@@ -351,6 +351,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Quarantine Zone The Last Check | 🟡 Playable with issues | 2.3.4 | Steam, 2.0.1.2567 | Xbox controller | 1440p - 30fps - FSR QUALIT - High preset | Don't turn on ray tracing = game crash | [#510](https://github.com/bornaradusin/PC5/discussions/510) by nyksca, 2026-11-06 |
 | Queens Domain | ✅ Works perfectly | 2.3.6 |  | None | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#578](https://github.com/bornaradusin/PC5/discussions/578) by cerci123, 2026-11-08; also [#523](https://github.com/bornaradusin/PC5/discussions/523) ✅ Works perfectly; also [#547](https://github.com/bornaradusin/PC5/discussions/547) ✅ Works perfectly |
 | Race Driver Grid | ✅ Works perfectly | 2.2.2 | Elamigos | Xbox controller | Install OpenAL first with the game launcher setting before playing |  | [#360](https://github.com/bornaradusin/PC5/discussions/360) by narilala100, 2026-11-03 |
+| RE3 | 🔍 Being looked at | 2.1.0 |  |  |  | stopped with an error | [#257](https://github.com/bornaradusin/PC5/issues/257) by Sommerman, 2026-11-01 |
 | Reblade the death spiral Demo | ✅ Works perfectly | 2.3.0 | Steam demo | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Seems work fine for a 30 GB demo | [#452](https://github.com/bornaradusin/PC5/discussions/452) by volko04, 2026-11-04 |
 | ReCore - Definitive Edition | ✅ Works perfectly |  | CODEX-Last Version | DualSense |  |  | [#274](https://github.com/bornaradusin/PC5/discussions/274) by rifat1616rk-create, 2026-11-01 |
 | Rec rewind | ✅ Works perfectly | 2.4.7 |  |  |  |  | [#701](https://github.com/bornaradusin/PC5/issues/701) by cerci123, 2026-11-16 |
