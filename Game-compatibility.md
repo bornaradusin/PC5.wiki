@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 379, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 5, 🔍 Being looked at 7, 🧪 Needs testing 33, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 379, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 6, 🔍 Being looked at 7, 🧪 Needs testing 33, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 36.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -296,7 +296,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Mummy | ✅ Works perfectly | 2.3.13 | Steam | Xbox controller | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#685](https://github.com/bornaradusin/PC5/discussions/685) by volko04, 2026-11-14 |
 | Mycopunk | ✅ Works perfectly |  | RUNE (v1.0) | Xbox controller |  |  | [#476](https://github.com/bornaradusin/PC5/discussions/476) by rifat1616rk-create, 2026-11-05 |
 | Naruto x Boruto Storm Connections | ✅ Works perfectly | 2.2.4 | Cracked | Xbox controller |  |  | [#359](https://github.com/bornaradusin/PC5/discussions/359) by narilala100, 2026-11-03 |
-| Necesse | ❌ Unresolved: doesn't run | 1.8.7 |  |  |  | Starts, but isn't playable | [#149](https://github.com/bornaradusin/PC5/issues/149) by Theuniquejimmy, 2026-10-28 |
+| Necesse | 🔧 Fix out, needs testing | 1.8.7 |  |  |  | Starts, but isn't playable | [#149](https://github.com/bornaradusin/PC5/issues/149) by Theuniquejimmy, 2026-10-28 |
 | Need for speed heat | ❌ Unresolved: doesn't run | 2.2.5 |  |  |  | Nothing | [#397](https://github.com/bornaradusin/PC5/issues/397) by Amirhossein9869, 2026-11-03 |
 | Need For Speed: Most Wanted | ✅ Works perfectly | 1.6.2 | v1.3 | Xbox controller | Need to download and paste this into the game directory under prefix. https://github.com/xan1242/NFS-XtendedInput |  | [#40](https://github.com/bornaradusin/PC5/discussions/40) by bornaradusin, 2026-10-25 |
 | Need for Speed Most Wanted (2012) | 🟡 Playable with issues | 1.6.0 |  | Xbox controller |  | Launches and plays fine with some frame dips at maxed out settings. Generally they are negligible | [#46](https://github.com/bornaradusin/PC5/discussions/46) by karlik-marx, 2026-10-25 |
