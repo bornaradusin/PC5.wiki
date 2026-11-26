@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 385, 🟡 Playable with issues 37, 🔧 Fix out, needs testing 5, 🔍 Being looked at 6, 🧪 Needs testing 33, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 36.
+✅ Works perfectly 383, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 5, 🔍 Being looked at 7, 🧪 Needs testing 33, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 36.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -71,7 +71,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Buckshot Roulette | ✅ Works perfectly | 2.3.6 | 2.2.0.6 |  |  | The game works great out of the box and doesn't need anything changed. It supports Controller and Keyboard & Mouse. | [#204](https://github.com/bornaradusin/PC5/discussions/204) by AmirHAskari, 2026-10-31 |
 | Bully Scholarship Edition | ✅ Works perfectly | 2.3.5 | ElAmigos, UP1.200 | Xbox controller | PC5 Graphics mode > Alternative Aspect ratio > Keep (change resolution in game settings) Stutter fix > OFF 60FPS =D | 1080p 60FPS =D | [#524](https://github.com/bornaradusin/PC5/discussions/524) by nyksca, 2026-11-06 |
 | BULT HuntingSimulator | ✅ Works perfectly | 2.4.2 |  |  |  |  | [#706](https://github.com/bornaradusin/PC5/issues/706) by zolfa-56, 2026-11-17 |
-| Burning sword death sun | ✅ Works perfectly | 2.4.7 |  |  |  |  | [#733](https://github.com/bornaradusin/PC5/issues/733) by cerci123, 2026-11-20 |
+| Burning sword death sun | 🟡 Playable with issues | 2.4.7 |  |  |  | The opening cinematic doesn't play; skip it, and the game plays well | [#733](https://github.com/bornaradusin/PC5/issues/733) by cerci123, 2026-11-20 |
 | Cairn | ✅ Works perfectly | 2.3.5 | Steam | DualSense |  |  | [#535](https://github.com/bornaradusin/PC5/discussions/535) by JKeyRandom, 2026-11-06 |
 | Call of Duty 2 | ✅ Works perfectly | 2.3.13 |  | Keyboard & mouse | 32-bit, draws with DirectX 9; Graphics mode WineD3D; Controller Keyboard & mouse; Frame generation off; Memory 4 GB; CPU sharing on |  | [#696](https://github.com/bornaradusin/PC5/discussions/696) by leojake479-hub, 2026-11-16 |
 | Call of Duty: Modern Warfare 2 Campaign Remastered | ✅ Works perfectly |  | Razor 1911 | Xbox controller |  |  | [#475](https://github.com/bornaradusin/PC5/discussions/475) by Pazuzo, 2026-11-05 |
@@ -194,7 +194,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Gaming Cafe Simulator | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Gaming Cafe Simulator – PC5 Compatibility Test ✅ Game launches successfully on a jailbroken PS5 using PC5. ✅ Main menu displays correctly. ✅ Gameplay works. ✅ Graphics render correctly. ✅ Game is fully playable during testing. ❌ Keyboard input does not work. Overall: The game works very well on PC5. The only issue encountered was the keyboard not responding. No other problems were observed during testing. Status: Playable with issues (keyboard support). | [#154](https://github.com/bornaradusin/PC5/discussions/154) by manoesabourin488-ui, 2026-10-29 |
 | Gears 5 | 🏪 Copy needs its store's app | 2.0.8 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#235](https://github.com/bornaradusin/PC5/issues/235) by zinboq-blip, 2026-11-01 |
 | Gears of War 2 Hollow | ❌ Unresolved: doesn't run | 2.3.11 |  |  |  | stopped with an error | [#667](https://github.com/bornaradusin/PC5/issues/667) by mikeshot, 2026-11-13 |
-| Gears of War E-Day | 🟡 Playable with issues | 2.1.3 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28; issue [#652](https://github.com/bornaradusin/PC5/issues/652) doesn't run |
+| Gears of War E-Day | 🟡 Playable with issues | 2.1.3 |  |  | Video memory 6 GB; TSR Performance or 720p to avoid crashes at 1080p | It runs: the issue says what to set, or what is still wrong. | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28; issue [#652](https://github.com/bornaradusin/PC5/issues/652) doesn't run |
 | Gears of War Redux | 🟡 Playable with issues | 2.4.0 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#668](https://github.com/bornaradusin/PC5/issues/668) by mikeshot, 2026-11-13 |
 | gears tactics | 🏪 Copy needs its store's app | 2.1.1 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#279](https://github.com/bornaradusin/PC5/issues/279) by volko04, 2026-11-01 |
 | GetsuFumaDen: Undying Moon | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | Starts, but isn't playable | [#232](https://github.com/bornaradusin/PC5/issues/232) by codyng, 2026-11-01 |
@@ -369,7 +369,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Resident Evil 2 Seamless HD v2.0 | ✅ Works perfectly | 2.1.0 | GOG | None |  | Working with xbox controller. Game looks great & runs at 30fps, 60fps with frame gen but slows down fmv. | [#254](https://github.com/bornaradusin/PC5/discussions/254) by ReganW0lf, 2026-11-01 |
 | Resident Evil 3: Nemesis (PC version SOURCENEXT) | ✅ Works perfectly | 2.1.9 |  |  |  |  | [#162](https://github.com/bornaradusin/PC5/issues/162) by cucurus123, 2026-10-29 |
 | Resident Evil 4 | ❌ Unresolved: doesn't run | 2.3.10 |  |  |  | closed before showing anything | [#630](https://github.com/bornaradusin/PC5/issues/630) by Amirhossein9869, 2026-11-11 |
-| Resident Evil 4 2023 | ✅ Works perfectly | 2.4.7 |  |  |  |  | [#757](https://github.com/bornaradusin/PC5/issues/757) by alimiglo05-beep, 2026-11-22 |
+| Resident Evil 4 2023 | 🔍 Being looked at | 2.4.5 |  |  |  | stopped with an error | [#757](https://github.com/bornaradusin/PC5/issues/757) by alimiglo05-beep, 2026-11-22 |
 | Resident Evil 4 Remake | 🏪 Copy needs its store's app | 2.4.5 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#744](https://github.com/bornaradusin/PC5/issues/744) by alimiglo05-beep, 2026-11-21 |
 | RESIDENT EVIL 5 | 🧪 Needs testing | 2.1.8 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#305](https://github.com/bornaradusin/PC5/issues/305) by thinkerbrain68-cpu, 2026-11-02 |
 | RESONANCE OF FATE EOE ENHANCED REMASTER | ✅ Works perfectly | 2.2.5 | RUNE | Xbox controller | Nothing special. Runs at 4k - 60fps |  | [#393](https://github.com/bornaradusin/PC5/discussions/393) by JSsantana, 2026-11-03 |
