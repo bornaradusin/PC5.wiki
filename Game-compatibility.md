@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 380, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 8, 🔍 Being looked at 7, 🧪 Needs testing 33, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 35.
+✅ Works perfectly 381, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 7, 🔍 Being looked at 7, 🧪 Needs testing 33, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 35.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -512,7 +512,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Wreckfest 2 | ✅ Works perfectly |  | Crack-V2025.07.01 | DualSense | Runs flawlessly with sharp, Full HD graphics, even on low system settings. |  | [#382](https://github.com/bornaradusin/PC5/discussions/382) by rifat1616rk-create, 2026-11-03 |
 | Yaiba Ninja Gaiden Z | ✅ Works perfectly | 2.4.5 | steam | Xbox controller | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Extract and copy launch.txt into: Binaries\Win32 right beside NRZGame.exe. With that in place, the game boots straight into gameplay at 60 FPS on PC5. [Yaiba-Ninja-Gaiden-Z-PC5-Fix.zip](https://github.com/user-attachments/files/35175415/Yaiba-Ninja-Gaiden-Z-PC5-Fix.zip) thanks @youss17x | [#736](https://github.com/bornaradusin/PC5/discussions/736) by volko04, 2026-11-20; issue [#484](https://github.com/bornaradusin/PC5/issues/484) doesn't run |
 | Years of the Kingdom Recomp | 🧪 Needs testing | 2.3.5 |  |  |  | No reply: another copy or version may run. Closes before showing anything | [#520](https://github.com/bornaradusin/PC5/issues/520) by Theuniquejimmy, 2026-11-06 |
-| Yestersol | 🔧 Fix out, needs testing | 2.3.13 |  |  |  | nothing went wrong that PC5 could see | [#684](https://github.com/bornaradusin/PC5/issues/684) by cerci123, 2026-11-14 |
+| Yestersol | ✅ Works perfectly | 2.5.0 |  |  |  |  | [#684](https://github.com/bornaradusin/PC5/issues/684) by cerci123, 2026-11-14 |
 | You Are Empty: Absolute Edition | ✅ Works perfectly | 2.3.0 | Skidrowreloaded v.20261029 | DualSense |  | Everything works as intended; the DualSense is fully supported. | [#447](https://github.com/bornaradusin/PC5/discussions/447) by Kusanagit, 2026-11-04 |
 | Ys IX Monstrum Nox | ✅ Works perfectly | 2.2.6 |  |  |  |  | [#280](https://github.com/bornaradusin/PC5/issues/280) by jei987, 2026-11-01 |
 | Ys IX: Monstrum Nox with patch spanish | ✅ Works perfectly | 2.2.5 | Steam | Xbox controller |  |  | [#381](https://github.com/bornaradusin/PC5/discussions/381) by jei987, 2026-11-03 |
