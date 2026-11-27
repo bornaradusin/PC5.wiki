@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 385, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 4, 🔍 Being looked at 7, 🧪 Needs testing 32, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 38.
+✅ Works perfectly 386, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 4, 🔍 Being looked at 7, 🧪 Needs testing 32, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 38.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -138,6 +138,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Disgaea PC | 🧪 Needs testing | 2.3.7 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#605](https://github.com/bornaradusin/PC5/issues/605) by jei987, 2026-11-09 |
 | Dispatch | ✅ Works perfectly | 1.5.0 | Repack | Xbox controller |  |  | [#507](https://github.com/bornaradusin/PC5/discussions/507) by greenarcotics, 2026-11-06 |
 | Divinum | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 | Game works perfect | [#415](https://github.com/bornaradusin/PC5/discussions/415) by cerci123, 2026-11-04 |
+| DmC Devil May Cry | ✅ Works perfectly | 2.5.5 | Steam | DualSense | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Just copy from your SteamLibrary/steamapps/ common/ DmC Devil May Cry folder and paste to a usb drive (exfat ) and install on your ps5 drive and Enjoy. | [#789](https://github.com/bornaradusin/PC5/discussions/789) by thvibcuvgcjvj-dot, 2026-11-27 |
 | Dont Scream | 🧪 Needs testing | 2.2.5 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#408](https://github.com/bornaradusin/PC5/issues/408) by ronancostapereira, 2026-11-04 |
 | DOOMBLADE | ✅ Works perfectly | 2.3.4 | GOG | DualSense | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#489](https://github.com/bornaradusin/PC5/discussions/489) by cerci123, 2026-11-05 |
 | Door Kickers 2 | ✅ Works perfectly | 1.6.0 |  | Keyboard & mouse |  | Works perfectly, haven't noticed any issues | [#49](https://github.com/bornaradusin/PC5/discussions/49) by karlik-marx, 2026-10-25 |
