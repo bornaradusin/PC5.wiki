@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 384, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 4, 🔍 Being looked at 7, 🧪 Needs testing 33, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 38.
+✅ Works perfectly 385, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 4, 🔍 Being looked at 7, 🧪 Needs testing 32, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 38.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -463,7 +463,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Super Roboy | ✅ Works perfectly | 2.3.4 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#488](https://github.com/bornaradusin/PC5/discussions/488) by cerci123, 2026-11-05 |
 | Tainted Grail Conquest | ✅ Works perfectly | 2.2.5 |  | DualSense |  |  | [#401](https://github.com/bornaradusin/PC5/discussions/401) by Theuniquejimmy, 2026-11-03 |
 | Tainted Grail: The Fall of Avalon | 🟡 Playable with issues | 2.0.3 | v 1.31 Build 26288436 / Excalibur Editi… | Xbox controller | Manage - Steam emulator : off |  | [#194](https://github.com/bornaradusin/PC5/discussions/194) by Saturianin, 2026-10-31 |
-| TakeOver | 🧪 Needs testing | 2.2.4 |  |  |  | No reply: another copy or version may run. Starts, but isn't playable | [#361](https://github.com/bornaradusin/PC5/issues/361) by majkpe, 2026-11-03 |
+| The Takeover | ✅ Works perfectly | 2.4.5 | Over the seven seas (ovagames, googleit) | Xbox controller | Works great, i finish it without issues | On pc5 settings---->graphics----->StutterFix ON, without it the game had ramdom freezers. | [#788](https://github.com/bornaradusin/PC5/discussions/788) by evilyashiro666-art, 2026-11-27; issue [#361](https://github.com/bornaradusin/PC5/issues/361) needs testing |
 | Takeover 2 | ✅ Works perfectly | 2.3.7 |  | Xbox controller |  | 120FPS | [#614](https://github.com/bornaradusin/PC5/discussions/614) by majkpe, 2026-11-10 |
 | Tales of Eternia Remastered | ✅ Works perfectly | 1.8.5 |  | None |  | Takes awhile to install and looks like it hangs due to 30000 small files. | [#106](https://github.com/bornaradusin/PC5/discussions/106) by Theuniquejimmy, 2026-10-27 |
 | TCG CARD SHOP SIMULATOR | ✅ Works perfectly | 1.9.4 | 1.04 | DualSense |  | Status: Works perfectly ✅ Tested TCG Card Shop Simulator on a jailbroken PS5 using PC5 v1.8.0 (firmware 13.59). * ✅ Game launches successfully. * ✅ Main menu displays correctly. * ✅ DualSense controller works. * ✅ Gameplay works. * ✅ Shop interactions work. * ✅ Saving and loading work. * ✅ No issues encountered during testing. * ✅ Game executable can launch without the Steam client on Windows. Overall: Fully playable on PC5. All tested features are working correctly. Performance: No exact FPS measurements recorded. | [#152](https://github.com/bornaradusin/PC5/discussions/152) by manoesabourin488-ui, 2026-10-28 |
