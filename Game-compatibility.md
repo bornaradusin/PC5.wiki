@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 389, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 4, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 389, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 0, 🔍 Being looked at 4, 🧪 Needs testing 39, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -317,7 +317,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | No, i'm not a human | ✅ Works perfectly | 2.3.0 | Portable | DualSense |  |  | [#439](https://github.com/bornaradusin/PC5/discussions/439) by jkyoshy, 2026-11-04 |
 | No Mans Sky | 🧪 Needs testing | 2.3.4 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#509](https://github.com/bornaradusin/PC5/issues/509) by lulurigia, 2026-11-06 |
 | NoRestForTheWicked | ✅ Works perfectly | 2.4.6 |  |  |  |  | [#760](https://github.com/bornaradusin/PC5/issues/760) by tutu7452, 2026-11-22 |
-| Noreya | 🔧 Fix out, needs testing | 2.3.13 |  |  |  | ended unexpectedly | [#693](https://github.com/bornaradusin/PC5/issues/693) by cerci123, 2026-11-15 |
+| Noreya | 🧪 Needs testing | 2.3.13 |  |  |  | No reply: another copy or version may run. ended unexpectedly | [#693](https://github.com/bornaradusin/PC5/issues/693) by cerci123, 2026-11-15 |
 | Noreya.The.Gold.Project.v1.3.43 | ❌ Unresolved: doesn't run | 2.3.5 |  |  |  | ended unexpectedly | [#550](https://github.com/bornaradusin/PC5/issues/550) by volko04, 2026-11-07 |
 | Ogu and the Secret Forest | ✅ Works perfectly | 2.4.5 |  |  |  |  | [#676](https://github.com/bornaradusin/PC5/issues/676) by cerci123, 2026-11-14 |
 | Omikron - The Nomad Soul | ✅ Works perfectly | 2.2.5 |  |  |  | Replace the game's PATCH.dll with the one from omikron-proton-patch v0.1.0 (https://github.com/Usires/omikron-proton-patch/releases/tag/v0.1.0), keeping the old one as PATCH.dll.original. | [#375](https://github.com/bornaradusin/PC5/issues/375) by jg88-create, 2026-11-03 |
