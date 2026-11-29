@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 395, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 5, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 396, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 5, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -122,6 +122,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Darksiders III | ✅ Works perfectly | 2.2.5 |  | Xbox controller |  |  | [#372](https://github.com/bornaradusin/PC5/discussions/372) by majkpe, 2026-11-03 |
 | DARQ | ✅ Works perfectly | 2.3.11 | V1.3.2 | Keyboard & mouse | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Keyboard & mouse; Frame generation off; Memory Auto; CPU sharing off |  | [#654](https://github.com/bornaradusin/PC5/discussions/654) by youss17x, 2026-11-13 |
 | Data Center (2026) | 🧪 Needs testing | 2.3.13 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#679](https://github.com/bornaradusin/PC5/issues/679) by davi617, 2026-11-14 |
+| Daytona Usa 2 | ✅ Works perfectly | 2.4.5 | Wanszai Daytona2 github | Xbox controller | Everything perfect in max graphic setting, the control rumble is very strong XD |  | [#802](https://github.com/bornaradusin/PC5/discussions/802) by evilyashiro666-art, 2026-11-29 |
 | Deadpool | ✅ Works perfectly | 2.3.5 | Steam | Xbox controller | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#532](https://github.com/bornaradusin/PC5/discussions/532) by wherearethehamsters, 2026-11-06; also [#430](https://github.com/bornaradusin/PC5/discussions/430) ✅ Works perfectly |
 | Dead Space | 🟡 Playable with issues | 2.3.4 | GOG 1.0.0.222 | Xbox controller | The game plays perfectly fine, visually you may need to turn the brightness down as the default on the pc version can be set too high | THE GAME WILL CRASH WHEN SAVING to prevent this you will need to add saves for the game to overwrite follow this guide here, i tested this myself and it works https://steamcommunity.com/sharedfiles/filedetails/?id=825754418 | [#513](https://github.com/bornaradusin/PC5/discussions/513) by BelleFoxo, 2026-11-06 |
 | Dead Space 2 | ✅ Works perfectly | 2.3.6 |  |  |  |  | [#351](https://github.com/bornaradusin/PC5/issues/351) by hywei2026, 2026-11-03; also [#297](https://github.com/bornaradusin/PC5/discussions/297) 🟡 Playable with issues |
