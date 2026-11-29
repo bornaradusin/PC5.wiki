@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 388, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 1, 🔍 Being looked at 4, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 38.
+✅ Works perfectly 389, 🟡 Playable with issues 38, 🔧 Fix out, needs testing 1, 🔍 Being looked at 3, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 38.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -310,7 +310,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Neighbours Back From Hell | ✅ Works perfectly | 2.4.4 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off |  | [#730](https://github.com/bornaradusin/PC5/discussions/730) by S-Mohammad-A, 2026-11-20 |
 | Nex Machina | ✅ Works perfectly | 2.3.4 |  | Xbox controller |  | 120FPS! | [#519](https://github.com/bornaradusin/PC5/discussions/519) by majkpe, 2026-11-06 |
 | NFSMW | ❌ Unresolved: doesn't run | 2.3.13 |  |  |  | closed before showing anything | [#671](https://github.com/bornaradusin/PC5/issues/671) by hmedhamen31-bit, 2026-11-14 |
-| Nine Sols | 🔍 Being looked at | 2.4.7 |  |  |  | closed before showing anything | [#776](https://github.com/bornaradusin/PC5/issues/776) by aghamahan, 2026-11-24 |
+| Nine Sols | ✅ Works perfectly | 2.5.5 |  |  |  |  | [#776](https://github.com/bornaradusin/PC5/issues/776) by aghamahan, 2026-11-24 |
 | NinjaGaiden2 | ❌ Unresolved: doesn't run | 2.5.0 |  |  |  | The ng2recomp rebuild needs the Xbox 360's memory at fixed addresses that are taken on the PS5; it freezes after choosing the game file | [#784](https://github.com/bornaradusin/PC5/issues/784) by hywei2026, 2026-11-26 |
 | Nocturnal 2 | ✅ Works perfectly | 2.3.10 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#637](https://github.com/bornaradusin/PC5/discussions/637) by cerci123, 2026-11-11 |
 | No, i'm not a human | ✅ Works perfectly | 2.3.0 | Portable | DualSense |  |  | [#439](https://github.com/bornaradusin/PC5/discussions/439) by jkyoshy, 2026-11-04 |
