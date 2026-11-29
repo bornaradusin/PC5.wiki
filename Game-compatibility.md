@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 393, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 4, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 393, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 5, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -521,6 +521,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | World of Tanks EU | 🟡 Playable with issues | 2.2.0 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#221](https://github.com/bornaradusin/PC5/issues/221) by gamingpc614-cpu, 2026-10-31 |
 | Wrap House Simulator | ✅ Works perfectly | 1.4.9 |  | DualSense |  | Wrap House Simulator fonctionne parfaitement sur PS5 jailbreakée ! 🎮 Le jeu se lance sans problème, tourne de manière fluide et fonctionne comme prévu. Aucun bug, aucun crash ni ralentissement constaté. Une expérience de jeu impeccable sur PS5 ! | [#158](https://github.com/bornaradusin/PC5/discussions/158) by manoesabourin488-ui, 2026-10-29 |
 | Wreckfest 2 | ✅ Works perfectly |  | Crack-V2025.07.01 | DualSense | Runs flawlessly with sharp, Full HD graphics, even on low system settings. |  | [#382](https://github.com/bornaradusin/PC5/discussions/382) by rifat1616rk-create, 2026-11-03 |
+| XCOM - Chimera Squad | 🔍 Being looked at | 2.5.6 |  |  |  | nothing went wrong that PC5 could see | [#799](https://github.com/bornaradusin/PC5/issues/799) by volko04, 2026-11-29 |
 | Yaiba Ninja Gaiden Z | ✅ Works perfectly | 2.4.5 | steam | Xbox controller | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Extract and copy launch.txt into: Binaries\Win32 right beside NRZGame.exe. With that in place, the game boots straight into gameplay at 60 FPS on PC5. [Yaiba-Ninja-Gaiden-Z-PC5-Fix.zip](https://github.com/user-attachments/files/35175415/Yaiba-Ninja-Gaiden-Z-PC5-Fix.zip) thanks @youss17x | [#736](https://github.com/bornaradusin/PC5/discussions/736) by volko04, 2026-11-20; issue [#484](https://github.com/bornaradusin/PC5/issues/484) doesn't run |
 | Years of the Kingdom Recomp | 🧪 Needs testing | 2.3.5 |  |  |  | No reply: another copy or version may run. Closes before showing anything | [#520](https://github.com/bornaradusin/PC5/issues/520) by Theuniquejimmy, 2026-11-06 |
 | Yestersol | ✅ Works perfectly | 2.5.0 |  |  |  |  | [#684](https://github.com/bornaradusin/PC5/issues/684) by cerci123, 2026-11-14 |
