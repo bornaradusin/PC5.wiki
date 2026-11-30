@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 401, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 9, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 402, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 9, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -505,6 +505,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Trakonius | ✅ Works perfectly | 2.4.2 | 1 | DualSense |  |  | [#707](https://github.com/bornaradusin/PC5/discussions/707) by play2free, 2026-11-17 |
 | Trinity Fusion | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#33](https://github.com/bornaradusin/PC5/discussions/33) by Theuniquejimmy, 2026-10-25 |
 | Tunic | ✅ Works perfectly | 2.3.1 |  | Xbox controller |  | 120 fps | [#469](https://github.com/bornaradusin/PC5/discussions/469) by majkpe, 2026-11-05 |
+| Turbo Kid | ✅ Works perfectly | 2.6.1 |  | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off |  | [#814](https://github.com/bornaradusin/PC5/discussions/814) by predadortube-web, 2026-11-30 |
 | Twilight monk | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#423](https://github.com/bornaradusin/PC5/discussions/423) by cerci123, 2026-11-04 |
 | Under the Island | ✅ Works perfectly | 1.8.5 |  | DualSense |  |  | [#107](https://github.com/bornaradusin/PC5/discussions/107) by Theuniquejimmy, 2026-10-27 |
 | Unicycle.Together.v1.2.1.0 | 🧪 Needs testing | 2.2.5 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#385](https://github.com/bornaradusin/PC5/issues/385) by joker-zone, 2026-11-03 |
