@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 398, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 7, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 399, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 7, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21,6 +21,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Alien: Isolation | ✅ Works perfectly | 2.3.5 | Steam Version | Xbox controller | Works great at 4K, max settings, with PlayStation controller mod Video settings used (in-game): Fullscreen Resolution: 3840x2160 Screen Size: Fullscreen Deep Color: On Vertical Sync: On Level of Detail: Nightmare Shadow Map Resolution: 16K Shadow Mapping: Maximum Field of View: 47 Controller: The game shows Xbox-style button prompts by default. I used the PlayStation controller mod so the on-screen prompts match the DualSense (✕ ○ □ △, L3/R3, etc.): https://www.nexusmods.com/alienisolation/mods/40 Notes: Everything is set to the highest options available in the menu. The controls screen (attached) shows the PlayStation button layout working correctly with the mod. 60fps stables no issues |  | [#581](https://github.com/bornaradusin/PC5/discussions/581) by andrespardotapia, 2026-11-08 |
 | Aliens vs Predator | ✅ Works perfectly | 2.2.8 |  |  |  |  | [#426](https://github.com/bornaradusin/PC5/issues/426) by yaredcf, 2026-11-04; issue [#642](https://github.com/bornaradusin/PC5/issues/642) needs testing |
 | Alone in the Dark: The New Nightmare | ✅ Works perfectly | 2.3.0 |  |  |  |  | [#239](https://github.com/bornaradusin/PC5/issues/239) by ReganW0lf, 2026-11-01 |
+| Amenti | ✅ Works perfectly | 2.6.1 |  | Keyboard & mouse | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Keyboard & mouse; Frame generation off; Memory Auto; CPU sharing off |  | [#808](https://github.com/bornaradusin/PC5/discussions/808) by cerci123, 2026-11-30 |
 | American Truck Simulator | ✅ Works perfectly | 2.3.5 | ElAmigos, Update1.61.3.1 | Xbox controller | Resolution>1440p Graphicsmem.>2gb StutterFIX>ON | 45~60 FPS at 1440p, with all settings on "High" =D | [#560](https://github.com/bornaradusin/PC5/discussions/560) by nyksca, 2026-11-07 |
 | ANOMALITH | 🧪 Needs testing | 2.4.6 |  |  |  | No reply: another copy or version may run. Stops with an error | [#755](https://github.com/bornaradusin/PC5/issues/755) by videoman190, 2026-11-22 |
 | Apartement Story | ✅ Works perfectly | 2.2.7 | TENOKE | Xbox controller |  | Everything works | [#431](https://github.com/bornaradusin/PC5/discussions/431) by Kusanagit, 2026-11-04 |
