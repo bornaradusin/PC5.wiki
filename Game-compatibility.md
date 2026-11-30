@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 399, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 7, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 399, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 8, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -277,6 +277,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Log Riders | ✅ Works perfectly | 2.0.7 | GOG v1.071 | DualSense | It doesn't detect the Xbox controller mode properly, set it to DualSense. | It runs at 60 fps at any resolution you set. | [#225](https://github.com/bornaradusin/PC5/discussions/225) by JKeyRandom, 2026-10-31 |
 | Loopmancer.Build.10220521 | ✅ Works perfectly | 2.3.6 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | seems fine <img width="3840" height="2160" alt="PC5_20261108193641" src="https://github.com/user-attachments/assets/ee6ebd46-9c23-42c4-870f-5da8aad03025" /> <img width="3840" height="2160" alt="PC5_20261108193646" src="https://github.com/user-attachments/assets/2623a8ab-a583-4103-986f-f6a4d22a61f2" /> <img width="3840" height="2160" alt="PC5_20261108193655" src="https://github.com/user-attachments/assets/cc28eb24-86ad-499e-9f30-27882113effb" /> | [#576](https://github.com/bornaradusin/PC5/discussions/576) by volko04, 2026-11-08 |
 | Lost Eidolons Veil of the Witch | ✅ Works perfectly | 1.6.2 |  | DualSense | added a launch.txt file that contained "-pcplatform steam". |  | [#66](https://github.com/bornaradusin/PC5/discussions/66) by Theuniquejimmy, 2026-10-26 |
+| Lost in Vivo | 🔍 Being looked at | 2.6.1 |  |  |  | nothing went wrong that PC5 could see | [#809](https://github.com/bornaradusin/PC5/issues/809) by cerci123, 2026-11-30 |
 | Lucius | ✅ Works perfectly | 2.2.2 | GOG | Xbox controller | Modo gráfico - Compatibilidade ( lento) Resol: 1080p Mem: 4gb Memória gráfica: Max |  | [#346](https://github.com/bornaradusin/PC5/discussions/346) by WolfgarDrastic, 2026-11-03 |
 | Lunacid | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#420](https://github.com/bornaradusin/PC5/discussions/420) by cerci123, 2026-11-04 |
 | Luto | ✅ Works perfectly | 2.3.6 | Steam | Xbox controller |  | Works great with Medium details in 1080p. Framerate isn’t constantly hitting 60 but it’s absolutely playable. | [#584](https://github.com/bornaradusin/PC5/discussions/584) by dermarder, 2026-11-08 |
