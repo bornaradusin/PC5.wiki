@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 399, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 8, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 400, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 8, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -279,6 +279,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Lost Eidolons Veil of the Witch | ✅ Works perfectly | 1.6.2 |  | DualSense | added a launch.txt file that contained "-pcplatform steam". |  | [#66](https://github.com/bornaradusin/PC5/discussions/66) by Theuniquejimmy, 2026-10-26 |
 | Lost in Vivo | 🔍 Being looked at | 2.6.1 |  |  |  | nothing went wrong that PC5 could see | [#809](https://github.com/bornaradusin/PC5/issues/809) by cerci123, 2026-11-30 |
 | Lucius | ✅ Works perfectly | 2.2.2 | GOG | Xbox controller | Modo gráfico - Compatibilidade ( lento) Resol: 1080p Mem: 4gb Memória gráfica: Max |  | [#346](https://github.com/bornaradusin/PC5/discussions/346) by WolfgarDrastic, 2026-11-03 |
+| Luna Abyss | ✅ Works perfectly | 2.6.1 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#810](https://github.com/bornaradusin/PC5/discussions/810) by cerci123, 2026-11-30 |
 | Lunacid | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#420](https://github.com/bornaradusin/PC5/discussions/420) by cerci123, 2026-11-04 |
 | Luto | ✅ Works perfectly | 2.3.6 | Steam | Xbox controller |  | Works great with Medium details in 1080p. Framerate isn’t constantly hitting 60 but it’s absolutely playable. | [#584](https://github.com/bornaradusin/PC5/discussions/584) by dermarder, 2026-11-08 |
 | Mad Max | ✅ Works perfectly | 2.4.6 | GOG | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Works 4k almost 120 fps locked, max settings | [#764](https://github.com/bornaradusin/PC5/discussions/764) by b0xeR4et0-ui, 2026-11-22 |
