@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 396, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 7, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 397, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 6, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -54,7 +54,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | The Binding of Isaac: Rebirth | ❌ Unresolved: doesn't run | 1.6.2 |  |  |  | This copy's OnlineFix.dll runs code from memory the PS5 doesn't let a program make runnable. | [#43](https://github.com/bornaradusin/PC5/issues/43) by Theuniquejimmy, 2026-10-25 |
 | BioGun.v1.7.0.0 | ❌ Unresolved: doesn't run | 2.3.13 |  |  |  | nothing went wrong that PC5 could see | [#690](https://github.com/bornaradusin/PC5/issues/690) by cerci123, 2026-11-15 |
 | The Black Heart (Mugen) | ✅ Works perfectly | 2.2.2 |  | Xbox controller | Standart |  | [#349](https://github.com/bornaradusin/PC5/discussions/349) by WolfgarDrastic, 2026-11-03 |
-| Blackwood | 🔍 Being looked at |  |  |  |  | Stops with an error | [#742](https://github.com/bornaradusin/PC5/issues/742) by Bellzers96, 2026-11-21 |
+| Blackwood | ✅ Works perfectly | 2.6.0 |  |  |  |  | [#742](https://github.com/bornaradusin/PC5/issues/742) by Bellzers96, 2026-11-21 |
 | Blood II | 🟡 Playable with issues | 2.3.4 |  | Keyboard & mouse | Launch it on standar setting, in game go to options, choose control and reassign the key buttons for the action .( i try to launch it on high resolutions ( 1900x1020 etc and crash.... i dont try ingame) |  | [#537](https://github.com/bornaradusin/PC5/discussions/537) by evilyashiro666-art, 2026-11-07 |
 | Blood: Flesh Supply | ✅ Works perfectly | 2.2.2 | GOG | Xbox controller |  |  | [#528](https://github.com/bornaradusin/PC5/discussions/528) by WolfgarDrastic, 2026-11-06 |
 | Bloodstained: Ritual of the Night | ✅ Works perfectly | 2.0.3 |  | Xbox controller |  |  | [#198](https://github.com/bornaradusin/PC5/discussions/198) by amazps123-cpu, 2026-10-31 |
