@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 396, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 6, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 396, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 7, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -343,6 +343,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Painkiller Black Edition | ✅ Works perfectly | 2.3.4 | PainKiller, elamigo google its your fri… | Keyboard & mouse | On PC5 choose the control to "keyboard and mouse" , the game will run windowed low resolution, change it in Options--->Video |  | [#653](https://github.com/bornaradusin/PC5/discussions/653) by evilyashiro666-art, 2026-11-13 |
 | Papers, Please | ✅ Works perfectly | 2.2.2 |  | Keyboard & mouse |  |  | [#348](https://github.com/bornaradusin/PC5/discussions/348) by WolfgarDrastic, 2026-11-03 |
 | Phantom Blade Zero | ✅ Works perfectly | 2.4.7 |  |  |  |  | [#770](https://github.com/bornaradusin/PC5/issues/770) by cerci123, 2026-11-23; also [#775](https://github.com/bornaradusin/PC5/discussions/775) 🟡 Playable with issues; issue [#539](https://github.com/bornaradusin/PC5/issues/539) doesn't run; issue [#395](https://github.com/bornaradusin/PC5/issues/395) doesn't run |
+| Phantom Blade Zero 运行的时候提示出错 | 🔍 Being looked at | 2.47 |  |  |  | Stops with an error | [#804](https://github.com/bornaradusin/PC5/issues/804) by gzrainfeng, 2026-11-30 |
 | Pimbolas | ✅ Works perfectly | 2.4.2 |  | DualSense |  | works fine | [#720](https://github.com/bornaradusin/PC5/discussions/720) by xDoughx, 2026-11-19 |
 | PinballFX | ✅ Works perfectly | 2.0.5 |  |  |  |  | [#186](https://github.com/bornaradusin/PC5/issues/186) by PsiFactors, 2026-10-30 |
 | Pixel Cup Soccer - Ultimate Edition | ✅ Works perfectly | 1.8.5 | Steam | Xbox controller |  |  | [#112](https://github.com/bornaradusin/PC5/discussions/112) by JKeyRandom, 2026-10-27 |
