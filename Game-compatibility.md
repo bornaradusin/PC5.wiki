@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 404, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 0, 🔍 Being looked at 7, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 404, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 0, 🔍 Being looked at 9, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -229,6 +229,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Hades | ✅ Works perfectly | 2.2 | latest pirated from steam | Xbox controller | had to get some launch arguments for the mod to work together, but for the game itself i think you only need to get around the steam initialization maybe | Seemed to work perfectly even with mods. | [#340](https://github.com/bornaradusin/PC5/discussions/340) by xDoughx, 2026-11-03 |
 | Hail to the rainbow | ✅ Works perfectly | 2.5.8 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#798](https://github.com/bornaradusin/PC5/discussions/798) by cerci123, 2026-11-29 |
 | Halo: Combat Evolved | ✅ Works perfectly | 1.8.7 | GOG with Patch 1.10 | DualSense | Required importing the original Windows product-key registry values (PID and DigitalProductID) into Wine's system.reg to pass the product-key check. | Max settings, 60fps native, Everything works perfect. | [#122](https://github.com/bornaradusin/PC5/discussions/122) by ReganW0lf, 2026-10-28 |
+| Halo Spartan Assault | 🔍 Being looked at | 2.6.1 |  |  |  | nothing went wrong that PC5 could see | [#826](https://github.com/bornaradusin/PC5/issues/826) by volko04, 2026-12-02 |
 | Halo The Master Chief Collection | ❌ Unresolved: doesn't run | 2.4.2 |  |  |  | Its menus are a built-in web browser (Chromium, UnrealCEFSubProcess.exe), which is a second program: the console can't start one. | [#723](https://github.com/bornaradusin/PC5/issues/723) by hnk9dnjgvt-web, 2026-11-19 |
 | Hardland | 🟡 Playable with issues | 2.2.6 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#398](https://github.com/bornaradusin/PC5/issues/398) by xk4n5kdjrm-design, 2026-11-03 |
 | Hatred | ✅ Works perfectly | 2.2.2 |  | Xbox controller | Standart config |  | [#347](https://github.com/bornaradusin/PC5/discussions/347) by WolfgarDrastic, 2026-11-03 |
@@ -262,6 +263,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | kill it with fire 2 | ✅ Works perfectly | 2.3.10 | 1.00 | Xbox controller |  |  | [#648](https://github.com/bornaradusin/PC5/discussions/648) by mamdreza, 2026-11-12 |
 | Kingdoms of Amalur Re-Reckoning | ✅ Works perfectly | 2.3.1 |  | Xbox controller | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation on; Memory Auto; CPU sharing off | Perfeito | [#465](https://github.com/bornaradusin/PC5/discussions/465) by Darckbreaker, 2026-11-05 |
 | Kingdoms of the Dump | ✅ Works perfectly | 2.3.5 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#545](https://github.com/bornaradusin/PC5/discussions/545) by cerci123, 2026-11-07 |
+| Kingdoms.of.the.Dump.v1.1.8 | 🔍 Being looked at | 2.6.1 |  |  |  | closed before showing anything | [#825](https://github.com/bornaradusin/PC5/issues/825) by jei987, 2026-12-02 |
 | Kristala Cursed Realm | 🔍 Being looked at | 2.6.1 |  |  |  | nothing went wrong that PC5 could see | [#807](https://github.com/bornaradusin/PC5/issues/807) by cerci123, 2026-11-30 |
 | LamplightersLeague | ✅ Works perfectly | 2.4.2 | Steam | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Fps not stable around 20~60 | [#712](https://github.com/bornaradusin/PC5/discussions/712) by volko04, 2026-11-17 |
 | The Last Caretaker | ✅ Works perfectly |  | crack-2026.06.28 | Xbox controller |  |  | [#450](https://github.com/bornaradusin/PC5/discussions/450) by rifat1616rk-create, 2026-11-04; also [#367](https://github.com/bornaradusin/PC5/discussions/367) ✅ Works perfectly |
