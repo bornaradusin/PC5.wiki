@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 402, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 0, 🔍 Being looked at 8, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 402, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 0, 🔍 Being looked at 8, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -397,6 +397,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | RetroSpace | ✅ Works perfectly | 2.3.6 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#577](https://github.com/bornaradusin/PC5/discussions/577) by cerci123, 2026-11-08 |
 | Returnal | ✅ Works perfectly | 2.3.10 | steam | Xbox controller | game runs fine (60 fps), but dont try use epic graphics settings - game will crush. |  | [#694](https://github.com/bornaradusin/PC5/discussions/694) by majkpe, 2026-11-15 |
 | Riddick EFBB | 🧪 Needs testing | 1.8.0 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#91](https://github.com/bornaradusin/PC5/issues/91) by stevewilson159, 2026-10-26 |
+| Risen 3: Titan Lords Enhanced Edition | 🟡 Playable with issues | 2.6.1 | Steam/3.03 | Keyboard & mouse | Standard settings but locked at 30fps | Plays well for most part with stable FPS I think. Intro logos and main menu background movie doesn't play. Sound is ok, saves are ok. Biggest issue: trees glitch a bit, they bend and warp horizontally for a split second, happens several times but seems to become less severe the longer you stay in a given area. | [#821](https://github.com/bornaradusin/PC5/discussions/821) by TonyCliffton, 2026-12-02 |
 | Risk of Rain 2 | ✅ Works perfectly | 1.4.0 |  | DualSense |  | Seems to work perfectly. I tried the splitscreen mod and it worked with two controllers as well | [#245](https://github.com/bornaradusin/PC5/discussions/245) by xDoughx, 2026-11-01 |
 | Rivage | ✅ Works perfectly | 2.3.5 | v1.3.5 | Xbox controller | Do not set the graphics settings higher than “high” |  | [#626](https://github.com/bornaradusin/PC5/discussions/626) by Kusanagit, 2026-11-11 |
 | riverfront rumble | 🧪 Needs testing |  |  |  |  | No reply: another copy or version may run. Closes before showing anything | [#786](https://github.com/bornaradusin/PC5/issues/786) by crj858585-coder, 2026-11-27 |
