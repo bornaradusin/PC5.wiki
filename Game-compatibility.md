@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 402, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 1, 🔍 Being looked at 10, 🧪 Needs testing 38, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 402, 🟡 Playable with issues 39, 🔧 Fix out, needs testing 0, 🔍 Being looked at 8, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Blossom.Tales.The.Sleeping.King | ✅ Works perfectly | 2.4.7 |  |  |  |  | [#635](https://github.com/bornaradusin/PC5/issues/635) by cerci123, 2026-11-11 |
 | Blur | ✅ Works perfectly | 2.2.4 |  |  |  |  | [#343](https://github.com/bornaradusin/PC5/issues/343) by AC-Lover, 2026-11-03; also [#22](https://github.com/bornaradusin/PC5/discussions/22) ✅ Works perfectly; also [#244](https://github.com/bornaradusin/PC5/discussions/244) ✅ Works perfectly; also [#353](https://github.com/bornaradusin/PC5/discussions/353) 🟡 Playable with issues |
 | Bodycam | ✅ Works perfectly |  | Steam | DualSense |  |  | [#157](https://github.com/bornaradusin/PC5/discussions/157) by angelsanchez21872-afk, 2026-10-29 |
-| Bodycam.25505592[by etiska] | 🔍 Being looked at | 2.4.7 |  |  |  | closed before showing anything | [#793](https://github.com/bornaradusin/PC5/issues/793) by Vladi2700, 2026-11-29 |
+| Bodycam.25505592[by etiska] | 🧪 Needs testing | 2.4.7 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#793](https://github.com/bornaradusin/PC5/issues/793) by Vladi2700, 2026-11-29 |
 | Bopl Battle | ✅ Works perfectly | 2.4.2 |  | DualSense |  |  | [#718](https://github.com/bornaradusin/PC5/discussions/718) by xDoughx, 2026-11-19 |
 | Breath of Fire IV | ✅ Works perfectly | 1.6.6 |  | None |  |  | [#75](https://github.com/bornaradusin/PC5/discussions/75) by Theuniquejimmy, 2026-10-26 |
 | Brian Lara International Cricket 2007 | ✅ Works perfectly | 2.5.0 |  |  |  | The game starts HardwareSetup.exe as a second program, which the console can't start. | [#96](https://github.com/bornaradusin/PC5/issues/96) by jass4l, 2026-10-27 |
@@ -330,7 +330,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | No, i'm not a human | ✅ Works perfectly | 2.3.0 | Portable | DualSense |  |  | [#439](https://github.com/bornaradusin/PC5/discussions/439) by jkyoshy, 2026-11-04 |
 | No Mans Sky | 🧪 Needs testing | 2.3.4 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#509](https://github.com/bornaradusin/PC5/issues/509) by lulurigia, 2026-11-06 |
 | NoRestForTheWicked | ✅ Works perfectly | 2.4.6 |  |  |  |  | [#760](https://github.com/bornaradusin/PC5/issues/760) by tutu7452, 2026-11-22 |
-| Noreya | 🔧 Fix out, needs testing | 2.3.13 |  |  |  | ended unexpectedly | [#693](https://github.com/bornaradusin/PC5/issues/693) by cerci123, 2026-11-15 |
+| Noreya | 🧪 Needs testing | 2.3.13 |  |  |  | No reply: another copy or version may run. ended unexpectedly | [#693](https://github.com/bornaradusin/PC5/issues/693) by cerci123, 2026-11-15 |
 | Noreya.The.Gold.Project.v1.3.43 | ❌ Unresolved: doesn't run | 2.3.5 |  |  |  | ended unexpectedly | [#550](https://github.com/bornaradusin/PC5/issues/550) by volko04, 2026-11-07 |
 | Ogu and the Secret Forest | ✅ Works perfectly | 2.4.5 |  |  |  |  | [#676](https://github.com/bornaradusin/PC5/issues/676) by cerci123, 2026-11-14 |
 | Oirbo.Build.18884947 | ✅ Works perfectly | 2.6.1 |  | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off |  | [#813](https://github.com/bornaradusin/PC5/discussions/813) by predadortube-web, 2026-11-30 |
@@ -399,7 +399,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Riddick EFBB | 🧪 Needs testing | 1.8.0 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#91](https://github.com/bornaradusin/PC5/issues/91) by stevewilson159, 2026-10-26 |
 | Risk of Rain 2 | ✅ Works perfectly | 1.4.0 |  | DualSense |  | Seems to work perfectly. I tried the splitscreen mod and it worked with two controllers as well | [#245](https://github.com/bornaradusin/PC5/discussions/245) by xDoughx, 2026-11-01 |
 | Rivage | ✅ Works perfectly | 2.3.5 | v1.3.5 | Xbox controller | Do not set the graphics settings higher than “high” |  | [#626](https://github.com/bornaradusin/PC5/discussions/626) by Kusanagit, 2026-11-11 |
-| riverfront rumble | 🔍 Being looked at |  |  |  |  | Closes before showing anything | [#786](https://github.com/bornaradusin/PC5/issues/786) by crj858585-coder, 2026-11-27 |
+| riverfront rumble | 🧪 Needs testing |  |  |  |  | No reply: another copy or version may run. Closes before showing anything | [#786](https://github.com/bornaradusin/PC5/issues/786) by crj858585-coder, 2026-11-27 |
 | Riverfront Rumble-win32-x64 | ✅ Works perfectly | 2.4.8 |  |  |  |  | [#782](https://github.com/bornaradusin/PC5/issues/782) by crj858585-coder, 2026-11-25; issue [#754](https://github.com/bornaradusin/PC5/issues/754) fixed; issue [#750](https://github.com/bornaradusin/PC5/issues/750) needs testing |
 | robocop rogue city unfinished business | 🟡 Playable with issues | 2.2.5 | steam,1.0.3.0 | DualSense |  | it works fine with same farme drops but not that often but it crash every time at end of the chapter/mission | [#409](https://github.com/bornaradusin/PC5/discussions/409) by mustafa-32, 2026-11-04 |
 | Rogue.Eclipse.Build.24869209 | 🟡 Playable with issues | 2.3.4 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | seems fine | [#481](https://github.com/bornaradusin/PC5/discussions/481) by volko04, 2026-11-05 |
