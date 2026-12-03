@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 414, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 0, 🔍 Being looked at 10, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 415, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 0, 🔍 Being looked at 10, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | 2XKO 1.3.3c | 🔍 Being looked at | 2.4.7 |  |  |  | Nothing went wrong that PC5 could see. It ran for 15 s, pictures shown 1 (Vulkan 0), last 338x199, sound blocks 0 (0 audible). Wine errors: | [#803](https://github.com/bornaradusin/PC5/issues/803) by Jagerwolfenr, 2026-11-29 |
 | Ace Combat Assault Horizon Enhanced Edition | ✅ Works perfectly | 2.0.7 |  | DualSense |  |  | [#217](https://github.com/bornaradusin/PC5/discussions/217) by swizzbeatz, 2026-10-31 |
 | The Adventures of Elliot The Millennium Tales | ❌ Unresolved: doesn't run | 2.3.5 |  |  |  | nothing went wrong that PC5 could see | [#518](https://github.com/bornaradusin/PC5/issues/518) by cerci123, 2026-11-06 |
+| Aeterna Lucis | ✅ Works perfectly | 2.6.1 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#840](https://github.com/bornaradusin/PC5/discussions/840) by cerci123, 2026-12-03 |
 | Agent 64 | ✅ Works perfectly | 2.3.7 | Steam v1020 | Xbox controller |  |  | [#598](https://github.com/bornaradusin/PC5/discussions/598) by jei987, 2026-11-09 |
 | Age of Barbarians Chronicles | ✅ Works perfectly | 2.2.2 | GOG | Xbox controller |  |  | [#332](https://github.com/bornaradusin/PC5/discussions/332) by JKeyRandom, 2026-11-02 |
 | Age of Empires HD Edition | 🟡 Playable with issues | 2.3.2 |  | Keyboard & mouse |  | Game works fine, mouse works too, but keyboard is not recognized. | [#468](https://github.com/bornaradusin/PC5/discussions/468) by matusewicz, 2026-11-05 |
