@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 415, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 0, 🔍 Being looked at 10, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 416, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 0, 🔍 Being looked at 9, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -165,7 +165,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | EA College Football 27 | ❌ Unresolved: doesn't run | 2.2.0 |  |  |  | Closes before showing anything | [#322](https://github.com/bornaradusin/PC5/issues/322) by ejmunoz3, 2026-11-02 |
 | Eastward | ✅ Works perfectly | 2.3.5 | steam | Xbox controller | 64-bit, draws with DirectX 10; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | runs well <img width="3840" height="2160" alt="PC5_20261106214315" src="https://github.com/user-attachments/assets/9dc017e1-8b29-46b3-99cf-3ec116ac1f25" /> <img width="3840" height="2160" alt="PC5_20261106214317" src="https://github.com/user-attachments/assets/b727b793-5ea2-4299-a123-e09cf463cdee" /> | [#555](https://github.com/bornaradusin/PC5/discussions/555) by volko04, 2026-11-07 |
 | Echoes of the living | ✅ Works perfectly | 2.3.7 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#607](https://github.com/bornaradusin/PC5/discussions/607) by cerci123, 2026-11-09 |
-| Edge of Memories | 🔍 Being looked at | 2.6.1 |  |  |  | nothing went wrong that PC5 could see | [#833](https://github.com/bornaradusin/PC5/issues/833) by cerci123, 2026-12-03 |
+| Edge of Memories | ✅ Works perfectly | 2.6.1 |  |  |  |  | [#833](https://github.com/bornaradusin/PC5/issues/833) by cerci123, 2026-12-03 |
 | eFootball PES 2021 Season Update | 🛡️ Anti-cheat: can't run | 2.1.1 |  |  |  | It runs anti-cheat, which needs Windows' own kernel and can't run on the PS5, whichever copy. | [#268](https://github.com/bornaradusin/PC5/issues/268) by nicolasmardonest-ops, 2026-11-01 |
 | Elden Ring | ✅ Works perfectly | 2.3.11 | Fitgirl | Xbox controller | Game runs perfectly with stunning graphics, just keep it below 4k because it won't pass the first cutscene. I am playing the game from external hard drive and it runs smoothly, only issue is during character creation, you will need to switch to mouse and keyboard in order to name your character then switch back to xbox controller afterwards. |  | [#672](https://github.com/bornaradusin/PC5/discussions/672) by youmessaoudi007-hub, 2026-11-14; issue [#612](https://github.com/bornaradusin/PC5/issues/612) fixed |
 | Elden Ring Nightreign | ❌ Unresolved: doesn't run | 2.3.10 |  |  |  | closed before showing anything | [#631](https://github.com/bornaradusin/PC5/issues/631) by testing2233, 2026-11-11 |
