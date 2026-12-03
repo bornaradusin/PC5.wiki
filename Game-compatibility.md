@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 410, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 0, 🔍 Being looked at 10, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 411, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 0, 🔍 Being looked at 10, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -169,6 +169,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Elden Ring | ✅ Works perfectly | 2.3.11 | Fitgirl | Xbox controller | Game runs perfectly with stunning graphics, just keep it below 4k because it won't pass the first cutscene. I am playing the game from external hard drive and it runs smoothly, only issue is during character creation, you will need to switch to mouse and keyboard in order to name your character then switch back to xbox controller afterwards. |  | [#672](https://github.com/bornaradusin/PC5/discussions/672) by youmessaoudi007-hub, 2026-11-14; issue [#612](https://github.com/bornaradusin/PC5/issues/612) fixed |
 | Elden Ring Nightreign | ❌ Unresolved: doesn't run | 2.3.10 |  |  |  | closed before showing anything | [#631](https://github.com/bornaradusin/PC5/issues/631) by testing2233, 2026-11-11 |
 | Elementallis | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#25](https://github.com/bornaradusin/PC5/discussions/25) by Theuniquejimmy, 2026-10-25 |
+| Emery hearts | ✅ Works perfectly | 2.6.1 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#834](https://github.com/bornaradusin/PC5/discussions/834) by cerci123, 2026-12-03 |
 | End of Abyss | ✅ Works perfectly | 2.1.1 | v1.0.1.8 | DualSense |  | 1080p-epic-60 fps https://imgup.uk/v/DkwHCpxP https://www.youtube.com/watch?v=JcdAaA4j5Wc | [#281](https://github.com/bornaradusin/PC5/discussions/281) by volko04, 2026-11-01 |
 | EnGarde | ✅ Works perfectly | 2.3.6 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Another Steamstub error. install on PLAYDEN first then copied again to PC5 | [#582](https://github.com/bornaradusin/PC5/discussions/582) by volko04, 2026-11-08 |
 | Enlisted | 🛡️ Anti-cheat: can't run | 2.0.8 |  |  |  | It runs anti-cheat, which needs Windows' own kernel and can't run on the PS5, whichever copy. | [#234](https://github.com/bornaradusin/PC5/issues/234) by sahedmawlod479-glitch, 2026-11-01 |
