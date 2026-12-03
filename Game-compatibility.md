@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 411, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 0, 🔍 Being looked at 10, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 412, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 0, 🔍 Being looked at 10, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -512,6 +512,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Tom Clancy's Splinter Cell: Conviction | ✅ Works perfectly | 2.0.3 |  | Xbox controller | Select Yes on the "256 MB of video memory is required" warning. | Confirmed playable in issue #140. Works from PC5 2.0.3: the game no longer freezes after its intro. https://github.com/bornaradusin/PC5/issues/140 | [#206](https://github.com/bornaradusin/PC5/discussions/206) by youss17x, 2026-10-31; issue [#140](https://github.com/bornaradusin/PC5/issues/140) fixed |
 | Tormentum II | ✅ Works perfectly | 1.9.0 |  | Keyboard & mouse |  |  | [#137](https://github.com/bornaradusin/PC5/discussions/137) by joseandantas-boop, 2026-10-28 |
 | Touhou 12.3 - Hisoutensoku | ✅ Works perfectly | 1.7.0 |  |  | Program: th123.exe. △ › Controller: Xbox controller. | 60 fps. | [#153](https://github.com/bornaradusin/PC5/issues/153) by mikunoises1, 2026-10-28 |
+| Toziuha Night Order of the Alchemists | ✅ Works perfectly | 2.6.1 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#836](https://github.com/bornaradusin/PC5/discussions/836) by cerci123, 2026-12-03 |
 | TP Perfect Cherry Blossom | ✅ Works perfectly | 2.3.4 | Archive.org | DualSense | Default Settings | Works Perfect | [#698](https://github.com/bornaradusin/PC5/discussions/698) by evilyashiro666-art, 2026-11-16 |
 | Trakonius | ✅ Works perfectly | 2.4.2 | 1 | DualSense |  |  | [#707](https://github.com/bornaradusin/PC5/discussions/707) by play2free, 2026-11-17 |
 | Trinity Fusion | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#33](https://github.com/bornaradusin/PC5/discussions/33) by Theuniquejimmy, 2026-10-25 |
