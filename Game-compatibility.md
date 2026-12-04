@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 420, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 0, 🔍 Being looked at 12, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 421, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 0, 🔍 Being looked at 12, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -489,6 +489,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | State Of Decay 2 | 🏪 Copy needs its store's app | 2.0.5 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#210](https://github.com/bornaradusin/PC5/issues/210) by Matatu111, 2026-10-31 |
 | Stellar Blade | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | closed before showing anything | [#229](https://github.com/bornaradusin/PC5/issues/229) by scscsc6660-eng, 2026-11-01; issue [#65](https://github.com/bornaradusin/PC5/issues/65) doesn't run; issue [#61](https://github.com/bornaradusin/PC5/issues/61) doesn't run |
 | StepMania | ✅ Works perfectly | 2.0.2 | 5.0.12 | Xbox controller |  | Use a keyboard for controller mapping. | [#183](https://github.com/bornaradusin/PC5/discussions/183) by ApoQCL, 2026-10-30 |
+| Stonemachia | ✅ Works perfectly | 2.6.2 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#856](https://github.com/bornaradusin/PC5/discussions/856) by cerci123, 2026-12-04 |
 | Streets of Rage 4 | ✅ Works perfectly | 2.3.4 |  |  |  |  | [#335](https://github.com/bornaradusin/PC5/issues/335) by majkpe, 2026-11-02 |
 | Streets of Rage Remake | 🟡 Playable with issues | 1.8.7 | Fanmade, 5.2 | DualSense | Needs widescreen mode to run at full speed. | Standard 4:3 aspect ratio runs at 40 fps locked for some reason which means the game runs at 67% speed. Widescreen fixes this issue. | [#117](https://github.com/bornaradusin/PC5/discussions/117) by stevewilson159, 2026-10-28 |
 | STRETCHER.MEN | 🟡 Playable with issues | 2.0.1 |  |  | A launch.txt beside the game's .exe with the line -dx11. | Runs with Direct3D 11; with Direct3D 12 it shows a broken picture. | [#131](https://github.com/bornaradusin/PC5/issues/131) by ZAK-SOLDIER, 2026-10-28 |
