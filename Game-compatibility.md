@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 419, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 0, 🔍 Being looked at 10, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 419, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 0, 🔍 Being looked at 11, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -541,6 +541,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Warhammer 40k Rogue Trader | ✅ Works perfectly | 2.2.4 | V 1.6.1.514 | DualSense | Steam emulation OFF this way the DLCS works. | Translation mods works as well. | [#356](https://github.com/bornaradusin/PC5/discussions/356) by Alecsg09, 2026-11-03 |
 | Warriors Orochi 3 Ultimate Definitive Edition | ✅ Works perfectly | 1.9.8 | 1.0.0.1 | Xbox controller |  |  | [#172](https://github.com/bornaradusin/PC5/discussions/172) by SuperLeiyan, 2026-10-30 |
 | Warriors Orochi 4 Ultimate Deluxe Edition | ✅ Works perfectly | 2.3.4 | 1.0.0.9 | Xbox controller |  |  | [#515](https://github.com/bornaradusin/PC5/discussions/515) by SuperLeiyan, 2026-11-06 |
+| Watch Dogs Complete Edition | 🔍 Being looked at | 2.6.1 |  |  |  | PC5 kept issue-2026-12-03_00-04_watch-dogs.zip for a four-second session and reported a write-access page fault before any game frames. Please see the original about.txt and session log in the attachment; the module/Ubisoft classification caveat is explained above. | [#849](https://github.com/bornaradusin/PC5/issues/849) by jass4l, 2026-12-04 |
 | Well Dweller | 🧪 Needs testing | 2.3.13 |  |  |  | No reply: another copy or version may run. stopped with an error | [#697](https://github.com/bornaradusin/PC5/issues/697) by MicaelSMello, 2026-11-16 |
 | Well Dweller on Steam | ✅ Works perfectly | 2.2.5 |  | Xbox controller |  |  | [#369](https://github.com/bornaradusin/PC5/discussions/369) by majkpe, 2026-11-03 |
 | Werewolf the inner beast | ❌ Unresolved: doesn't run | 2.4.6 |  |  |  | Built for DirectX 12 only (Unreal Engine 5.6); it needs more graphics memory than the console gives apps and runs out while the first level loads | [#765](https://github.com/bornaradusin/PC5/issues/765) by cerci123, 2026-11-22 |
