@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 420, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 0, 🔍 Being looked at 11, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 420, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 0, 🔍 Being looked at 11, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -204,6 +204,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Final Fight Ultimate LNS | ✅ Works perfectly | 2.2.5 | OpenBOR | Xbox controller |  | Had to manually use a keyboard to map the controller in game settings for it to be playable. Game runs great, hopefully next update can be fully playable with controller enabled. | [#390](https://github.com/bornaradusin/PC5/discussions/390) by randymarshda3rd, 2026-11-03 |
 | Final Vendetta | ✅ Works perfectly | 2.4.5 | Ovagames...seven seas | Xbox controller |  |  | [#800](https://github.com/bornaradusin/PC5/discussions/800) by evilyashiro666-art, 2026-11-29 |
 | Flashing Lights | ✅ Works perfectly | 2.2.4 |  |  |  |  | [#338](https://github.com/bornaradusin/PC5/issues/338) by JKeyRandom, 2026-11-02 |
+| Flat out 2 | 🟡 Playable with issues | 2.6.2 | Steam | Keyboard & mouse | Graphics mode: auto resolution: 1440p game memory: auto graphics memory: 2gb stutter fix: on | Although the game is playable, it does stutter and there are frame drops most of the time. | [#854](https://github.com/bornaradusin/PC5/discussions/854) by nisgavm-cmd, 2026-12-04 |
 | Fluffy Mod Manager | ✅ Works perfectly | 2.3.9 | FluffyQuack Mod Manager Website | Keyboard & mouse | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Keyboard & mouse; Frame generation off; Memory Auto; CPU sharing off | A Mod Manager created for many games, most notably the Resident Evil series. Before running the program, select "Keyboard and Mouse" in the settings. Don't worry you don't actually need a keyboard or mouse, but the DualSense controller often won't work if this option isn't selected. Quick tip: The confirmation button (equivalent to a left-click) is the [R2] button. | [#616](https://github.com/bornaradusin/PC5/discussions/616) by Galaxy-YZ, 2026-11-10 |
 | Forza Horizon 6 | ❌ Unresolved: doesn't run | 1.9.8 |  |  |  | Stops a second after Play: its copy protection makes its own system calls, which the PS5 ends at once (kernel log: SYSTEM_ILLEGAL_FUNCTION_CALL inside forzahorizon6.exe) | [#323](https://github.com/bornaradusin/PC5/issues/323) by geektechnophile, 2026-11-02 |
 | forza horzion 6 | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | Freezes, or has to be closed | [#233](https://github.com/bornaradusin/PC5/issues/233) by sahedmawlod479-glitch, 2026-11-01 |
