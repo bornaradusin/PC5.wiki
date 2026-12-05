@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 422, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 0, 🔍 Being looked at 12, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 423, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 0, 🔍 Being looked at 12, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -503,6 +503,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Super Mario Odyssey | ❌ Unresolved: doesn't run | 2.3.6 |  |  |  | nothing went wrong that PC5 could see | [#572](https://github.com/bornaradusin/PC5/issues/572) by cerci123, 2026-11-08 |
 | Supernatural | ✅ Works perfectly | 2.6.1 |  |  |  |  | [#811](https://github.com/bornaradusin/PC5/issues/811) by cerci123, 2026-11-30 |
 | Super Roboy | ✅ Works perfectly | 2.3.4 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#488](https://github.com/bornaradusin/PC5/discussions/488) by cerci123, 2026-11-05 |
+| Super street fighter iv arcade edition | ✅ Works perfectly | 2.4.5 | 1.0.0 Nesys | Xbox controller |  |  | [#859](https://github.com/bornaradusin/PC5/discussions/859) by evilyashiro666-art, 2026-12-05 |
 | Tainted Grail Conquest | ✅ Works perfectly | 2.2.5 |  | DualSense |  |  | [#401](https://github.com/bornaradusin/PC5/discussions/401) by Theuniquejimmy, 2026-11-03 |
 | Tainted Grail: The Fall of Avalon | 🟡 Playable with issues | 2.0.3 | v 1.31 Build 26288436 / Excalibur Editi… | Xbox controller | Manage - Steam emulator : off |  | [#194](https://github.com/bornaradusin/PC5/discussions/194) by Saturianin, 2026-10-31 |
 | The Takeover | ✅ Works perfectly | 2.4.5 | Over the seven seas (ovagames, googleit) | Xbox controller | Works great, i finish it without issues | On pc5 settings---->graphics----->StutterFix ON, without it the game had ramdom freezers. | [#788](https://github.com/bornaradusin/PC5/discussions/788) by evilyashiro666-art, 2026-11-27; issue [#361](https://github.com/bornaradusin/PC5/issues/361) needs testing |
