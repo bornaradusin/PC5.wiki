@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 423, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 0, 🔍 Being looked at 12, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
+✅ Works perfectly 423, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 0, 🔍 Being looked at 13, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 5, ❌ Unresolved: doesn't run 37.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -411,6 +411,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Resident Evil 4 Remake | 🏪 Copy needs its store's app | 2.4.5 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#744](https://github.com/bornaradusin/PC5/issues/744) by alimiglo05-beep, 2026-11-21 |
 | RESIDENT EVIL 5 | 🧪 Needs testing | 2.1.8 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#305](https://github.com/bornaradusin/PC5/issues/305) by thinkerbrain68-cpu, 2026-11-02 |
 | Resident evil 7 dx 11 | 🟡 Playable with issues | 2.4.5 |  | Keyboard & mouse | 120fps in 1080 and High settings 60 fps in 1440 and High settings | 120fps in 1080 and High settings 60 fps in 1440 and High settings | [#860](https://github.com/bornaradusin/PC5/discussions/860) by hsydvwhh12-crypto, 2026-12-05 |
+| Resident Evil Village | 🔍 Being looked at | 2.6.2 |  |  |  | nothing went wrong that PC5 could see | [#861](https://github.com/bornaradusin/PC5/issues/861) by hsydvwhh12-crypto, 2026-12-05 |
 | RESONANCE OF FATE EOE ENHANCED REMASTER | ✅ Works perfectly | 2.2.5 | RUNE | Xbox controller | Nothing special. Runs at 4k - 60fps |  | [#393](https://github.com/bornaradusin/PC5/discussions/393) by JSsantana, 2026-11-03 |
 | RetraceTheLight | ✅ Works perfectly | 2.6.1 |  |  |  |  | [#835](https://github.com/bornaradusin/PC5/issues/835) by cerci123, 2026-12-03; also [#248](https://github.com/bornaradusin/PC5/discussions/248) ✅ Works perfectly |
 | RetroSpace | ✅ Works perfectly | 2.3.6 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#577](https://github.com/bornaradusin/PC5/discussions/577) by cerci123, 2026-11-08 |
