@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 427, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 0, 🔍 Being looked at 18, 🧪 Needs testing 41, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
+✅ Works perfectly 427, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 0, 🔍 Being looked at 19, 🧪 Needs testing 41, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -505,6 +505,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Sumerian.Six.v1.0.3-P2P | ✅ Works perfectly | 2.4.5 |  |  |  |  | [#580](https://github.com/bornaradusin/PC5/issues/580) by volko04, 2026-11-08 |
 | Sunset Overdrive | ✅ Works perfectly | 2.3.5 | 1.0 | DualSense |  | Just working in steam rip (codex) version! | [#571](https://github.com/bornaradusin/PC5/discussions/571) by Madrugabiel, 2026-11-08 |
 | Super Bomberman Collection | ✅ Works perfectly | 2.4.2 |  | DualSense |  |  | [#717](https://github.com/bornaradusin/PC5/discussions/717) by xDoughx, 2026-11-19 |
+| Superfighters Deluxe | 🔍 Being looked at | 2.6.2 |  |  |  | stopped with an error | [#868](https://github.com/bornaradusin/PC5/issues/868) by EnzoLex616, 2026-12-06 |
 | Super Mario Odyssey | ❌ Unresolved: doesn't run | 2.3.6 |  |  |  | nothing went wrong that PC5 could see | [#572](https://github.com/bornaradusin/PC5/issues/572) by cerci123, 2026-11-08 |
 | Supernatural | ✅ Works perfectly | 2.6.1 |  |  |  |  | [#811](https://github.com/bornaradusin/PC5/issues/811) by cerci123, 2026-11-30 |
 | Super Roboy | ✅ Works perfectly | 2.3.4 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#488](https://github.com/bornaradusin/PC5/discussions/488) by cerci123, 2026-11-05 |
