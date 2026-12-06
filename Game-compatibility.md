@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 425, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 0, 🔍 Being looked at 15, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 36.
+✅ Works perfectly 425, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 0, 🔍 Being looked at 16, 🧪 Needs testing 41, 🏪 Copy needs its store's app 12, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 35.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -208,7 +208,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Flashing Lights | ✅ Works perfectly | 2.2.4 |  |  |  |  | [#338](https://github.com/bornaradusin/PC5/issues/338) by JKeyRandom, 2026-11-02 |
 | Flat out 2 | 🟡 Playable with issues | 2.6.2 | Steam | Keyboard & mouse | Graphics mode: auto resolution: 1440p game memory: auto graphics memory: 2gb stutter fix: on | Although the game is playable, it does stutter and there are frame drops most of the time. | [#854](https://github.com/bornaradusin/PC5/discussions/854) by nisgavm-cmd, 2026-12-04 |
 | Fluffy Mod Manager | ✅ Works perfectly | 2.3.9 | FluffyQuack Mod Manager Website | Keyboard & mouse | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Keyboard & mouse; Frame generation off; Memory Auto; CPU sharing off | A Mod Manager created for many games, most notably the Resident Evil series. Before running the program, select "Keyboard and Mouse" in the settings. Don't worry you don't actually need a keyboard or mouse, but the DualSense controller often won't work if this option isn't selected. Quick tip: The confirmation button (equivalent to a left-click) is the [R2] button. | [#616](https://github.com/bornaradusin/PC5/discussions/616) by Galaxy-YZ, 2026-11-10 |
-| Forza Horizon 6 | ❌ Unresolved: doesn't run | 1.9.8 |  |  |  | Stops a second after Play: its copy protection makes its own system calls, which the PS5 ends at once (kernel log: SYSTEM_ILLEGAL_FUNCTION_CALL inside forzahorizon6.exe) | [#323](https://github.com/bornaradusin/PC5/issues/323) by geektechnophile, 2026-11-02 |
+| Forza Horizon 6 | 🔍 Being looked at | 1.9.8 |  |  |  | Stops a second after Play: its copy protection makes its own system calls, which the PS5 ends at once (kernel log: SYSTEM_ILLEGAL_FUNCTION_CALL inside forzahorizon6.exe) | [#323](https://github.com/bornaradusin/PC5/issues/323) by geektechnophile, 2026-11-02 |
 | forza horzion 6 | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | Freezes, or has to be closed | [#233](https://github.com/bornaradusin/PC5/issues/233) by sahedmawlod479-glitch, 2026-11-01 |
 | Friday night funkin: vs impostor legacy | ✅ Works perfectly | 1.6.5 |  | Keyboard & mouse |  | Não mexi em Nada só abri e funcionou perfeitamente Jogo roda em 60 fps ou mais tranquilamente | [#64](https://github.com/bornaradusin/PC5/discussions/64) by TORNADONINJA2215, 2026-10-26 |
 | FUMES | ✅ Works perfectly |  | crack-V0.1 | Xbox controller |  |  | [#451](https://github.com/bornaradusin/PC5/discussions/451) by rifat1616rk-create, 2026-11-04 |
