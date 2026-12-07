@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 427, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 0, 🔍 Being looked at 19, 🧪 Needs testing 41, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
+✅ Works perfectly 427, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 0, 🔍 Being looked at 20, 🧪 Needs testing 41, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -397,6 +397,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | ReCore - Definitive Edition | ✅ Works perfectly |  | CODEX-Last Version | DualSense |  |  | [#274](https://github.com/bornaradusin/PC5/discussions/274) by rifat1616rk-create, 2026-11-01 |
 | Rec rewind | ✅ Works perfectly | 2.4.7 |  |  |  |  | [#701](https://github.com/bornaradusin/PC5/issues/701) by cerci123, 2026-11-16 |
 | Red dead redemption | ✅ Works perfectly |  |  | Xbox controller |  |  | [#196](https://github.com/bornaradusin/PC5/discussions/196) by abdelalidzbmch-crypto, 2026-10-31 |
+| Red Dead Redemption 2 | 🔍 Being looked at | 2.6.2 |  |  |  | Closed before showing anything. Both builds end with: Its programs kept starting each other: 3 hand-offs in a row. | [#874](https://github.com/bornaradusin/PC5/issues/874) by jass4l, 2026-12-07 |
 | Rehaunted | ✅ Works perfectly | 2.3.0 |  |  |  |  | [#429](https://github.com/bornaradusin/PC5/issues/429) by cerci123, 2026-11-04 |
 | Renegade Ops | ✅ Works perfectly | 2.6.1 | steam | Xbox controller | 32-bit, draws with DirectX 10; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | if you get error unpack the game exe file with steamless by atom0s then choose unpacked game exe | [#828](https://github.com/bornaradusin/PC5/discussions/828) by volko04, 2026-12-02 |
 | REPLACED | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#421](https://github.com/bornaradusin/PC5/discussions/421) by cerci123, 2026-11-04; also [#125](https://github.com/bornaradusin/PC5/discussions/125) ✅ Works perfectly |
