@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 433, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 1, 🔍 Being looked at 15, 🧪 Needs testing 43, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
+✅ Works perfectly 433, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 1, 🔍 Being looked at 16, 🧪 Needs testing 43, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -367,6 +367,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Pacer | ✅ Works perfectly | 2.1.2 | windows version | Xbox controller |  |  | [#283](https://github.com/bornaradusin/PC5/discussions/283) by majkpe, 2026-11-01 |
 | Painkiller Black Edition | ✅ Works perfectly | 2.3.4 | PainKiller, elamigo google its your fri… | Keyboard & mouse | On PC5 choose the control to "keyboard and mouse" , the game will run windowed low resolution, change it in Options--->Video |  | [#653](https://github.com/bornaradusin/PC5/discussions/653) by evilyashiro666-art, 2026-11-13 |
 | Papers, Please | ✅ Works perfectly | 2.2.2 |  | Keyboard & mouse |  |  | [#348](https://github.com/bornaradusin/PC5/discussions/348) by WolfgarDrastic, 2026-11-03 |
+| Pc5 | 🔍 Being looked at |  |  |  |  | <img width="3000" height="4000" alt="17967735523707267174383757795174" src="https://github.com/user-attachments/assets/947184f2-dc8e-4e00-ad88-4d0ed53d2dcd" /> | [#886](https://github.com/bornaradusin/PC5/issues/886) by qalitabdi838-dotcom, 2026-12-08 |
 | Phantom Blade Zero | ✅ Works perfectly | 2.4.7 |  |  |  |  | [#770](https://github.com/bornaradusin/PC5/issues/770) by cerci123, 2026-11-23; issue [#881](https://github.com/bornaradusin/PC5/issues/881) open; issue [#880](https://github.com/bornaradusin/PC5/issues/880) open |
 | Phantom Blade Zero 运行的时候提示出错 | ✅ Works perfectly | 2.6.1 |  |  |  |  | [#804](https://github.com/bornaradusin/PC5/issues/804) by gzrainfeng, 2026-11-30 |
 | Pimbolas | ✅ Works perfectly | 2.4.2 |  | DualSense |  | works fine | [#720](https://github.com/bornaradusin/PC5/discussions/720) by xDoughx, 2026-11-19 |
