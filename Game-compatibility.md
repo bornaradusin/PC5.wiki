@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 431, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 0, 🔍 Being looked at 17, 🧪 Needs testing 42, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 33.
+✅ Works perfectly 431, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 0, 🔍 Being looked at 18, 🧪 Needs testing 42, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -381,7 +381,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Prince of Persia the sands of time | ✅ Works perfectly | 1.87 | GOG | Keyboard & mouse | Must change program to gpp.exe to run it |  | [#134](https://github.com/bornaradusin/PC5/discussions/134) by franko33-png, 2026-10-28 |
 | Prison Break: The Conspiracy | ✅ Works perfectly | 2.0.5 |  |  |  |  | [#84](https://github.com/bornaradusin/PC5/issues/84) by youss17x, 2026-10-26 |
 | Prison Simulator | ✅ Works perfectly | 2.3.5 | GOG 1.4.3.29v20.11.2025 | Xbox controller | Options > Controls > Mouse sensitivity > 10 Texture quality > Medium | Loading may take a little while on an external drive. | [#556](https://github.com/bornaradusin/PC5/discussions/556) by Kusanagit, 2026-11-07 |
-| Pro Evolution soccer 2018 | ❌ Unresolved: doesn't run | 2.4.7 |  |  |  | nothing went wrong that PC5 could see | [#780](https://github.com/bornaradusin/PC5/issues/780) by tutu7452, 2026-11-24 |
+| Pro Evolution soccer 2018 | 🔍 Being looked at | 2.4.7 |  |  |  | nothing went wrong that PC5 could see | [#780](https://github.com/bornaradusin/PC5/issues/780) by tutu7452, 2026-11-24 |
 | Pro Evolution Soccer 6 | ✅ Works perfectly | 2.1.3 |  | Xbox controller |  |  | [#296](https://github.com/bornaradusin/PC5/discussions/296) by youss17x, 2026-11-02 |
 | Project Dream PC | 🧪 Needs testing | 2.4.7 |  |  |  | No reply: another copy or version may run. stopped with an error | [#778](https://github.com/bornaradusin/PC5/issues/778) by GymBroSkeletor, 2026-11-24 |
 | Project I.G.I : I’m Going In | 🟡 Playable with issues | 1.9.5 | v1.0 | Keyboard & mouse | going into the game’s Manage menu, selecting Change Program, opening dgVoodooCpl.exe, going to the DirectX tab, enabling Disable and passthrough to real DirectX, clicking Apply then OK, then returning to Manage, choosing Change Program again, selecting IGI.exe, clicking OK, and launching the game successfully | Performance was around 15 FPS in the main menu, fluctuating between 15 and 30 FPS during gameplay without Frame Generation, and reaching around 60 FPS with some drops to 47 to 50 when Frame Generation was enabled. The game is very old, which may be one reason for the low performance. It’s probably not the fault of PC5 itself, but rather compatibility limitations with the game and the software. Hopefully future PC5 updates will bring compatibility fixes that let the game run smoothly with excellent performance. | [#155](https://github.com/bornaradusin/PC5/discussions/155) by youss17x, 2026-10-29 |
