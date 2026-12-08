@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 427, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 0, 🔍 Being looked at 20, 🧪 Needs testing 41, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
+✅ Works perfectly 428, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 0, 🔍 Being looked at 19, 🧪 Needs testing 41, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -186,7 +186,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | The Expanse: A Telltale Series | ✅ Works perfectly | 2.3.5 |  | Xbox controller | You need to activate Stutter Fix or it will freeze from time to time. | At max settings, you will get 45-60 fps, but it feels a little bit stuttery even with VRR. I think it works beter with framegen 40->120Hz. Audio clips sometimes but I don't know if the game is like that. | [#549](https://github.com/bornaradusin/PC5/discussions/549) by GuillermoAVeces, 2026-11-07 |
 | Expeditions.Samurai.Early.Access | 🧪 Needs testing | 2.3.4 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#480](https://github.com/bornaradusin/PC5/issues/480) by volko04, 2026-11-05 |
 | The Expendables 2 Videogame | ✅ Works perfectly | 2.3.5 |  | Xbox controller | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | runs well <img width="3840" height="2160" alt="PC5_20261107204852" src="https://github.com/user-attachments/assets/1606a2db-c3a5-4edf-b81c-525b057b774c" /> <img width="3840" height="2160" alt="PC5_20261107204925" src="https://github.com/user-attachments/assets/5db16b6a-3752-4694-af3a-98bd78dcc0bc" /> <img width="3840" height="2160" alt="PC5_20261107205044" src="https://github.com/user-attachments/assets/40ecd76f-2c0b-41ac-8f77-f11ac89c4180" /> | [#561](https://github.com/bornaradusin/PC5/discussions/561) by volko04, 2026-11-07 |
-| Fable 3 | 🔍 Being looked at | 2.6.1 |  |  |  | no funciona ya instale los patch xdll,etc | [#844](https://github.com/bornaradusin/PC5/issues/844) by laraagustin2290-sys, 2026-12-04 |
+| Fable 3 | ✅ Works perfectly | 2.6.1 |  |  |  |  | [#844](https://github.com/bornaradusin/PC5/issues/844) by laraagustin2290-sys, 2026-12-04 |
 | Fable The Lost Chapters | ✅ Works perfectly | 2.3.13 | Steam | Keyboard & mouse |  |  | [#686](https://github.com/bornaradusin/PC5/discussions/686) by neumaticgrunt, 2026-11-15 |
 | Fallout | ✅ Works perfectly | 1.9.3 |  |  | △ › Graphics › Graphics API: WineD3D. | Fallout and Fallout 2 work from PC5 1.9.3. | [#95](https://github.com/bornaradusin/PC5/issues/95) by ReganW0lf, 2026-10-27 |
 | Fallout 2 | ✅ Works perfectly | 1.9.3 |  |  | △ › Graphics › Graphics API: WineD3D. | Fallout and Fallout 2 work from PC5 1.9.3. | [#95](https://github.com/bornaradusin/PC5/issues/95) by ReganW0lf, 2026-10-27 |
