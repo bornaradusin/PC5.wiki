@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 431, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 0, 🔍 Being looked at 17, 🧪 Needs testing 41, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 34.
+✅ Works perfectly 431, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 0, 🔍 Being looked at 17, 🧪 Needs testing 42, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 33.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -108,7 +108,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | clone hero | 🟡 Playable with issues | 2.0.7 | windows store | Keyboard & mouse | dongle is not detected so I cannot play with the guitar |  | [#223](https://github.com/bornaradusin/PC5/discussions/223) by rilho461-boop, 2026-10-31 |
 | Colossus Eternal blight | ✅ Works perfectly | 2.3.10 |  | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#639](https://github.com/bornaradusin/PC5/discussions/639) by cerci123, 2026-11-11 |
 | Command & Conquer Remaster | 🟡 Playable with issues | 2.3.11 | v1.153 | Keyboard & mouse | Installs and Boots, but freezes in gameplay. |  | [#645](https://github.com/bornaradusin/PC5/discussions/645) by play2free, 2026-11-12 |
-| Company of Heroes 3 | ❌ Unresolved: doesn't run | 2.2.9 |  |  |  | nothing went wrong that PC5 could see | [#436](https://github.com/bornaradusin/PC5/issues/436) by justfor-coding, 2026-11-04 |
+| Company of Heroes 3 | 🧪 Needs testing | 2.2.9 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#436](https://github.com/bornaradusin/PC5/issues/436) by justfor-coding, 2026-11-04 |
 | Conflict - Desert Storm | ✅ Works perfectly | 1.9.2 | GOG | Keyboard & mouse |  | * Status: 100% Working * Performance: Stable * Stability: Excellent * Controls: Keyboard & Mouse * Crashes: None * Gameplay: No issues encountered | [#147](https://github.com/bornaradusin/PC5/discussions/147) by youss17x, 2026-10-28 |
 | Conker LR Recomp | ✅ Works perfectly | 2.3.4 | Conker live Recomp github | Xbox controller | Just launch in pc the recomp launcher for cock the game, after finish... just launch it in pc, after copy the folder "Game" in your favorite usb and install it on pc5, three doritos after just play it. | In the time ( i play for 30 min) see eveeything ok, no error in the game play. | [#695](https://github.com/bornaradusin/PC5/discussions/695) by evilyashiro666-art, 2026-11-15 |
 | Connection The Nightmare Within | ✅ Works perfectly | 2.5.2 |  |  |  |  | [#773](https://github.com/bornaradusin/PC5/issues/773) by cerci123, 2026-11-23 |
