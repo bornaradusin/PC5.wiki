@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 433, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 2, 🔍 Being looked at 17, 🧪 Needs testing 43, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
+✅ Works perfectly 433, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 2, 🔍 Being looked at 18, 🧪 Needs testing 43, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -157,6 +157,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Dont Scream | 🧪 Needs testing | 2.2.5 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#408](https://github.com/bornaradusin/PC5/issues/408) by ronancostapereira, 2026-11-04 |
 | DOOMBLADE | ✅ Works perfectly | 2.3.4 | GOG | DualSense | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#489](https://github.com/bornaradusin/PC5/discussions/489) by cerci123, 2026-11-05 |
 | Door Kickers 2 | ✅ Works perfectly | 1.6.0 |  | Keyboard & mouse |  | Works perfectly, haven't noticed any issues | [#49](https://github.com/bornaradusin/PC5/discussions/49) by karlik-marx, 2026-10-25 |
+| Downloads | 🔍 Being looked at | 2.6.1 |  |  |  | closed before showing anything | [#890](https://github.com/bornaradusin/PC5/issues/890) by Dmaior354, 2026-12-09 |
 | Dragon Age Origins | ✅ Works perfectly | 2.0.3 | GOG 1.05 | Keyboard & mouse |  | Tested 1080p, Max settings, 60fps | [#195](https://github.com/bornaradusin/PC5/discussions/195) by ReganW0lf, 2026-10-31; issue [#191](https://github.com/bornaradusin/PC5/issues/191) fixed |
 | DRAGON BALL FIGHTER Z | 🏪 Copy needs its store's app |  |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#188](https://github.com/bornaradusin/PC5/issues/188) by perry2323, 2026-10-31 |
 | dragon ball sparking zero | ✅ Works perfectly |  | Update v04.09.2026 | None | active pc5 option cpu sharing On for prevent Random Freezes that's all, The game runs Perfect! |  | [#189](https://github.com/bornaradusin/PC5/discussions/189) by perry2323, 2026-10-31 |
