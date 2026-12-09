@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 433, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 2, 🔍 Being looked at 20, 🧪 Needs testing 42, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
+✅ Works perfectly 433, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 2, 🔍 Being looked at 21, 🧪 Needs testing 42, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -317,6 +317,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Medal of Honor Warfighter PC | ✅ Works perfectly | 2.3.4 |  | None | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing on | roda 100% | [#472](https://github.com/bornaradusin/PC5/discussions/472) by nogueiraluciana739-hue, 2026-11-05 |
 | Megabonk | ✅ Works perfectly | 1.4 | 1.0.69 | Xbox controller |  |  | [#27](https://github.com/bornaradusin/PC5/discussions/27) by Saturianin, 2026-10-25 |
 | Mega Man Regenesis | ✅ Works perfectly | 1.0 | 1.0.5 | DualSense |  |  | [#80](https://github.com/bornaradusin/PC5/discussions/80) by jei987, 2026-10-26; also [#658](https://github.com/bornaradusin/PC5/discussions/658) 🟡 Playable with issues |
+| Metal Gear | 🔍 Being looked at | 2.6.1 |  |  |  | Closes before showing anything | [#892](https://github.com/bornaradusin/PC5/issues/892) by FullTimeAttacker, 2026-12-09 |
 | MetalGearOnline2 | ✅ Works perfectly | 2.2.2 | 2.18.8 | DualSense |  |  | [#328](https://github.com/bornaradusin/PC5/discussions/328) by s7007-sudo, 2026-11-02 |
 | Metal Gear Rising: Revengeance | ✅ Works perfectly | 2.1.2 | windows version | Xbox controller |  |  | [#284](https://github.com/bornaradusin/PC5/discussions/284) by majkpe, 2026-11-01 |
 | Metal Slug SB Fanthology | ✅ Works perfectly | 2.3.4 | Gamejolt last version | Xbox controller | Default settings. | Run excelent, no issues present. | [#641](https://github.com/bornaradusin/PC5/discussions/641) by evilyashiro666-art, 2026-11-12 |
