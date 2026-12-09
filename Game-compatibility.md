@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 434, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 2, 🔍 Being looked at 21, 🧪 Needs testing 42, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
+✅ Works perfectly 436, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 2, 🔍 Being looked at 21, 🧪 Needs testing 42, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -217,6 +217,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Friday night funkin: vs impostor legacy | ✅ Works perfectly | 1.6.5 |  | Keyboard & mouse |  | Não mexi em Nada só abri e funcionou perfeitamente Jogo roda em 60 fps ou mais tranquilamente | [#64](https://github.com/bornaradusin/PC5/discussions/64) by TORNADONINJA2215, 2026-10-26 |
 | FUMES | ✅ Works perfectly |  | crack-V0.1 | Xbox controller |  |  | [#451](https://github.com/bornaradusin/PC5/discussions/451) by rifat1616rk-create, 2026-11-04 |
 | Gaming Cafe Simulator | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Gaming Cafe Simulator – PC5 Compatibility Test ✅ Game launches successfully on a jailbroken PS5 using PC5. ✅ Main menu displays correctly. ✅ Gameplay works. ✅ Graphics render correctly. ✅ Game is fully playable during testing. ❌ Keyboard input does not work. Overall: The game works very well on PC5. The only issue encountered was the keyboard not responding. No other problems were observed during testing. Status: Playable with issues (keyboard support). | [#154](https://github.com/bornaradusin/PC5/discussions/154) by manoesabourin488-ui, 2026-10-29 |
+| Garlic | ✅ Works perfectly | 2.6.1 |  | None | 32-bit, draws with DirectX 11; Graphics mode WineD3D; Controller DualSense; Frame generation off; Memory 4 GB; CPU sharing off; Launch options --single-process --in-process-gpu --no-sandbox --disable-gpu-sandbox |  | [#895](https://github.com/bornaradusin/PC5/discussions/895) by tongilomp-commits, 2026-12-09 |
 | Gears 5 | 🏪 Copy needs its store's app | 2.0.8 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#235](https://github.com/bornaradusin/PC5/issues/235) by zinboq-blip, 2026-11-01 |
 | Gears of War 2 Hollow | ❌ Unresolved: doesn't run | 2.3.11 |  |  |  | stopped with an error | [#667](https://github.com/bornaradusin/PC5/issues/667) by mikeshot, 2026-11-13 |
 | Gears of War E-Day | 🟡 Playable with issues | 2.1.3 |  |  | Video memory 6 GB; TSR Performance or 720p to avoid crashes at 1080p | It runs: the issue says what to set, or what is still wrong. | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28; issue [#867](https://github.com/bornaradusin/PC5/issues/867) open; issue [#652](https://github.com/bornaradusin/PC5/issues/652) doesn't run |
@@ -547,6 +548,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Tunic | ✅ Works perfectly | 2.3.1 |  | Xbox controller |  | 120 fps | [#469](https://github.com/bornaradusin/PC5/discussions/469) by majkpe, 2026-11-05 |
 | Turbo Kid | ✅ Works perfectly | 2.6.1 |  | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off |  | [#814](https://github.com/bornaradusin/PC5/discussions/814) by predadortube-web, 2026-11-30 |
 | Twilight monk | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#423](https://github.com/bornaradusin/PC5/discussions/423) by cerci123, 2026-11-04 |
+| UFO 50 | ✅ Works perfectly | 2.6.1 |  | None | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off |  | [#894](https://github.com/bornaradusin/PC5/discussions/894) by tongilomp-commits, 2026-12-09 |
 | Under the Island | ✅ Works perfectly | 1.8.5 |  | DualSense |  |  | [#107](https://github.com/bornaradusin/PC5/discussions/107) by Theuniquejimmy, 2026-10-27 |
 | Unicycle.Together.v1.2.1.0 | 🧪 Needs testing | 2.2.5 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#385](https://github.com/bornaradusin/PC5/issues/385) by joker-zone, 2026-11-03 |
 | Valkyrie Elysium | ✅ Works perfectly | 2.3.6 | (UNKNOWN) | None | Default |  | [#586](https://github.com/bornaradusin/PC5/discussions/586) by Alucard-92, 2026-11-09 |
