@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 436, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 2, 🔍 Being looked at 20, 🧪 Needs testing 42, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
+✅ Works perfectly 436, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 3, 🔍 Being looked at 20, 🧪 Needs testing 42, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Big Ambitions – v1.0 (Build 3670, Release) | ✅ Works perfectly | 2.2.5 | Fitgirl | Keyboard & mouse | DualSense controller mapping works when enabled. Game settings: Controller > Keyboard and Mouse <img width="3000" height="4000" alt="17937331801807318056050891824424" src="https://github.com/user-attachments/assets/8dc74b59-f395-4653-b458-67585fb0e0ef" /> |  | [#379](https://github.com/bornaradusin/PC5/discussions/379) by Kusanagit, 2026-11-03 |
 | The Binding of Isaac Complete Edition | ✅ Works perfectly | 1.6.6 | PLAZA | Xbox controller |  | Dualsense doesn't work. | [#73](https://github.com/bornaradusin/PC5/discussions/73) by Theuniquejimmy, 2026-10-26 |
 | The Binding of Isaac: Rebirth | ❌ Unresolved: doesn't run | 1.6.2 |  |  |  | This copy's OnlineFix.dll runs code from memory the PS5 doesn't let a program make runnable. | [#43](https://github.com/bornaradusin/PC5/issues/43) by Theuniquejimmy, 2026-10-25 |
-| BioGun.v1.7.0.0 | ❌ Unresolved: doesn't run | 2.3.13 |  |  |  | nothing went wrong that PC5 could see | [#690](https://github.com/bornaradusin/PC5/issues/690) by cerci123, 2026-11-15; issue [#884](https://github.com/bornaradusin/PC5/issues/884) open |
+| BioGun.v1.7.0.0 | 🔧 Fix out, needs testing | 2.6.2 |  |  |  | ended unexpectedly | [#884](https://github.com/bornaradusin/PC5/issues/884) by cerci123, 2026-12-08; issue [#690](https://github.com/bornaradusin/PC5/issues/690) doesn't run |
 | The Black Heart (Mugen) | ✅ Works perfectly | 2.2.2 |  | Xbox controller | Standart |  | [#349](https://github.com/bornaradusin/PC5/discussions/349) by WolfgarDrastic, 2026-11-03 |
 | Blackwood | ✅ Works perfectly | 2.6.0 |  |  |  |  | [#742](https://github.com/bornaradusin/PC5/issues/742) by Bellzers96, 2026-11-21 |
 | Blood II | 🟡 Playable with issues | 2.3.4 |  | Keyboard & mouse | Launch it on standar setting, in game go to options, choose control and reassign the key buttons for the action .( i try to launch it on high resolutions ( 1900x1020 etc and crash.... i dont try ingame) |  | [#537](https://github.com/bornaradusin/PC5/discussions/537) by evilyashiro666-art, 2026-11-07 |
