@@ -371,7 +371,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Pacer | ✅ Works perfectly | 2.1.2 | windows version | Xbox controller |  |  | [#283](https://github.com/bornaradusin/PC5/discussions/283) by majkpe, 2026-11-01 |
 | Painkiller Black Edition | ✅ Works perfectly | 2.3.4 | PainKiller, elamigo google its your fri… | Keyboard & mouse | On PC5 choose the control to "keyboard and mouse" , the game will run windowed low resolution, change it in Options--->Video |  | [#653](https://github.com/bornaradusin/PC5/discussions/653) by evilyashiro666-art, 2026-11-13 |
 | Papers, Please | ✅ Works perfectly | 2.2.2 |  | Keyboard & mouse |  |  | [#348](https://github.com/bornaradusin/PC5/discussions/348) by WolfgarDrastic, 2026-11-03 |
-| Phantom Blade Zero | ✅ Works perfectly | 2.4.7 |  |  |  |  | [#770](https://github.com/bornaradusin/PC5/issues/770) by cerci123, 2026-11-23; issue [#889](https://github.com/bornaradusin/PC5/issues/889) fix out, needs testing |
+| Phantom Blade Zero | ✅ Works perfectly | 2.4.7 |  |  |  |  | [#770](https://github.com/bornaradusin/PC5/issues/770) by cerci123, 2026-11-23; issue [#889](https://github.com/bornaradusin/PC5/issues/889) fix out, needs testing; issue [#901](https://github.com/bornaradusin/PC5/issues/901) open |
 | Phantom Blade Zero 运行的时候提示出错 | ✅ Works perfectly | 2.6.1 |  |  |  |  | [#804](https://github.com/bornaradusin/PC5/issues/804) by gzrainfeng, 2026-11-30 |
 | Pimbolas | ✅ Works perfectly | 2.4.2 |  | DualSense |  | works fine | [#720](https://github.com/bornaradusin/PC5/discussions/720) by xDoughx, 2026-11-19 |
 | PinballFX | ✅ Works perfectly | 2.0.5 |  |  |  |  | [#186](https://github.com/bornaradusin/PC5/issues/186) by PsiFactors, 2026-10-30 |
