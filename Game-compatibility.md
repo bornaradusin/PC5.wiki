@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 437, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 4, 🔍 Being looked at 20, 🧪 Needs testing 42, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 437, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 4, 🔍 Being looked at 21, 🧪 Needs testing 42, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -49,6 +49,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Batman Arkham Origins Blackgate HD | ✅ Works perfectly | 2.4.7 | Steam | Xbox controller | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#766](https://github.com/bornaradusin/PC5/discussions/766) by volko04, 2026-11-22 |
 | Batman: Arkham Origins - Complete Edition | ✅ Works perfectly | 2.3.4 | DODI | Xbox controller | PhysX should be turned off. | The game runs good at 1440p-60fps with all settings maxed out, although there are some stuttering in more demanding open areas. | [#277](https://github.com/bornaradusin/PC5/discussions/277) by AmirHAskari, 2026-11-01 |
 | Batman - Arkham Origins - The Complete Edition | ✅ Works perfectly | 2.3.6 |  |  |  |  | [#467](https://github.com/bornaradusin/PC5/issues/467) by Amirhossein9869, 2026-11-05 |
+| Battle Fantasia | 🔍 Being looked at | 2.6.2 |  |  |  | Close and return to main pc5 menu windows | [#910](https://github.com/bornaradusin/PC5/issues/910) by evilyashiro666-art, 2026-12-11 |
 | Battletoads | ✅ Works perfectly | 2.3.6 | (UNKNOWN) | None | Default |  | [#585](https://github.com/bornaradusin/PC5/discussions/585) by Alucard-92, 2026-11-09 |
 | Battletoads 2020 | ✅ Works perfectly | 2.2.2 | Fitgirl | Xbox controller | Standart config |  | [#527](https://github.com/bornaradusin/PC5/discussions/527) by WolfgarDrastic, 2026-11-06 |
 | BaWang HD-2D-0.3.5-win-x64 | 🧪 Needs testing | 2.3.13 |  |  |  | No reply: another copy or version may run. stopped with an error | [#677](https://github.com/bornaradusin/PC5/issues/677) by tutu7452, 2026-11-14 |
