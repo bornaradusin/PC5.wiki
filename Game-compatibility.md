@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 438, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 4, 🔍 Being looked at 22, 🧪 Needs testing 42, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 438, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 4, 🔍 Being looked at 23, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -506,7 +506,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Starbites | ✅ Works perfectly |  | Store | DualSense |  |  | [#505](https://github.com/bornaradusin/PC5/discussions/505) by lucioapply-ux, 2026-11-06 |
 | Star Wars Outlaws | 🏪 Copy needs its store's app | 2.0.8 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#230](https://github.com/bornaradusin/PC5/issues/230) by HusseinBakkal, 2026-11-01 |
 | STAR WARS - The Force Unleashed II | ✅ Works perfectly | 2.5.5 | Repack | DualSense | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#791](https://github.com/bornaradusin/PC5/discussions/791) by thvibcuvgcjvj-dot, 2026-11-28 |
-| State Of Decay 2 | 🏪 Copy needs its store's app | 2.0.5 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#210](https://github.com/bornaradusin/PC5/issues/210) by Matatu111, 2026-10-31 |
+| StateOfDecay2 | 🔍 Being looked at | 1.6.6 |  |  |  | closed before showing anything | [#914](https://github.com/bornaradusin/PC5/issues/914) by 566642089, 2026-12-11; issue [#210](https://github.com/bornaradusin/PC5/issues/210) this copy needs its store's app |
 | Stellar Blade | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | closed before showing anything | [#229](https://github.com/bornaradusin/PC5/issues/229) by scscsc6660-eng, 2026-11-01; issue [#65](https://github.com/bornaradusin/PC5/issues/65) doesn't run; issue [#61](https://github.com/bornaradusin/PC5/issues/61) doesn't run |
 | StepMania | ✅ Works perfectly | 2.0.2 | 5.0.12 | Xbox controller |  | Use a keyboard for controller mapping. | [#183](https://github.com/bornaradusin/PC5/discussions/183) by ApoQCL, 2026-10-30 |
 | Stonemachia | ✅ Works perfectly | 2.6.2 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#856](https://github.com/bornaradusin/PC5/discussions/856) by cerci123, 2026-12-04 |
