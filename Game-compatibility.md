@@ -360,7 +360,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | NoRestForTheWicked | ✅ Works perfectly | 2.4.6 |  |  |  |  | [#760](https://github.com/bornaradusin/PC5/issues/760) by tutu7452, 2026-11-22 |
 | Noreya | 🧪 Needs testing | 2.3.13 |  |  |  | No reply: another copy or version may run. ended unexpectedly | [#693](https://github.com/bornaradusin/PC5/issues/693) by cerci123, 2026-11-15 |
 | Noreya.The.Gold.Project.v1.3.43 | ❌ Unresolved: doesn't run | 2.3.5 |  |  |  | ended unexpectedly | [#550](https://github.com/bornaradusin/PC5/issues/550) by volko04, 2026-11-07 |
-| Ogu and the Secret Forest | ✅ Works perfectly | 2.4.5 |  |  |  |  | [#676](https://github.com/bornaradusin/PC5/issues/676) by cerci123, 2026-11-14 |
+| Ogu and the Secret Forest | ✅ Works perfectly | 2.4.5 |  |  |  |  | [#676](https://github.com/bornaradusin/PC5/issues/676) by cerci123, 2026-11-14; issue [#916](https://github.com/bornaradusin/PC5/issues/916) open |
 | Oirbo.Build.18884947 | ✅ Works perfectly | 2.6.1 |  | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off |  | [#813](https://github.com/bornaradusin/PC5/discussions/813) by predadortube-web, 2026-11-30 |
 | Omikron - The Nomad Soul | ✅ Works perfectly | 2.2.5 |  |  |  | Replace the game's PATCH.dll with the one from omikron-proton-patch v0.1.0 (https://github.com/Usires/omikron-proton-patch/releases/tag/v0.1.0), keeping the old one as PATCH.dll.original. | [#375](https://github.com/bornaradusin/PC5/issues/375) by jg88-create, 2026-11-03 |
 | One fenix down | ❌ Unresolved: doesn't run | 2.3.10 |  |  |  | ended unexpectedly | [#644](https://github.com/bornaradusin/PC5/issues/644) by cerci123, 2026-11-12 |
