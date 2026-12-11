@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 438, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 4, 🔍 Being looked at 21, 🧪 Needs testing 42, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 438, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 4, 🔍 Being looked at 22, 🧪 Needs testing 42, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -483,6 +483,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Sleeping dogs: definitive edition | ✅ Works perfectly |  | GOG v1.0 | Xbox controller | I started it without tweaking any settings and it appears I don't need to | For fps for me it runs on 60 but I have tv that is capped to 60hz so it may run more than that idk | [#497](https://github.com/bornaradusin/PC5/discussions/497) by japansirvar5-beep, 2026-11-05 |
 | slim rancher 2 | ✅ Works perfectly | 2.3.10 | 1.00 | Xbox controller |  |  | [#649](https://github.com/bornaradusin/PC5/discussions/649) by mamdreza, 2026-11-12 |
 | Solasta 2 | ✅ Works perfectly |  |  | Keyboard & mouse |  |  | [#504](https://github.com/bornaradusin/PC5/discussions/504) by lucioapply-ux, 2026-11-06 |
+| Solo leveling arise | 🔍 Being looked at | 2.6.2 |  |  |  | [issue-2026-12-11_11-07_pc-games.zip](https://github.com/user-attachments/files/36214851/issue-2026-12-11_11-07_pc-games.zip) | [#913](https://github.com/bornaradusin/PC5/issues/913) by jgutierrez4201-hash, 2026-12-11 |
 | Solo Leveling Arise Overdrive | 🏪 Copy needs its store's app | 2.4.3 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#728](https://github.com/bornaradusin/PC5/issues/728) by jgutierrez4201-hash, 2026-11-20 |
 | Somber Echoes | ✅ Works perfectly | 2.4.5 |  | Xbox controller |  |  | [#749](https://github.com/bornaradusin/PC5/discussions/749) by kXmpX, 2026-11-21 |
 | Songs of Conquest Yulan | ✅ Works perfectly | 2.1.8 | 1.10.0 | Xbox controller |  |  | [#309](https://github.com/bornaradusin/PC5/discussions/309) by gaoyimin1980, 2026-11-02 |
