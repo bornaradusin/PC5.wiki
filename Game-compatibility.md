@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 438, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 4, 🔍 Being looked at 23, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 438, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 4, 🔍 Being looked at 24, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Alone in the Dark: The New Nightmare | ✅ Works perfectly | 2.3.0 |  |  |  |  | [#239](https://github.com/bornaradusin/PC5/issues/239) by ReganW0lf, 2026-11-01 |
 | Amenti | ✅ Works perfectly | 2.6.1 |  | Keyboard & mouse | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Keyboard & mouse; Frame generation off; Memory Auto; CPU sharing off |  | [#808](https://github.com/bornaradusin/PC5/discussions/808) by cerci123, 2026-11-30 |
 | American Truck Simulator | ✅ Works perfectly | 2.3.5 | ElAmigos, Update1.61.3.1 | Xbox controller | Resolution>1440p Graphicsmem.>2gb StutterFIX>ON | 45~60 FPS at 1440p, with all settings on "High" =D | [#560](https://github.com/bornaradusin/PC5/discussions/560) by nyksca, 2026-11-07 |
+| & System Info - **Game:** Resident Evil Requiem (`re9.exe`,… | 🔍 Being looked at | 2.6.2 |  |  |  | closed before showing anything | [#915](https://github.com/bornaradusin/PC5/issues/915) by hsydvwhh12-crypto, 2026-12-11 |
 | ANOMALITH | 🧪 Needs testing | 2.4.6 |  |  |  | No reply: another copy or version may run. Stops with an error | [#755](https://github.com/bornaradusin/PC5/issues/755) by videoman190, 2026-11-22 |
 | Apartement Story | ✅ Works perfectly | 2.2.7 | TENOKE | Xbox controller |  | Everything works | [#431](https://github.com/bornaradusin/PC5/discussions/431) by Kusanagit, 2026-11-04 |
 | Aphelion | ✅ Works perfectly | 1.8.5 |  | DualSense |  | It runs at 1080p (upscaled to 4K by the console) at 30 FPS without any issues. You can enable frame generation to achieve a stable 60 FPS, and even turn on FSR in "quality" mode within the game itself it all works perfectly. The game also supports the DualSense controller, so everything is great. | [#111](https://github.com/bornaradusin/PC5/discussions/111) by JKeyRandom, 2026-10-27; issue [#79](https://github.com/bornaradusin/PC5/issues/79) fixed |
