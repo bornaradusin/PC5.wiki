@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 436, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 4, 🔍 Being looked at 20, 🧪 Needs testing 42, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 437, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 4, 🔍 Being looked at 20, 🧪 Needs testing 42, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -61,6 +61,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | BioGun.v1.7.0.0 | 🔧 Fix out, needs testing | 2.6.2 |  |  |  | ended unexpectedly | [#884](https://github.com/bornaradusin/PC5/issues/884) by cerci123, 2026-12-08; issue [#690](https://github.com/bornaradusin/PC5/issues/690) doesn't run |
 | The Black Heart (Mugen) | ✅ Works perfectly | 2.2.2 |  | Xbox controller | Standart |  | [#349](https://github.com/bornaradusin/PC5/discussions/349) by WolfgarDrastic, 2026-11-03 |
 | Blackwood | ✅ Works perfectly | 2.6.0 |  |  |  |  | [#742](https://github.com/bornaradusin/PC5/issues/742) by Bellzers96, 2026-11-21 |
+| BlazBlue: Continuum Shift | ✅ Works perfectly | 2.6.2 | 1.01 taito type X2 version | Xbox controller | Configure it accord to jconfig universe(google it), use stud_pe and inyect the JVSEmu.dll in the game.exe ( Stud_pe.exe----->file--->open PE----->funtions----->add new import ( right click on imported functions window)--->Dll select-----> select Jvsemu.dll------>select function ( only have one xd, click there)----> add to list----> add ( the program will autosave in the "game.exe") close the program... run the game on pc or install it on pc5, enjoy . ( if the game folder have d3d9 delete it, on the jconfig dont mark the d3d9 wrapper) | https://jconfig-universe.fandom.com/wiki/BlazBlue:_Continuum_Shift | [#909](https://github.com/bornaradusin/PC5/discussions/909) by evilyashiro666-art, 2026-12-11 |
 | Blood II | 🟡 Playable with issues | 2.3.4 |  | Keyboard & mouse | Launch it on standar setting, in game go to options, choose control and reassign the key buttons for the action .( i try to launch it on high resolutions ( 1900x1020 etc and crash.... i dont try ingame) |  | [#537](https://github.com/bornaradusin/PC5/discussions/537) by evilyashiro666-art, 2026-11-07 |
 | Blood: Flesh Supply | ✅ Works perfectly | 2.2.2 | GOG | Xbox controller |  |  | [#528](https://github.com/bornaradusin/PC5/discussions/528) by WolfgarDrastic, 2026-11-06 |
 | Bloodstained: Ritual of the Night | ✅ Works perfectly | 2.0.3 |  | Xbox controller |  |  | [#198](https://github.com/bornaradusin/PC5/discussions/198) by amazps123-cpu, 2026-10-31 |
