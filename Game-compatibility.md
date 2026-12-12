@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 446, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 26, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 447, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 26, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -407,6 +407,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Quantum Break | ✅ Works perfectly | 2.4.2 |  |  |  |  | [#711](https://github.com/bornaradusin/PC5/issues/711) by Bablegumum, 2026-11-17; also [#187](https://github.com/bornaradusin/PC5/discussions/187) ✅ Works perfectly; issue [#522](https://github.com/bornaradusin/PC5/issues/522) fixed; issue [#470](https://github.com/bornaradusin/PC5/issues/470) fixed; issue [#457](https://github.com/bornaradusin/PC5/issues/457) fixed; issue [#167](https://github.com/bornaradusin/PC5/issues/167) fixed |
 | Quarantine Zone The Last Check | 🟡 Playable with issues | 2.3.4 | Steam, 2.0.1.2567 | Xbox controller | 1440p - 30fps - FSR QUALIT - High preset | Don't turn on ray tracing = game crash | [#510](https://github.com/bornaradusin/PC5/discussions/510) by nyksca, 2026-11-06 |
 | Queens Domain | ✅ Works perfectly | 2.3.6 |  | None | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#578](https://github.com/bornaradusin/PC5/discussions/578) by cerci123, 2026-11-08; also [#523](https://github.com/bornaradusin/PC5/discussions/523) ✅ Works perfectly; also [#547](https://github.com/bornaradusin/PC5/discussions/547) ✅ Works perfectly |
+| Quick Drive | ✅ Works perfectly | 2.6.2 | Quick Drive | DualSense |  |  | [#936](https://github.com/bornaradusin/PC5/discussions/936) by play2free, 2026-12-12 |
 | Race Driver Grid | ✅ Works perfectly | 2.2.2 | Elamigos | Xbox controller | Install OpenAL first with the game launcher setting before playing |  | [#360](https://github.com/bornaradusin/PC5/discussions/360) by narilala100, 2026-11-03 |
 | RE3 | 🧪 Needs testing | 2.1.0 |  |  |  | No reply: another copy or version may run. stopped with an error | [#257](https://github.com/bornaradusin/PC5/issues/257) by Sommerman, 2026-11-01 |
 | Ready or Not | ✅ Works perfectly | 2.6.2 |  | DualSense |  |  | [#931](https://github.com/bornaradusin/PC5/discussions/931) by kd19mm, 2026-12-12 |
