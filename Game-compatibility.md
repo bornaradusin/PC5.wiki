@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 444, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 26, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 445, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 26, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -534,6 +534,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Super street fighter iv arcade edition | ✅ Works perfectly | 2.4.5 | 1.0.0 Nesys | Xbox controller |  |  | [#859](https://github.com/bornaradusin/PC5/discussions/859) by evilyashiro666-art, 2026-12-05 |
 | Tainted Grail Conquest | ✅ Works perfectly | 2.2.5 |  | DualSense |  |  | [#401](https://github.com/bornaradusin/PC5/discussions/401) by Theuniquejimmy, 2026-11-03 |
 | Tainted Grail: The Fall of Avalon | 🟡 Playable with issues | 2.0.3 | v 1.31 Build 26288436 / Excalibur Editi… | Xbox controller | Manage - Steam emulator : off |  | [#194](https://github.com/bornaradusin/PC5/discussions/194) by Saturianin, 2026-10-31 |
+| Tainted.Grail.The.Fall.of.Avalon.v1.31-P2P | ✅ Works perfectly | 2.6.2 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off |  | [#933](https://github.com/bornaradusin/PC5/discussions/933) by cerci123, 2026-12-12 |
 | The Takeover | ✅ Works perfectly | 2.4.5 | Over the seven seas (ovagames, googleit) | Xbox controller | Works great, i finish it without issues | On pc5 settings---->graphics----->StutterFix ON, without it the game had ramdom freezers. | [#788](https://github.com/bornaradusin/PC5/discussions/788) by evilyashiro666-art, 2026-11-27; issue [#361](https://github.com/bornaradusin/PC5/issues/361) needs testing |
 | Takeover 2 | ✅ Works perfectly | 2.3.7 |  | Xbox controller |  | 120FPS | [#614](https://github.com/bornaradusin/PC5/discussions/614) by majkpe, 2026-11-10 |
 | Tales of Eternia Remastered | ✅ Works perfectly | 1.8.5 |  | None |  | Takes awhile to install and looks like it hangs due to 30000 small files. | [#106](https://github.com/bornaradusin/PC5/discussions/106) by Theuniquejimmy, 2026-10-27 |
