@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 450, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 26, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 451, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -113,7 +113,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Clive Barker's Jericho | ✅ Works perfectly | 2.1.7 |  |  |  |  | [#301](https://github.com/bornaradusin/PC5/issues/301) by ronancostapereira, 2026-11-02 |
 | Clockwork Ambrosia | 🟡 Playable with issues | 2.3.7 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#541](https://github.com/bornaradusin/PC5/issues/541) by cerci123, 2026-11-07 |
 | clone hero | 🟡 Playable with issues | 2.0.7 | windows store | Keyboard & mouse | dongle is not detected so I cannot play with the guitar |  | [#223](https://github.com/bornaradusin/PC5/discussions/223) by rilho461-boop, 2026-10-31 |
-| Cloudheim | 🔍 Being looked at | 2.6.2 |  |  |  | ended unexpectedly | [#932](https://github.com/bornaradusin/PC5/issues/932) by cerci123, 2026-12-12 |
+| Cloudheim | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#932](https://github.com/bornaradusin/PC5/issues/932) by cerci123, 2026-12-12 |
 | Colossus Eternal blight | ✅ Works perfectly | 2.3.10 |  | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#639](https://github.com/bornaradusin/PC5/discussions/639) by cerci123, 2026-11-11 |
 | Command & Conquer Remaster | 🟡 Playable with issues | 2.3.11 | v1.153 | Keyboard & mouse | Installs and Boots, but freezes in gameplay. |  | [#645](https://github.com/bornaradusin/PC5/discussions/645) by play2free, 2026-11-12 |
 | Company of Heroes 3 | 🧪 Needs testing | 2.2.9 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#436](https://github.com/bornaradusin/PC5/issues/436) by justfor-coding, 2026-11-04 |
