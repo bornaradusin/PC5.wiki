@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 457, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 458, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -505,6 +505,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Songs of Conquest Yulan | ✅ Works perfectly | 2.1.8 | 1.10.0 | Xbox controller |  |  | [#309](https://github.com/bornaradusin/PC5/discussions/309) by gaoyimin1980, 2026-11-02 |
 | Sons of the Forest | ✅ Works perfectly | 1.9.2 |  |  | Lower texture quality and the other graphics settings in the game's options. | Very demanding: it uses nearly all 8 GB of graphics memory and crashed loading a new game until the graphics were lowered. | [#139](https://github.com/bornaradusin/PC5/issues/139) by marto2183, 2026-10-28 |
 | Sort them Ducks | ✅ Works perfectly | 2.2.5 |  | DualSense |  |  | [#396](https://github.com/bornaradusin/PC5/discussions/396) by Root78, 2026-11-03 |
+| SOULCALIBUR.VI. | ✅ Works perfectly | 2.6.2 | Repack | DualSense | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#955](https://github.com/bornaradusin/PC5/discussions/955) by thvibcuvgcjvj-dot, 2026-12-14 |
 | Souno's Curse | ✅ Works perfectly | 2.3.4 | GOG | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#495](https://github.com/bornaradusin/PC5/discussions/495) by cerci123, 2026-11-05 |
 | Space Channel 5 part 2 | ✅ Works perfectly | 2.0.8 | windows version | None | run framegenerator, because game is running in 30fps |  | [#251](https://github.com/bornaradusin/PC5/discussions/251) by majkpe, 2026-11-01 |
 | Space Marine Máster Crafted Edition | ✅ Works perfectly | 2.08 |  | DualSense |  | 4K 60 is pretty good. | [#246](https://github.com/bornaradusin/PC5/discussions/246) by GuillermoAVeces, 2026-11-01 |
