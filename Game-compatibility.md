@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 462, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 463, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -229,6 +229,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | forza horzion 6 | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | Freezes, or has to be closed | [#233](https://github.com/bornaradusin/PC5/issues/233) by sahedmawlod479-glitch, 2026-11-01 |
 | Friday night funkin: vs impostor legacy | ✅ Works perfectly | 1.6.5 |  | Keyboard & mouse |  | Não mexi em Nada só abri e funcionou perfeitamente Jogo roda em 60 fps ou mais tranquilamente | [#64](https://github.com/bornaradusin/PC5/discussions/64) by TORNADONINJA2215, 2026-10-26 |
 | FUMES | ✅ Works perfectly |  | crack-V0.1 | Xbox controller |  |  | [#451](https://github.com/bornaradusin/PC5/discussions/451) by rifat1616rk-create, 2026-11-04 |
+| Game.of.Thrones.Telltale.All.Episodes | ✅ Works perfectly | 2.6.2 | Repack | DualSense | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#960](https://github.com/bornaradusin/PC5/discussions/960) by thvibcuvgcjvj-dot, 2026-12-14 |
 | Gaming Cafe Simulator | ✅ Works perfectly | 1.9.5 |  | DualSense |  | Gaming Cafe Simulator – PC5 Compatibility Test ✅ Game launches successfully on a jailbroken PS5 using PC5. ✅ Main menu displays correctly. ✅ Gameplay works. ✅ Graphics render correctly. ✅ Game is fully playable during testing. ❌ Keyboard input does not work. Overall: The game works very well on PC5. The only issue encountered was the keyboard not responding. No other problems were observed during testing. Status: Playable with issues (keyboard support). | [#154](https://github.com/bornaradusin/PC5/discussions/154) by manoesabourin488-ui, 2026-10-29 |
 | Garlic | ✅ Works perfectly | 2.6.1 |  | None | 32-bit, draws with DirectX 11; Graphics mode WineD3D; Controller DualSense; Frame generation off; Memory 4 GB; CPU sharing off; Launch options --single-process --in-process-gpu --no-sandbox --disable-gpu-sandbox |  | [#895](https://github.com/bornaradusin/PC5/discussions/895) by tongilomp-commits, 2026-12-09 |
 | Gears 5 | 🏪 Copy needs its store's app | 2.0.8 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#235](https://github.com/bornaradusin/PC5/issues/235) by zinboq-blip, 2026-11-01 |
