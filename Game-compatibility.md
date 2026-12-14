@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 461, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 462, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -123,6 +123,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Connection The Nightmare Within | ✅ Works perfectly | 2.5.2 |  |  |  |  | [#773](https://github.com/bornaradusin/PC5/issues/773) by cerci123, 2026-11-23 |
 | CONSTANCE.exe | ✅ Works perfectly | 2.4.5 | Somewhereonthenet | Xbox controller |  | Run great. | [#753](https://github.com/bornaradusin/PC5/discussions/753) by evilyashiro666-art, 2026-11-21 |
 | Contra evolution | 🧪 Needs testing | 2.3.4 |  |  |  | No reply: another copy or version may run. Return to main pc5 screen and show log error route ^^* | [#500](https://github.com/bornaradusin/PC5/issues/500) by evilyashiro666-art, 2026-11-05 |
+| CONTRA ROGUE CORPS | ✅ Works perfectly | 2.6.2 | Steam | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#959](https://github.com/bornaradusin/PC5/discussions/959) by thvibcuvgcjvj-dot, 2026-12-14 |
 | Cookie cutter | ✅ Works perfectly | 2.2.5 |  | Xbox controller | Works fine. No problem. |  | [#388](https://github.com/bornaradusin/PC5/discussions/388) by cerci123, 2026-11-03 |
 | Cookie.Cutter.Build.13926524 | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 | Game works perfect | [#413](https://github.com/bornaradusin/PC5/discussions/413) by cerci123, 2026-11-04 |
 | Cooking Simulator | ✅ Works perfectly | 2.3.10 |  |  |  |  | [#512](https://github.com/bornaradusin/PC5/issues/512) by Root78, 2026-11-06 |
