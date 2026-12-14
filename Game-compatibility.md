@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 465, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 466, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 3, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -582,7 +582,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Under the Island | ✅ Works perfectly | 1.8.5 |  | DualSense |  |  | [#107](https://github.com/bornaradusin/PC5/discussions/107) by Theuniquejimmy, 2026-10-27 |
 | Unicycle.Together.v1.2.1.0 | 🧪 Needs testing | 2.2.5 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#385](https://github.com/bornaradusin/PC5/issues/385) by joker-zone, 2026-11-03 |
 | Valkyrie Elysium | ✅ Works perfectly | 2.3.6 | (UNKNOWN) | None | Default |  | [#586](https://github.com/bornaradusin/PC5/discussions/586) by Alucard-92, 2026-11-09 |
-| ValorMortis | 🔧 Fix out, needs testing | 2.6.2 |  |  |  | Stops with an error | [#877](https://github.com/bornaradusin/PC5/issues/877) by Bablegumum, 2026-12-08; issue [#761](https://github.com/bornaradusin/PC5/issues/761) doesn't run |
+| ValorMortis | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#877](https://github.com/bornaradusin/PC5/issues/877) by Bablegumum, 2026-12-08; issue [#761](https://github.com/bornaradusin/PC5/issues/761) doesn't run |
 | Vampire Savior Lord of vampire Nesica Live | ✅ Works perfectly | 2.3.4 | 1.0.0 | Xbox controller | Just configure according to jconfig-universe (google it). | https://jconfig-universe.fandom.com/wiki/Vampire_Savior_-_The_Lord_of_Vampire_for_NESiCAxLive | [#847](https://github.com/bornaradusin/PC5/discussions/847) by evilyashiro666-art, 2026-12-04 |
 | VED: Recure | 🟡 Playable with issues | 2.3.13 | Steam (latest version) | Xbox controller | Not much you can tweak for this title. The performance you get is what it is, and it crashes a ton. | Game does not run very well, seems to run around 40-55 FPS regardless of resolution, and stutters a lot during combat. It also crashes a lot, and I mean a lot, to the point that I don't think it's very playable in my opinion. It seems like the crashes are due to a memory leak of some sort. Even at maximum memory allocation in PC5 settings the game would crash. Doesn't seem like a very promising title for PC5 to run. | [#674](https://github.com/bornaradusin/PC5/discussions/674) by ExplodingFistz, 2026-11-14 |
 | Vigil longest night | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 32-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#424](https://github.com/bornaradusin/PC5/discussions/424) by cerci123, 2026-11-04 |
