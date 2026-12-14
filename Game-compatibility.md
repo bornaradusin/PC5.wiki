@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 460, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 461, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -442,6 +442,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Resident Evil 4 Remake | 🏪 Copy needs its store's app | 2.4.5 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#744](https://github.com/bornaradusin/PC5/issues/744) by alimiglo05-beep, 2026-11-21 |
 | RESIDENT EVIL 5 | 🧪 Needs testing | 2.1.8 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#305](https://github.com/bornaradusin/PC5/issues/305) by thinkerbrain68-cpu, 2026-11-02 |
 | Resident evil 7 dx 11 | 🟡 Playable with issues | 2.4.5 |  | Keyboard & mouse | 120fps in 1080 and High settings 60 fps in 1440 and High settings | 120fps in 1080 and High settings 60 fps in 1440 and High settings | [#860](https://github.com/bornaradusin/PC5/discussions/860) by hsydvwhh12-crypto, 2026-12-05 |
+| Resident.Evil.Operation.Raccoon.City.Complete | ✅ Works perfectly | 2.6.2 | Repack | DualSense | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#958](https://github.com/bornaradusin/PC5/discussions/958) by thvibcuvgcjvj-dot, 2026-12-14 |
 | Resident Evil Village | ✅ Works perfectly | 2.6.1 |  |  |  |  | [#861](https://github.com/bornaradusin/PC5/issues/861) by hsydvwhh12-crypto, 2026-12-05 |
 | RESONANCE OF FATE EOE ENHANCED REMASTER | ✅ Works perfectly | 2.2.5 | RUNE | Xbox controller | Nothing special. Runs at 4k - 60fps |  | [#393](https://github.com/bornaradusin/PC5/discussions/393) by JSsantana, 2026-11-03 |
 | RetraceTheLight | ✅ Works perfectly | 2.6.1 |  |  |  |  | [#835](https://github.com/bornaradusin/PC5/issues/835) by cerci123, 2026-12-03; also [#248](https://github.com/bornaradusin/PC5/discussions/248) ✅ Works perfectly |
