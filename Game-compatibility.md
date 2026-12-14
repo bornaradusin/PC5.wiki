@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 463, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 464, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 4, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -487,6 +487,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Shadow of the Tomb Raider | ✅ Works perfectly | 2.2.5 |  | Keyboard & mouse | must use mouse to bypass the settings configuration menu | 120 FPS! | [#453](https://github.com/bornaradusin/PC5/discussions/453) by majkpe, 2026-11-04 |
 | Shadows Of Doubt | 🟡 Playable with issues | 2.3.5 | Steam v42.04 | DualSense |  | The game works perfectly, but it crashes when saving manually | [#564](https://github.com/bornaradusin/PC5/discussions/564) by Kusanagit, 2026-11-07 |
 | Shank 2 | ✅ Works perfectly | 2.4.4 |  | Xbox controller | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#731](https://github.com/bornaradusin/PC5/discussions/731) by S-Mohammad-A, 2026-11-20; also [#727](https://github.com/bornaradusin/PC5/discussions/727) ✅ Works perfectly |
+| Shaolin.vs.Wutang.2.v2023.12.09 | ✅ Works perfectly | 2.6.2 | Steam | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#961](https://github.com/bornaradusin/PC5/discussions/961) by thvibcuvgcjvj-dot, 2026-12-14 |
 | Shattered Divinities | ✅ Works perfectly | 2.3.5 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#548](https://github.com/bornaradusin/PC5/discussions/548) by cerci123, 2026-11-07 |
 | Shattered Galaxy | ✅ Works perfectly | 1.009.008 | sgalaxy.com | Keyboard & mouse |  | Runs perfect, am able to log in fine. | [#394](https://github.com/bornaradusin/PC5/discussions/394) by TheSeverinator, 2026-11-03 |
 | Shattered Pixel Dungeon | ✅ Works perfectly | 1.8.8 |  |  |  | A new game starts from PC5 1.8.8. | [#93](https://github.com/bornaradusin/PC5/issues/93) by Theuniquejimmy, 2026-10-26 |
