@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 467, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 3, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 468, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 3, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -234,7 +234,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Garlic | ✅ Works perfectly | 2.6.1 |  | None | 32-bit, draws with DirectX 11; Graphics mode WineD3D; Controller DualSense; Frame generation off; Memory 4 GB; CPU sharing off; Launch options --single-process --in-process-gpu --no-sandbox --disable-gpu-sandbox |  | [#895](https://github.com/bornaradusin/PC5/discussions/895) by tongilomp-commits, 2026-12-09 |
 | Gears 5 | 🏪 Copy needs its store's app | 2.0.8 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#235](https://github.com/bornaradusin/PC5/issues/235) by zinboq-blip, 2026-11-01 |
 | Gears of War 2 Hollow | ❌ Unresolved: doesn't run | 2.3.11 |  |  |  | stopped with an error | [#667](https://github.com/bornaradusin/PC5/issues/667) by mikeshot, 2026-11-13 |
-| Gears of War E-Day | 🟡 Playable with issues | 2.1.3 |  |  | Video memory 6 GB; TSR Performance or 720p to avoid crashes at 1080p | It runs: the issue says what to set, or what is still wrong. | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28; issue [#867](https://github.com/bornaradusin/PC5/issues/867) open; issue [#652](https://github.com/bornaradusin/PC5/issues/652) doesn't run |
+| Gears of War E-day | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#867](https://github.com/bornaradusin/PC5/issues/867) by brunostefansantos-afk, 2026-12-06; issue [#150](https://github.com/bornaradusin/PC5/issues/150) playable with issues; issue [#652](https://github.com/bornaradusin/PC5/issues/652) doesn't run |
 | Gears of War Redux | 🟡 Playable with issues | 2.4.0 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#668](https://github.com/bornaradusin/PC5/issues/668) by mikeshot, 2026-11-13 |
 | Gears of wars: E-day | 🔍 Being looked at | 2.6.2 |  |  |  | Freezes, or has to be closed | [#964](https://github.com/bornaradusin/PC5/issues/964) by cfg2002, 2026-12-14 |
 | gears tactics | 🏪 Copy needs its store's app | 2.1.1 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#279](https://github.com/bornaradusin/PC5/issues/279) by volko04, 2026-11-01 |
