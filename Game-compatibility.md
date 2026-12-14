@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 466, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 3, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 466, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 3, 🔍 Being looked at 26, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -236,6 +236,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Gears of War 2 Hollow | ❌ Unresolved: doesn't run | 2.3.11 |  |  |  | stopped with an error | [#667](https://github.com/bornaradusin/PC5/issues/667) by mikeshot, 2026-11-13 |
 | Gears of War E-Day | 🟡 Playable with issues | 2.1.3 |  |  | Video memory 6 GB; TSR Performance or 720p to avoid crashes at 1080p | It runs: the issue says what to set, or what is still wrong. | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28; issue [#867](https://github.com/bornaradusin/PC5/issues/867) open; issue [#652](https://github.com/bornaradusin/PC5/issues/652) doesn't run |
 | Gears of War Redux | 🟡 Playable with issues | 2.4.0 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#668](https://github.com/bornaradusin/PC5/issues/668) by mikeshot, 2026-11-13 |
+| Gears of wars: E-day | 🔍 Being looked at | 2.6.2 |  |  |  | Freezes, or has to be closed | [#964](https://github.com/bornaradusin/PC5/issues/964) by cfg2002, 2026-12-14 |
 | gears tactics | 🏪 Copy needs its store's app | 2.1.1 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#279](https://github.com/bornaradusin/PC5/issues/279) by volko04, 2026-11-01 |
 | GetsuFumaDen: Undying Moon | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | Starts, but isn't playable | [#232](https://github.com/bornaradusin/PC5/issues/232) by codyng, 2026-11-01 |
 | GIGASWORD | ✅ Works perfectly | 2.4.5 |  |  |  |  | [#485](https://github.com/bornaradusin/PC5/issues/485) by cerci123, 2026-11-05 |
