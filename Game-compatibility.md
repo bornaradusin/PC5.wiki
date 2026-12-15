@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 469, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 3, 🔍 Being looked at 24, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 469, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 3, 🔍 Being looked at 24, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -394,6 +394,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Painkiller Black Edition | ✅ Works perfectly | 2.3.4 | PainKiller, elamigo google its your fri… | Keyboard & mouse | On PC5 choose the control to "keyboard and mouse" , the game will run windowed low resolution, change it in Options--->Video |  | [#653](https://github.com/bornaradusin/PC5/discussions/653) by evilyashiro666-art, 2026-11-13 |
 | Papers, Please | ✅ Works perfectly | 2.2.2 |  | Keyboard & mouse |  |  | [#348](https://github.com/bornaradusin/PC5/discussions/348) by WolfgarDrastic, 2026-11-03 |
 | Path of Exile 2 | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#905](https://github.com/bornaradusin/PC5/issues/905) by mataide, 2026-12-10 |
+| Phantom blade 0 | 🟡 Playable with issues | 2.6.3 | pc5 2.6.3 | None |  | I reached to chapter 3 and I am facing ram issue alot. I have tried 2.6.3 test 1 but this version does not run the game at all it reaches to s-game logo and exist | [#967](https://github.com/bornaradusin/PC5/discussions/967) by mory-hash, 2026-12-15 |
 | Phantom Blade Zero | ✅ Works perfectly | 2.6.2 | Steam rip | DualSense | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing on | Worked pretty well. Had one crash with out of memory error. Had to add vc redist dlls to system32 folder to get it running | [#935](https://github.com/bornaradusin/PC5/discussions/935) by razkal1, 2026-12-12; also [#918](https://github.com/bornaradusin/PC5/discussions/918) 🟡 Playable with issues; also [#929](https://github.com/bornaradusin/PC5/discussions/929) ✅ Works perfectly; issue [#889](https://github.com/bornaradusin/PC5/issues/889) fixed; issue [#770](https://github.com/bornaradusin/PC5/issues/770) fixed |
 | Phantom Blade Zero 运行的时候提示出错 | ✅ Works perfectly | 2.6.1 |  |  |  |  | [#804](https://github.com/bornaradusin/PC5/issues/804) by gzrainfeng, 2026-11-30 |
 | Pimbolas | ✅ Works perfectly | 2.4.2 |  | DualSense |  | works fine | [#720](https://github.com/bornaradusin/PC5/discussions/720) by xDoughx, 2026-11-19 |
