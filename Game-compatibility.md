@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 468, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 3, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 469, 🟡 Playable with issues 40, 🔧 Fix out, needs testing 3, 🔍 Being looked at 24, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -83,8 +83,8 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Brokenlore unfollow | ✅ Works perfectly | 2.3.7 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#596](https://github.com/bornaradusin/PC5/discussions/596) by cerci123, 2026-11-09 |
 | Broken Sword 3: The Sleeping Dragon | ✅ Works perfectly | 1.6.0 | GOG | DualSense | Just had to map the controls for the Dualsense. | 1920x1080, Max settings, Native 60fps. Save/load working, sound works. | [#128](https://github.com/bornaradusin/PC5/discussions/128) by ReganW0lf, 2026-10-28 |
 | Buckshot Roulette | ✅ Works perfectly | 2.3.6 | 2.2.0.6 |  |  | The game works great out of the box and doesn't need anything changed. It supports Controller and Keyboard & Mouse. | [#204](https://github.com/bornaradusin/PC5/discussions/204) by AmirHAskari, 2026-10-31 |
-| build Matches Steam's current build (appmanifest_454650.acf… | 🔍 Being looked at | 2.6.2 |  |  |  | Closes before showing anything | [#943](https://github.com/bornaradusin/PC5/issues/943) by pineda147al-spec, 2026-12-13 |
-| Bully Scholarship Edition | ✅ Works perfectly | 2.3.5 | ElAmigos, UP1.200 | Xbox controller | PC5 Graphics mode > Alternative Aspect ratio > Keep (change resolution in game settings) Stutter fix > OFF 60FPS =D | 1080p 60FPS =D | [#524](https://github.com/bornaradusin/PC5/discussions/524) by nyksca, 2026-11-06; issue [#965](https://github.com/bornaradusin/PC5/issues/965) open |
+| build Matches Steam's current build (appmanifest_454650.acf… | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#943](https://github.com/bornaradusin/PC5/issues/943) by pineda147al-spec, 2026-12-13 |
+| Bully Scholarship Edition | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#965](https://github.com/bornaradusin/PC5/issues/965) by Bellzers96, 2026-12-14; also [#524](https://github.com/bornaradusin/PC5/discussions/524) ✅ Works perfectly |
 | BULT HuntingSimulator | ✅ Works perfectly | 2.4.2 |  |  |  |  | [#706](https://github.com/bornaradusin/PC5/issues/706) by zolfa-56, 2026-11-17 |
 | Burning sword death sun | 🟡 Playable with issues | 2.4.7 |  |  |  | The opening cinematic doesn't play; skip it, and the game plays well | [#733](https://github.com/bornaradusin/PC5/issues/733) by cerci123, 2026-11-20 |
 | Cairn | ✅ Works perfectly | 2.3.5 | Steam | DualSense |  |  | [#535](https://github.com/bornaradusin/PC5/discussions/535) by JKeyRandom, 2026-11-06 |
@@ -510,7 +510,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Solo Leveling Arise Overdrive | 🏪 Copy needs its store's app | 2.4.3 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#728](https://github.com/bornaradusin/PC5/issues/728) by jgutierrez4201-hash, 2026-11-20 |
 | Somber Echoes | ✅ Works perfectly | 2.4.5 |  | Xbox controller |  |  | [#749](https://github.com/bornaradusin/PC5/discussions/749) by kXmpX, 2026-11-21 |
 | Songs of Conquest Yulan | ✅ Works perfectly | 2.1.8 | 1.10.0 | Xbox controller |  |  | [#309](https://github.com/bornaradusin/PC5/discussions/309) by gaoyimin1980, 2026-11-02 |
-| Sons of the Forest | ✅ Works perfectly | 1.9.2 |  |  | Lower texture quality and the other graphics settings in the game's options. | Very demanding: it uses nearly all 8 GB of graphics memory and crashed loading a new game until the graphics were lowered. | [#139](https://github.com/bornaradusin/PC5/issues/139) by marto2183, 2026-10-28 |
+| Sons of the Forest | ✅ Works perfectly | 1.9.1 |  |  | Lower texture quality and the other graphics settings in the game's options. | Very demanding: it uses nearly all 8 GB of graphics memory and crashed loading a new game until the graphics were lowered. | [#139](https://github.com/bornaradusin/PC5/issues/139) by marto2183, 2026-10-28 |
 | Sort them Ducks | ✅ Works perfectly | 2.2.5 |  | DualSense |  |  | [#396](https://github.com/bornaradusin/PC5/discussions/396) by Root78, 2026-11-03 |
 | SOULCALIBUR.VI. | ✅ Works perfectly | 2.6.2 | Repack | DualSense | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#955](https://github.com/bornaradusin/PC5/discussions/955) by thvibcuvgcjvj-dot, 2026-12-14 |
 | Souno's Curse | ✅ Works perfectly | 2.3.4 | GOG | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#495](https://github.com/bornaradusin/PC5/discussions/495) by cerci123, 2026-11-05 |
