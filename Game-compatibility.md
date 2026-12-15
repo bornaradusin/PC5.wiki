@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 469, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 3, 🔍 Being looked at 24, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
+✅ Works perfectly 469, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 3, 🔍 Being looked at 25, 🧪 Needs testing 42, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 30.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11,6 +11,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | 4am | ✅ Works perfectly | 2.6.2 | 4am | DualSense | works perfectly in low mode reaching 30fps. in high mode, FPS drops down to 20fps. |  | [#937](https://github.com/bornaradusin/PC5/discussions/937) by play2free, 2026-12-12 |
 | Ace Combat Assault Horizon Enhanced Edition | ✅ Works perfectly | 2.0.7 |  | DualSense |  |  | [#217](https://github.com/bornaradusin/PC5/discussions/217) by swizzbeatz, 2026-10-31 |
 | The Adventures of Elliot The Millennium Tales | ❌ Unresolved: doesn't run | 2.3.5 |  |  |  | nothing went wrong that PC5 could see | [#518](https://github.com/bornaradusin/PC5/issues/518) by cerci123, 2026-11-06 |
+| The Adventures-v1.1.0 | 🔍 Being looked at | 2.6.2 |  |  |  | closed before showing anything | [#968](https://github.com/bornaradusin/PC5/issues/968) by tutu7452, 2026-12-15 |
 | Aeterna Lucis | ✅ Works perfectly | 2.6.1 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#840](https://github.com/bornaradusin/PC5/discussions/840) by cerci123, 2026-12-03 |
 | Agent 64 | ✅ Works perfectly | 2.3.7 | Steam v1020 | Xbox controller |  |  | [#598](https://github.com/bornaradusin/PC5/discussions/598) by jei987, 2026-11-09 |
 | Age of Barbarians Chronicles | ✅ Works perfectly | 2.2.2 | GOG | Xbox controller |  |  | [#332](https://github.com/bornaradusin/PC5/discussions/332) by JKeyRandom, 2026-11-02 |
