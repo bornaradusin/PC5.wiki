@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 472, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 3, 🔍 Being looked at 15, 🧪 Needs testing 51, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
+✅ Works perfectly 472, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 2, 🔍 Being looked at 15, 🧪 Needs testing 52, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -548,7 +548,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Sumerian.Six.v1.0.3-P2P | ✅ Works perfectly | 2.4.5 |  |  |  |  | [#580](https://github.com/bornaradusin/PC5/issues/580) by volko04, 2026-11-08 |
 | Sunset Overdrive | ✅ Works perfectly | 2.3.5 | 1.0 | DualSense |  | Just working in steam rip (codex) version! | [#571](https://github.com/bornaradusin/PC5/discussions/571) by Madrugabiel, 2026-11-08 |
 | Super Bomberman Collection | ✅ Works perfectly | 2.4.2 |  | DualSense |  |  | [#717](https://github.com/bornaradusin/PC5/discussions/717) by xDoughx, 2026-11-19 |
-| Superfighters Deluxe | 🔧 Fix out, needs testing | 2.6.2 |  |  |  | stopped with an error | [#868](https://github.com/bornaradusin/PC5/issues/868) by EnzoLex616, 2026-12-06 |
+| Superfighters Deluxe | 🧪 Needs testing | 2.6.2 |  |  |  | No reply: another copy or version may run. stopped with an error | [#868](https://github.com/bornaradusin/PC5/issues/868) by EnzoLex616, 2026-12-06 |
 | Super Mario 3D World Bowsers | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#922](https://github.com/bornaradusin/PC5/issues/922) by cerci123, 2026-12-11 |
 | Super Mario Odyssey | ❌ Unresolved: doesn't run | 2.3.6 |  |  |  | nothing went wrong that PC5 could see | [#572](https://github.com/bornaradusin/PC5/issues/572) by cerci123, 2026-11-08 |
 | Supernatural | ✅ Works perfectly | 2.6.1 |  |  |  |  | [#811](https://github.com/bornaradusin/PC5/issues/811) by cerci123, 2026-11-30 |
