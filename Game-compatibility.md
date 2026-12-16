@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 475, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 2, 🔍 Being looked at 17, 🧪 Needs testing 52, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
+✅ Works perfectly 475, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 2, 🔍 Being looked at 16, 🧪 Needs testing 52, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -201,7 +201,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Escape from ever after | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#417](https://github.com/bornaradusin/PC5/discussions/417) by cerci123, 2026-11-04 |
 | The Escapists 2 | ✅ Works perfectly |  |  | DualSense |  |  | [#558](https://github.com/bornaradusin/PC5/discussions/558) by Kusanagit, 2026-11-07 |
 | Eternal Strands | ✅ Works perfectly | 2.2.4 |  | DualSense |  | 1440p 60fps | [#406](https://github.com/bornaradusin/PC5/discussions/406) by binderclips155, 2026-11-04 |
-| ETS2 | 🔍 Being looked at | 2.6.2 |  |  |  | stopped with an error | [#984](https://github.com/bornaradusin/PC5/issues/984) by nucleusxx, 2026-12-16 |
+| ETS2 | ❌ Unresolved: doesn't run | 2.6.2 |  |  |  | stopped with an error | [#984](https://github.com/bornaradusin/PC5/issues/984) by nucleusxx, 2026-12-16 |
 | Euro Truck Simulator 2 | ✅ Works perfectly | 2.2.2 |  |  |  |  | [#344](https://github.com/bornaradusin/PC5/issues/344) by AC-Lover, 2026-11-03; also [#237](https://github.com/bornaradusin/PC5/discussions/237) 🟡 Playable with issues; also [#608](https://github.com/bornaradusin/PC5/discussions/608) 🟡 Playable with issues; issue [#621](https://github.com/bornaradusin/PC5/issues/621) playable with issues; issue [#609](https://github.com/bornaradusin/PC5/issues/609) playable with issues |
 | The Expanse: A Telltale Series | ✅ Works perfectly | 2.3.5 |  | Xbox controller | You need to activate Stutter Fix or it will freeze from time to time. | At max settings, you will get 45-60 fps, but it feels a little bit stuttery even with VRR. I think it works beter with framegen 40->120Hz. Audio clips sometimes but I don't know if the game is like that. | [#549](https://github.com/bornaradusin/PC5/discussions/549) by GuillermoAVeces, 2026-11-07 |
 | Expeditions.Samurai.Early.Access | 🧪 Needs testing | 2.3.4 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#480](https://github.com/bornaradusin/PC5/issues/480) by volko04, 2026-11-05 |
@@ -437,7 +437,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Red dead redemption | ✅ Works perfectly |  |  | Xbox controller |  |  | [#196](https://github.com/bornaradusin/PC5/discussions/196) by abdelalidzbmch-crypto, 2026-10-31 |
 | Red Dead Redemption 2 | 🔧 Fix out, needs testing | 2.6.2 |  |  |  | Closed before showing anything. Both builds end with: Its programs kept starting each other: 3 hand-offs in a row. | [#874](https://github.com/bornaradusin/PC5/issues/874) by jass4l, 2026-12-07 |
 | Rehaunted | ✅ Works perfectly | 2.3.0 |  |  |  |  | [#429](https://github.com/bornaradusin/PC5/issues/429) by cerci123, 2026-11-04 |
-| Remothered: Red Nun's Legacy | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#888](https://github.com/bornaradusin/PC5/issues/888) by Bablegumum, 2026-12-09 |
+| Remothered: Red Nun's Legacy | ✅ Works perfectly | 2.6.2 |  |  |  | Runs on PC5 2.6.2; see this issue for details on how to get the game running. | [#888](https://github.com/bornaradusin/PC5/issues/888) by Bablegumum, 2026-12-09 |
 | Renegade Ops | ✅ Works perfectly | 2.6.1 | steam | Xbox controller | 32-bit, draws with DirectX 10; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | if you get error unpack the game exe file with steamless by atom0s then choose unpacked game exe | [#828](https://github.com/bornaradusin/PC5/discussions/828) by volko04, 2026-12-02 |
 | REPLACED | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#421](https://github.com/bornaradusin/PC5/discussions/421) by cerci123, 2026-11-04; also [#125](https://github.com/bornaradusin/PC5/discussions/125) ✅ Works perfectly |
 | REPO | 🔍 Being looked at | 2.6.2 |  |  |  | nothing went wrong that PC5 could see | [#865](https://github.com/bornaradusin/PC5/issues/865) by hajenheli99-prog, 2026-12-06 |
