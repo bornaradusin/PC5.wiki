@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 472, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 3, 🔍 Being looked at 19, 🧪 Needs testing 47, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
+✅ Works perfectly 472, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 3, 🔍 Being looked at 18, 🧪 Needs testing 48, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -290,7 +290,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Isle of reveries | ❌ Unresolved: doesn't run | 2.1.9 |  |  |  | Closes before showing anything | [#317](https://github.com/bornaradusin/PC5/issues/317) by cerci123, 2026-11-02 |
 | ittle dew 2 | ✅ Works perfectly | 2.1.7 |  |  |  |  | [#286](https://github.com/bornaradusin/PC5/issues/286) by cerci123, 2026-11-01 |
 | Jett: The Far Shore + Given Time | ✅ Works perfectly | 2.0.7 | Build.11026697 | DualSense |  | https://streamable.com/xds8yy game detects dualsense, runs mostly 60 fps sometimes 45-50 fps https://imgup.uk/v/qAahMbGk | [#220](https://github.com/bornaradusin/PC5/discussions/220) by volko04, 2026-10-31 |
-| Just Cause 2 | 🔍 Being looked at | 2.6.1 |  |  |  | closed before showing anything | [#819](https://github.com/bornaradusin/PC5/issues/819) by tongilomp-commits, 2026-12-01 |
+| Just Cause 2 | 🧪 Needs testing | 2.6.1 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#819](https://github.com/bornaradusin/PC5/issues/819) by tongilomp-commits, 2026-12-01 |
 | Katana Zero | ✅ Works perfectly | 2.0.8 | windows version | Xbox controller |  |  | [#250](https://github.com/bornaradusin/PC5/discussions/250) by majkpe, 2026-11-01 |
 | Keeper | ✅ Works perfectly | 1.4.0 | 5.5.4.0 | Xbox controller |  |  | [#199](https://github.com/bornaradusin/PC5/discussions/199) by 1crossover, 2026-10-31 |
 | Kenshi | 🟡 Playable with issues | 2.3.8 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#566](https://github.com/bornaradusin/PC5/issues/566) by LYR1C9, 2026-11-07 |
