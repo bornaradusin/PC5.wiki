@@ -2,13 +2,14 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 473, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 2, 🔍 Being looked at 15, 🧪 Needs testing 53, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
+✅ Works perfectly 473, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 2, 🔍 Being looked at 16, 🧪 Needs testing 53, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 007 First Light | ✅ Works perfectly | 2.1.0 |  | Xbox controller | Tested configuration: 1. Start `Retail/007FirstLight.exe`. 2. Graphics API: **Auto**. 3. Resolution: **1920 × 1080**. 4. Frame generation: **On**. 5. CPU sharing: **Off**. 6. Memory: **Auto**. No additional launch arguments. | - **Gameplay:** introduction passed, shader compilation completed and a gameplay session tested. No issues reported during that section. - **Sound:** working. - **Resolution:** 1920 × 1080. - **Performance:** frame generation enabled; FPS and test duration 60 fps. - **Save/load:** not yet confirmed. - **Setup:** PS5 firmware 10.60. | [#258](https://github.com/bornaradusin/PC5/discussions/258) by swizzbeatz, 2026-11-01 |
 | 2XKO 1.3.3c | ✅ Works perfectly | 2.6.1 |  |  |  |  | [#803](https://github.com/bornaradusin/PC5/issues/803) by Jagerwolfenr, 2026-11-29 |
 | 4am | ✅ Works perfectly | 2.6.2 | 4am | DualSense | works perfectly in low mode reaching 30fps. in high mode, FPS drops down to 20fps. |  | [#937](https://github.com/bornaradusin/PC5/discussions/937) by play2free, 2026-12-12 |
+| AC Black Flag Resynced | 🔍 Being looked at | 2.6.2 |  |  |  | closed before showing anything | [#976](https://github.com/bornaradusin/PC5/issues/976) by GallettaDiRiso, 2026-12-16 |
 | Ace Combat Assault Horizon Enhanced Edition | ✅ Works perfectly | 2.0.7 |  | DualSense |  |  | [#217](https://github.com/bornaradusin/PC5/discussions/217) by swizzbeatz, 2026-10-31 |
 | The Adventures of Elliot The Millennium Tales | ❌ Unresolved: doesn't run | 2.3.5 |  |  |  | nothing went wrong that PC5 could see | [#518](https://github.com/bornaradusin/PC5/issues/518) by cerci123, 2026-11-06 |
 | The Adventures-v1.1.0 | 🔍 Being looked at | 2.6.2 |  |  |  | closed before showing anything | [#968](https://github.com/bornaradusin/PC5/issues/968) by tutu7452, 2026-12-15 |
