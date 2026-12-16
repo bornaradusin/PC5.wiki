@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 475, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 2, 🔍 Being looked at 16, 🧪 Needs testing 53, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
+✅ Works perfectly 475, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 2, 🔍 Being looked at 17, 🧪 Needs testing 52, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -439,7 +439,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Remothered: Red Nun's Legacy | 🔍 Being looked at | 2.6.2 |  |  |  | Closes before showing anything | [#888](https://github.com/bornaradusin/PC5/issues/888) by Bablegumum, 2026-12-09 |
 | Renegade Ops | ✅ Works perfectly | 2.6.1 | steam | Xbox controller | 32-bit, draws with DirectX 10; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | if you get error unpack the game exe file with steamless by atom0s then choose unpacked game exe | [#828](https://github.com/bornaradusin/PC5/discussions/828) by volko04, 2026-12-02 |
 | REPLACED | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#421](https://github.com/bornaradusin/PC5/discussions/421) by cerci123, 2026-11-04; also [#125](https://github.com/bornaradusin/PC5/discussions/125) ✅ Works perfectly |
-| REPO | 🧪 Needs testing | 2.6.2 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#865](https://github.com/bornaradusin/PC5/issues/865) by hajenheli99-prog, 2026-12-06 |
+| REPO | 🔍 Being looked at | 2.6.2 |  |  |  | nothing went wrong that PC5 could see | [#865](https://github.com/bornaradusin/PC5/issues/865) by hajenheli99-prog, 2026-12-06 |
 | requien | 🧪 Needs testing | 1.6.5 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#62](https://github.com/bornaradusin/PC5/issues/62) by TORNADONINJA2215, 2026-10-26 |
 | Resident Evil 0 | ✅ Works perfectly | 2.1.0 | GOG 1.0 GOG HotFix | Xbox controller |  | All controllers work. Tested at 1920x1080, Max settings, 60FPS native. | [#256](https://github.com/bornaradusin/PC5/discussions/256) by ReganW0lf, 2026-11-01 |
 | Resident Evil (1996) | ✅ Works perfectly | 1.9.8 | GOG v1.0 Hotfix 4 | DualSense | 1.Fixed damaged-data error by importing the complete HKCU\Software\CAPCOM\RESIDENT EVIL registry settings from a working Windows installation into PC5's user.reg, changing Install Path to C:\Games\Resident Evil\. 2.Added the following to user.reg to fix black vertical screen line and off-centre videos: [Software\\Wine\\AppDefaults\\ResidentEvil.exe\\DllOverrides] "ddraw"="native,builtin" | 30 FPS, DualSense working, save/load working, videos and gameplay displaying correctly. | [#174](https://github.com/bornaradusin/PC5/discussions/174) by ReganW0lf, 2026-10-30 |
