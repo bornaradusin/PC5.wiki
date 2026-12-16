@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 475, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 2, 🔍 Being looked at 16, 🧪 Needs testing 52, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
+✅ Works perfectly 475, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 2, 🔍 Being looked at 16, 🧪 Needs testing 52, 🤖 Works (automatic) 0, 🤖 Reaches its menu (automatic) 0, 🤖 Starts (automatic) 0, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -641,3 +641,5 @@ Which games run in PC5: the games players report running, from the [Game compati
 | 夏日狂想曲 Summer Memories | ✅ Works perfectly | 2.3.13 |  |  |  |  | [#610](https://github.com/bornaradusin/PC5/issues/610) by Zhuwenxue2002, 2026-11-10 |
 
 A game that crashes, doesn't start or isn't playable: open an [issue](https://github.com/bornaradusin/PC5/issues/new/choose) with its log (PC5's **Report on GitHub** writes one for you). The game shows as being looked at while the issue is open (or as a fix out, needing testing, once a PC5 that should fix it is out), then as working perfectly once the issue is closed as completed, or as unresolved (it doesn't run) once it is closed as not planned. A copy of a game that needs its store's app running (Steam, the Xbox app or another), which PC5 can't do, shows as such: another copy of it may run. A game that runs anti-cheat (Easy Anti-Cheat, BattlEye or its own) shows as **anti-cheat: can't run**: anti-cheat needs Windows' own kernel, which the PS5 doesn't have, so no copy of it runs. An issue whose reporter doesn't answer for two days is closed, and the game shows as needing testing: it didn't run for them, but another copy or version of it may. Tested it? Reply on the issue, or open a new one with your log. A game has one row: the best result anyone has had with it (a game that runs for one player can run, given the right copy or version), with its other reports and issues named beside it.
+
+**Automatic results.** PC5 can share how each game ran on a console (Settings › Network › Share game results: no names, accounts or serials). A row's *Auto* line counts the consoles that got the game to start, to its menu, and played it (about 10 minutes of play); a 🤖 row is a game no player has reported yet, from those results alone. A game that fails on several consoles gets an issue opened by itself. 🏅 Verified means the game was tested by hand.
