@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 473, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 2, 🔍 Being looked at 16, 🧪 Needs testing 53, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
+✅ Works perfectly 474, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 2, 🔍 Being looked at 16, 🧪 Needs testing 53, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 31.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -590,6 +590,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | UFO 50 | ✅ Works perfectly | 2.6.1 |  | None | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off |  | [#894](https://github.com/bornaradusin/PC5/discussions/894) by tongilomp-commits, 2026-12-09 |
 | Under the Island | ✅ Works perfectly | 1.8.5 |  | DualSense |  |  | [#107](https://github.com/bornaradusin/PC5/discussions/107) by Theuniquejimmy, 2026-10-27 |
 | Unicycle.Together.v1.2.1.0 | 🧪 Needs testing | 2.2.5 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#385](https://github.com/bornaradusin/PC5/issues/385) by joker-zone, 2026-11-03 |
+| UnrealTournament2004 | ✅ Works perfectly | 2.6.2 |  | Keyboard & mouse | 64-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Look very nice and my Nostalgie Heart is gone crasy | [#978](https://github.com/bornaradusin/PC5/discussions/978) by bloodydevil45-max, 2026-12-16 |
 | Valkyrie Elysium | ✅ Works perfectly | 2.3.6 | (UNKNOWN) | None | Default |  | [#586](https://github.com/bornaradusin/PC5/discussions/586) by Alucard-92, 2026-11-09 |
 | ValorMortis | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#877](https://github.com/bornaradusin/PC5/issues/877) by Bablegumum, 2026-12-08; issue [#761](https://github.com/bornaradusin/PC5/issues/761) doesn't run |
 | Vampire Savior Lord of vampire Nesica Live | ✅ Works perfectly | 2.3.4 | 1.0.0 | Xbox controller | Just configure according to jconfig-universe (google it). | https://jconfig-universe.fandom.com/wiki/Vampire_Savior_-_The_Lord_of_Vampire_for_NESiCAxLive | [#847](https://github.com/bornaradusin/PC5/discussions/847) by evilyashiro666-art, 2026-12-04 |
