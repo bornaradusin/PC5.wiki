@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 482, 🟡 Playable with issues 43, 🔧 Fix out, needs testing 2, 🔍 Being looked at 16, 🧪 Needs testing 53, 🤖 Works (automatic) 0, 🤖 Reaches its menu (automatic) 0, 🤖 Starts (automatic) 0, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
+✅ Works perfectly 482, 🟡 Playable with issues 43, 🔧 Fix out, needs testing 2, 🔍 Being looked at 17, 🧪 Needs testing 53, 🤖 Works (automatic) 0, 🤖 Reaches its menu (automatic) 0, 🤖 Starts (automatic) 0, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -575,6 +575,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | TCG CARD SHOP SIMULATOR | ✅ Works perfectly | 1.9.4 | 1.04 | DualSense |  | Status: Works perfectly ✅ Tested TCG Card Shop Simulator on a jailbroken PS5 using PC5 v1.8.0 (firmware 13.59). * ✅ Game launches successfully. * ✅ Main menu displays correctly. * ✅ DualSense controller works. * ✅ Gameplay works. * ✅ Shop interactions work. * ✅ Saving and loading work. * ✅ No issues encountered during testing. * ✅ Game executable can launch without the Steam client on Windows. Overall: Fully playable on PC5. All tested features are working correctly. Performance: No exact FPS measurements recorded. | [#152](https://github.com/bornaradusin/PC5/discussions/152) by manoesabourin488-ui, 2026-10-28 |
 | TEKKEN.7 | ✅ Works perfectly | 2.6.2 | Repack | DualSense | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#954](https://github.com/bornaradusin/PC5/discussions/954) by thvibcuvgcjvj-dot, 2026-12-14 |
 | Tekken 8 | ✅ Works perfectly | 2.3.10 | Elamigos | Xbox controller |  |  | [#643](https://github.com/bornaradusin/PC5/discussions/643) by narilala100, 2026-11-12 |
+| TellTale Launcher.exe | 🔍 Being looked at | 2.6.2 |  |  |  | What PC5 saw: nothing went wrong that PC5 could see | [#994](https://github.com/bornaradusin/PC5/issues/994) by MeinStuff, 2026-12-17 |
 | Test Drive Unlimited 2 | ❌ Unresolved: doesn't run | 2.3.10 |  |  |  | Log: log-2026-11-11_20-33_test-drive-unlimited-2.zip | [#632](https://github.com/bornaradusin/PC5/issues/632) by japansirvar5-beep, 2026-11-11 |
 | The Thaumaturge | ✅ Works perfectly | 2.4.6 | Steam | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Launch options -dx11 | Add Launch option on pc5 web page write -dx11 and save | [#758](https://github.com/bornaradusin/PC5/discussions/758) by volko04, 2026-11-22; issue [#458](https://github.com/bornaradusin/PC5/issues/458) fixed |
 | Them & Us | ✅ Works perfectly | 2.4.1 |  |  |  |  | [#664](https://github.com/bornaradusin/PC5/issues/664) by cerci123, 2026-11-13 |
