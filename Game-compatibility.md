@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 495, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 2, 🔍 Being looked at 15, 🧪 Needs testing 57, 🤖 Works (automatic) 3, 🤖 Reaches its menu (automatic) 3, 🤖 Starts (automatic) 1, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 33.
+✅ Works perfectly 496, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 2, 🔍 Being looked at 14, 🧪 Needs testing 57, 🤖 Works (automatic) 3, 🤖 Reaches its menu (automatic) 4, 🤖 Starts (automatic) 1, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 33.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -231,7 +231,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Fear The Timeloop | ✅ Works perfectly | 2.3.11 |  |  |  |  | [#574](https://github.com/bornaradusin/PC5/issues/574) by cerci123, 2026-11-08 |
 | Final Fantasy VII Remake Intergrade | ✅ Works perfectly | 2.3.1 |  | DualSense | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off | Perfeito | [#464](https://github.com/bornaradusin/PC5/discussions/464) by Darckbreaker, 2026-11-05 |
 | FINAL FANTASY IX | ✅ Works perfectly | 2.2.5 |  | Keyboard & mouse | I’ve run into two different issues while playing <img width="4096" height="3072" alt="IMG_20261104_110019" src="https://github.com/user-attachments/assets/6800c69e-44ee-4c52-bba8-c70a20485ed8" /> with the high‑res mod. When I pick keyboard and mouse mode: the launcher pops up as shown in the screenshot. I can get into the game fine with the mouse, but there’s duplicate input mapping. If I press a direction key, the character keeps running non‑stop in that direction. I suspect there’s a conflict between the game’s own inputs and PC5’s key mapping. When I choose Xbox controller mode: the launcher screen goes black. None of the controller buttons respond. If I use the shortcut to back out to the main menu, I can briefly catch a flash of the launcher before it disappears. I spent the whole morning testing this. Thank you again for all your hard work! <img width="4096" height="3072" alt="IMG_20261104_110019" src="https://github.com/user-attachments/assets/a917e45e-05fb-4918-bb6e-cb86298b4b54" /> |  | [#428](https://github.com/bornaradusin/PC5/discussions/428) by cupben, 2026-11-04 |
-| FINAL FANTASY RESONANCE | 🔍 Being looked at<br><sub>Auto: played on 1 console</sub> | 2.6.1 |  |  |  | closed before showing anything | [#903](https://github.com/bornaradusin/PC5/issues/903) by wxtye, 2026-12-10 |
+| FINAL FANTASY RESONANCE | ✅ Works perfectly<br><sub>Auto: played on 1 console</sub> | 2.6.2 |  |  |  |  | [#903](https://github.com/bornaradusin/PC5/issues/903) by wxtye, 2026-12-10 |
 | Final Fantasy XIII | ✅ Works perfectly | 2.3.6 | (UNKNOWN) | None | Default |  | [#587](https://github.com/bornaradusin/PC5/discussions/587) by Alucard-92, 2026-11-09 |
 | Final Fantasy XV | ❌ Unresolved: doesn't run |  |  |  |  | Closes before showing anything | [#891](https://github.com/bornaradusin/PC5/issues/891) by SRFNSS, 2026-12-09 |
 | FINAL.FANTASY.X.X2.HD.Remaster | ✅ Works perfectly | 2.6.2 | Repack | DualSense | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#952](https://github.com/bornaradusin/PC5/discussions/952) by thvibcuvgcjvj-dot, 2026-12-13 |
@@ -670,6 +670,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Yu-Gi-Oh Forbidden Memories Recompiled | ✅ Works perfectly | 2.2.1 |  |  |  |  | [#163](https://github.com/bornaradusin/PC5/issues/163) by cucurus123, 2026-10-29 |
 | Yu gi oh power of chaos | 🧪 Needs testing |  |  |  |  | No reply: another copy or version may run. Starts, but isn't playable | [#678](https://github.com/bornaradusin/PC5/issues/678) by Howzer-00, 2026-11-14 |
 | zelda tears of the kingdom (switch) | ❌ Unresolved: doesn't run | 2.2.2 |  |  |  | Closes before showing anything | [#352](https://github.com/bornaradusin/PC5/issues/352) by perry2323, 2026-11-03 |
+| Zenonia | 🤖 Reaches its menu (automatic) |  |  |  |  |  | Auto: menu on 1 console, newest 2026-12-19 |
 | Zexion | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#425](https://github.com/bornaradusin/PC5/discussions/425) by cerci123, 2026-11-04 |
 | 夏日狂想曲 Summer Memories | ✅ Works perfectly | 2.3.13 |  |  |  |  | [#610](https://github.com/bornaradusin/PC5/issues/610) by Zhuwenxue2002, 2026-11-10 |
 
