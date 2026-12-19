@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 496, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 2, 🔍 Being looked at 14, 🧪 Needs testing 57, 🤖 Works (automatic) 3, 🤖 Reaches its menu (automatic) 4, 🤖 Starts (automatic) 1, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 33.
+✅ Works perfectly 496, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 2, 🔍 Being looked at 15, 🧪 Needs testing 56, 🤖 Works (automatic) 3, 🤖 Reaches its menu (automatic) 4, 🤖 Starts (automatic) 1, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 33.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -360,7 +360,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Mega Man Regenesis | ✅ Works perfectly | 1.0 | 1.0.5 | DualSense |  |  | [#80](https://github.com/bornaradusin/PC5/discussions/80) by jei987, 2026-10-26; also [#658](https://github.com/bornaradusin/PC5/discussions/658) 🟡 Playable with issues |
 | MegaMan Unlimited | ✅ Works perfectly | 2.6.1 |  | None | 32-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#893](https://github.com/bornaradusin/PC5/discussions/893) by tongilomp-commits, 2026-12-09 |
 | Mega Man X Regenesis | ✅ Works perfectly | 2.0.3 |  |  |  | Works from PC5 2.0.3, which fixed Godot's OpenGL window. | [#142](https://github.com/bornaradusin/PC5/issues/142) by eVenom, 2026-10-28 |
-| Metal Gear | 🧪 Needs testing | 2.6.2 |  |  |  | No reply: another copy or version may run. Closes before showing anything | [#912](https://github.com/bornaradusin/PC5/issues/912) by FullTimeAttacker, 2026-12-11 |
+| Metal Gear | 🔍 Being looked at | 2.6.2 |  |  |  | Closes before showing anything | [#912](https://github.com/bornaradusin/PC5/issues/912) by FullTimeAttacker, 2026-12-11 |
 | MetalGearOnline2 | ✅ Works perfectly | 2.2.2 | 2.18.8 | DualSense |  |  | [#328](https://github.com/bornaradusin/PC5/discussions/328) by s7007-sudo, 2026-11-02 |
 | Metal Gear Rising: Revengeance | ✅ Works perfectly | 2.1.2 | windows version | Xbox controller |  |  | [#284](https://github.com/bornaradusin/PC5/discussions/284) by majkpe, 2026-11-01 |
 | Metal Slug SB Fanthology | ✅ Works perfectly | 2.3.4 | Gamejolt last version | Xbox controller | Default settings. | Run excelent, no issues present. | [#641](https://github.com/bornaradusin/PC5/discussions/641) by evilyashiro666-art, 2026-11-12 |
