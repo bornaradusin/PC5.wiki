@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 490, 🟡 Playable with issues 43, 🔧 Fix out, needs testing 2, 🔍 Being looked at 23, 🧪 Needs testing 53, 🤖 Works (automatic) 3, 🤖 Reaches its menu (automatic) 3, 🤖 Starts (automatic) 0, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
+✅ Works perfectly 490, 🟡 Playable with issues 43, 🔧 Fix out, needs testing 2, 🔍 Being looked at 22, 🧪 Needs testing 53, 🤖 Works (automatic) 3, 🤖 Reaches its menu (automatic) 3, 🤖 Starts (automatic) 0, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 33.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -649,7 +649,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Wrap House Simulator | ✅ Works perfectly | 1.4.9 |  | DualSense |  | Wrap House Simulator fonctionne parfaitement sur PS5 jailbreakée ! 🎮 Le jeu se lance sans problème, tourne de manière fluide et fonctionne comme prévu. Aucun bug, aucun crash ni ralentissement constaté. Une expérience de jeu impeccable sur PS5 ! | [#158](https://github.com/bornaradusin/PC5/discussions/158) by manoesabourin488-ui, 2026-10-29 |
 | Wreckfest 2 | ✅ Works perfectly |  | Crack-V2025.07.01 | DualSense | Runs flawlessly with sharp, Full HD graphics, even on low system settings. |  | [#382](https://github.com/bornaradusin/PC5/discussions/382) by rifat1616rk-create, 2026-11-03 |
 | XCOM - Chimera Squad | ✅ Works perfectly | 2.6.0 | repack | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#823](https://github.com/bornaradusin/PC5/discussions/823) by volko04, 2026-12-02; issue [#799](https://github.com/bornaradusin/PC5/issues/799) fixed |
-| X-Men Origins Wolverine | 🔍 Being looked at | 2.3.4 |  |  |  | stopped with an error | [#490](https://github.com/bornaradusin/PC5/issues/490) by eVenom, 2026-11-05 |
+| X-Men Origins Wolverine | ❌ Unresolved: doesn't run | 2.3.4 |  |  |  | stopped with an error | [#490](https://github.com/bornaradusin/PC5/issues/490) by eVenom, 2026-11-05 |
 | xPC1_DiabloII_v3.3.94995 | 🔍 Being looked at | 2.6.3 |  |  |  | closed before showing anything | [#996](https://github.com/bornaradusin/PC5/issues/996) by kraddk, 2026-12-17 |
 | xPC1_Into the Dead_v0.20.1.23682 | 🔍 Being looked at | 2.6.3 |  |  |  | closed before showing anything | [#1000](https://github.com/bornaradusin/PC5/issues/1000) by kraddk, 2026-12-17 |
 | xPC4_Minecraft Dungeons II Deluxe Edition_v1.2.2.0 | 🔍 Being looked at | 2.6.3 |  |  |  | closed before showing anything | [#998](https://github.com/bornaradusin/PC5/issues/998) by kraddk, 2026-12-17 |
