@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 493, 🟡 Playable with issues 43, 🔧 Fix out, needs testing 2, 🔍 Being looked at 15, 🧪 Needs testing 57, 🤖 Works (automatic) 3, 🤖 Reaches its menu (automatic) 3, 🤖 Starts (automatic) 1, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 33.
+✅ Works perfectly 494, 🟡 Playable with issues 42, 🔧 Fix out, needs testing 2, 🔍 Being looked at 15, 🧪 Needs testing 57, 🤖 Works (automatic) 3, 🤖 Reaches its menu (automatic) 4, 🤖 Starts (automatic) 1, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 33.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -475,7 +475,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Resident Evil 4 2023 | ✅ Works perfectly | 2.8.5 |  | Keyboard & mouse |  |  | [#930](https://github.com/bornaradusin/PC5/discussions/930) by hsydvwhh12-crypto, 2026-12-12; issue [#757](https://github.com/bornaradusin/PC5/issues/757) playable with issues |
 | Resident Evil 4 Remake | 🏪 Copy needs its store's app | 2.4.5 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#744](https://github.com/bornaradusin/PC5/issues/744) by alimiglo05-beep, 2026-11-21 |
 | RESIDENT EVIL 5 | 🧪 Needs testing | 2.1.8 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#305](https://github.com/bornaradusin/PC5/issues/305) by thinkerbrain68-cpu, 2026-11-02 |
-| Resident evil 7 dx 11 | 🟡 Playable with issues | 2.4.5 |  | Keyboard & mouse | 120fps in 1080 and High settings 60 fps in 1440 and High settings | 120fps in 1080 and High settings 60 fps in 1440 and High settings | [#860](https://github.com/bornaradusin/PC5/discussions/860) by hsydvwhh12-crypto, 2026-12-05 |
+| Resident evil 7 dx 11 | ✅ Works perfectly | 2.4.5 |  | Keyboard & mouse | 120fps in 1080 and High settings 60 fps in 1440 and High settings | 120fps in 1080 and High settings 60 fps in 1440 and High settings Update (2026-12-05, from the reporter's comment below): the game has been fixed and now works perfectly. | [#860](https://github.com/bornaradusin/PC5/discussions/860) by hsydvwhh12-crypto, 2026-12-05 |
 | Resident.Evil.Operation.Raccoon.City.Complete | ✅ Works perfectly | 2.6.2 | Repack | DualSense | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#958](https://github.com/bornaradusin/PC5/discussions/958) by thvibcuvgcjvj-dot, 2026-12-14 |
 | Resident Evil Requiem | 🔍 Being looked at | 2.6.3 |  |  |  | closed before showing anything | [#971](https://github.com/bornaradusin/PC5/issues/971) by 123hala124-maker, 2026-12-15 |
 | Resident Evil Village | ✅ Works perfectly | 2.6.1 |  |  |  |  | [#861](https://github.com/bornaradusin/PC5/issues/861) by hsydvwhh12-crypto, 2026-12-05 |
@@ -510,6 +510,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | ScummVM 2026.4.0 with sdl3.dll | ✅ Works perfectly | 2.6.3-test10 |  |  | Button mapping: Triangle → F5 (Circle + Triangle opens ScummVM's full menu) | Keep your games in a folder outside ScummVM's prefix (for example /data/scummvm-roms): Wine hides a program's own prefix from it. | [#973](https://github.com/bornaradusin/PC5/issues/973) by MeinStuff, 2026-12-16 |
 | Seafarer.The.Ship.Sim | ✅ Works perfectly | 2.4.7 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation on; Memory Auto; CPU sharing off |  | [#769](https://github.com/bornaradusin/PC5/discussions/769) by bigdog2049, 2026-11-23 |
 | Seafarer : the ship simulator | ✅ Works perfectly | 2.4.7 |  | Xbox controller |  |  | [#768](https://github.com/bornaradusin/PC5/discussions/768) by bigdog2049, 2026-11-23 |
+| Sealed Bite | 🤖 Reaches its menu (automatic) |  |  |  |  |  | Auto: menu on 1 console, newest 2026-12-19 |
 | SecretsOfGrindea | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 32-bit, draws with Windows; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#422](https://github.com/bornaradusin/PC5/discussions/422) by cerci123, 2026-11-04 |
 | Sekiro | 🟡 Playable with issues | 2.4.0 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#650](https://github.com/bornaradusin/PC5/issues/650) by youmessaoudi007-hub, 2026-11-12 |
 | Sekiro shadows die twice | ✅ Works perfectly | 2.1.1 | Steam (Cracked), 1.06 | None |  | It works perfectly at 2K resolution with the highest settings. | [#278](https://github.com/bornaradusin/PC5/discussions/278) by HusseinBakkal, 2026-11-01 |
