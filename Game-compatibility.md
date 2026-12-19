@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 497, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 2, 🔍 Being looked at 14, 🧪 Needs testing 55, 🤖 Works (automatic) 3, 🤖 Reaches its menu (automatic) 4, 🤖 Starts (automatic) 0, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
+✅ Works perfectly 497, 🟡 Playable with issues 41, 🔧 Fix out, needs testing 2, 🔍 Being looked at 15, 🧪 Needs testing 55, 🤖 Works (automatic) 3, 🤖 Reaches its menu (automatic) 4, 🤖 Starts (automatic) 0, 🏪 Copy needs its store's app 11, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -427,6 +427,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Pixel Cup Soccer - Ultimate Edition | ✅ Works perfectly | 1.8.5 | Steam | Xbox controller |  |  | [#112](https://github.com/bornaradusin/PC5/discussions/112) by JKeyRandom, 2026-10-27 |
 | Pizza Tower | ✅ Works perfectly | 2.3.0 | GOG, Newest version | Xbox controller |  |  | [#456](https://github.com/bornaradusin/PC5/discussions/456) by Wraiax, 2026-11-04 |
 | Planet of Lana II | ✅ Works perfectly | 2.3.5 | Steam | DualSense | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off; Steam emulator off |  | [#552](https://github.com/bornaradusin/PC5/discussions/552) by JKeyRandom, 2026-11-07 |
+| PlayHome Better Repack | 🔍 Being looked at | 2.6.2 |  |  |  |  | [#1017](https://github.com/bornaradusin/PC5/issues/1017) by jauzbasshouse, 2026-12-19 |
 | Pokopia Recomp | 🧪 Needs testing | 2.6.0 |  |  |  | No reply: another copy or version may run. <img width="470" height="1024" alt="error" src="https://github.com/user-attachments/assets/b463ab0b-537a-4e8c-9ff6-ee8ff452dd19" /> | [#806](https://github.com/bornaradusin/PC5/issues/806) by ejiwade03-max, 2026-11-30 |
 | Portal | ✅ Works perfectly | 2.1.2 |  | Keyboard & mouse | I had to add launch.txt and put "-game portal" in the root of Portal folder. On PC5, I also had to switch which .exe to boot, from "portal.exe" to "hl2.exe". And in Portal/bin, I had to delete "steam_api.dll" and rename another file called "steam_api.rne" to "steam_api.dll" to get the game to actually boot, as well as add "steam_appid.txt next to that dll with number 400 inside in Portal/bin. It wasn't a smooth configuration, but the game does work. | Only "issue" is that the cross hair of the portal gun is the letter "Q" for some reason, which I think might be a font issue or something. But other than that small thing, the game is flawless, run perfectly. | [#289](https://github.com/bornaradusin/PC5/discussions/289) by JamessSmith001, 2026-11-01 |
 | Postal 2 | ✅ Works perfectly | 2.0.3 |  |  |  |  | [#184](https://github.com/bornaradusin/PC5/issues/184) by karlik-marx, 2026-10-30 |
