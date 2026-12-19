@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 489, 🟡 Playable with issues 43, 🔧 Fix out, needs testing 2, 🔍 Being looked at 23, 🧪 Needs testing 53, 🤖 Works (automatic) 3, 🤖 Reaches its menu (automatic) 3, 🤖 Starts (automatic) 0, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
+✅ Works perfectly 490, 🟡 Playable with issues 43, 🔧 Fix out, needs testing 2, 🔍 Being looked at 23, 🧪 Needs testing 53, 🤖 Works (automatic) 3, 🤖 Reaches its menu (automatic) 3, 🤖 Starts (automatic) 0, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -89,6 +89,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Broken Sword 3: The Sleeping Dragon | ✅ Works perfectly | 1.6.0 | GOG | DualSense | Just had to map the controls for the Dualsense. | 1920x1080, Max settings, Native 60fps. Save/load working, sound works. | [#128](https://github.com/bornaradusin/PC5/discussions/128) by ReganW0lf, 2026-10-28 |
 | Buckshot Roulette | ✅ Works perfectly | 2.3.6 | 2.2.0.6 |  |  | The game works great out of the box and doesn't need anything changed. It supports Controller and Keyboard & Mouse. | [#204](https://github.com/bornaradusin/PC5/discussions/204) by AmirHAskari, 2026-10-31 |
 | build Matches Steam's current build (appmanifest_454650.acf… | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#943](https://github.com/bornaradusin/PC5/issues/943) by pineda147al-spec, 2026-12-13 |
+| Bulletstorm full clip edition | ✅ Works perfectly | 2.6.2 | Elenemigos last version | Xbox controller |  |  | [#1010](https://github.com/bornaradusin/PC5/discussions/1010) by evilyashiro666-art, 2026-12-19 |
 | Bully Scholarship Edition | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#965](https://github.com/bornaradusin/PC5/issues/965) by Bellzers96, 2026-12-14; also [#524](https://github.com/bornaradusin/PC5/discussions/524) ✅ Works perfectly |
 | BULT HuntingSimulator | ✅ Works perfectly | 2.4.2 |  |  |  |  | [#706](https://github.com/bornaradusin/PC5/issues/706) by zolfa-56, 2026-11-17 |
 | Burning sword death sun | 🟡 Playable with issues | 2.4.7 |  |  |  | The opening cinematic doesn't play; skip it, and the game plays well | [#733](https://github.com/bornaradusin/PC5/issues/733) by cerci123, 2026-11-20 |
