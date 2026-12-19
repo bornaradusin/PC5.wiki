@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-✅ Works perfectly 488, 🟡 Playable with issues 43, 🔧 Fix out, needs testing 2, 🔍 Being looked at 23, 🧪 Needs testing 53, 🤖 Works (automatic) 3, 🤖 Reaches its menu (automatic) 3, 🤖 Starts (automatic) 0, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
+✅ Works perfectly 489, 🟡 Playable with issues 43, 🔧 Fix out, needs testing 2, 🔍 Being looked at 23, 🧪 Needs testing 53, 🤖 Works (automatic) 3, 🤖 Reaches its menu (automatic) 3, 🤖 Starts (automatic) 0, 🏪 Copy needs its store's app 10, 🛡️ Anti-cheat: can't run 4, ❌ Unresolved: doesn't run 32.
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -185,6 +185,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | DragonSword.Awakening.v1.2.0-P2P | ✅ Works perfectly | 2.6.2 |  | None | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off | Default settings worked | [#1004](https://github.com/bornaradusin/PC5/discussions/1004) by Dongfanglongja, 2026-12-18 |
 | Dreadmoor | ✅ Works perfectly | 2.3.11 | Steam | DualSense |  |  | [#656](https://github.com/bornaradusin/PC5/discussions/656) by Alice89634, 2026-11-13 |
 | Dreamspring | ✅ Works perfectly | 2.6.3 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#969](https://github.com/bornaradusin/PC5/discussions/969) by cerci123, 2026-12-15 |
+| Drunken Goddess Reflux | ✅ Works perfectly | 2.6.2 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing on; Sound 5.1 | It works well; I haven’t had any issues with 1080p resolution, but in 4K, it crashed after several minutes of gameplay. | [#1009](https://github.com/bornaradusin/PC5/discussions/1009) by ragamurffin, 2026-12-19 |
 | Dune: Awakening | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#946](https://github.com/bornaradusin/PC5/issues/946) by piotr21l, 2026-12-13 |
 | Dune.Awakening-InsaneRamZes | ❌ Unresolved: doesn't run | 2.1.1 |  |  |  | Starts and runs, but it's online-only: it can't sign in to Funcom's servers, so it can't be played | [#264](https://github.com/bornaradusin/PC5/issues/264) by piotr21l, 2026-11-01 |
 | Dying Light 2 Stay Human | ✅ Works perfectly | 2.2.9 |  |  |  |  | [#273](https://github.com/bornaradusin/PC5/issues/273) by testing2233, 2026-11-01 |
