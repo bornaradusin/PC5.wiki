@@ -3,7 +3,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
 **Runs:** ✅ Works perfectly 490 (4 automatic) · 🟡 Playable with issues 39  
-**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 11 · 🧪 Needs testing 53 (4 automatic)  
+**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 12 · 🧪 Needs testing 53 (4 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 4 · ❌ Unresolved: doesn't run 20
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -135,6 +135,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | CORRUPTION 2029 | 🟡 Playable with issues | 2.3.4 | steam | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | At load page A button(X for PS) not functional. i solved press and hold A button then select save slo, quickly press again to A button.Then its select to save.Also when trying to exit game freezes | [#486](https://github.com/bornaradusin/PC5/discussions/486) by volko04, 2026-11-05 |
 | COVEN | ✅ Works perfectly | 2.5.2 |  | Keyboard & mouse | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Keyboard & mouse; Frame generation off; Memory Auto; CPU sharing off |  | [#785](https://github.com/bornaradusin/PC5/discussions/785) by cerci123, 2026-11-26 |
 | Crashlands 2 | ✅ Works perfectly | 1.6.2 |  | DualSense |  |  | [#48](https://github.com/bornaradusin/PC5/discussions/48) by Theuniquejimmy, 2026-10-25 |
+| The Crew Motorfest | 🔍 Being looked at | 2.6.2 |  |  |  | nothing went wrong that PC5 could see | [#1019](https://github.com/bornaradusin/PC5/issues/1019) by adonayart, 2026-12-20 |
 | Cricket 26 | 🧪 Needs testing | 2.4.4 |  |  |  | No reply: another copy or version may run. Closes before showing anything | [#732](https://github.com/bornaradusin/PC5/issues/732) by abhichot, 2026-11-20 |
 | Crisis Core Final Fantasy 7 Reunion | 🟡 Playable with issues | 2.3.1 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation on; Memory Auto; CPU sharing off | The game works very well, however, there's a small detail: the action buttons (attack, dodge) are shared with the button for using materia; you need to swap the buttons. It works, but you'll need to keep Without two material slots to adjust all the functions, if they can fix that, it will be perfect. | [#463](https://github.com/bornaradusin/PC5/discussions/463) by Darckbreaker, 2026-11-05 |
 | Crisol: Theater of Idols | ✅ Works perfectly | 2.2.5 |  | Xbox controller | Game runs well. When you first boot up and arrive in the mainmenu the FPS drops a little, but ater that everything runs fine. |  | [#386](https://github.com/bornaradusin/PC5/discussions/386) by cerci123, 2026-11-03 |
