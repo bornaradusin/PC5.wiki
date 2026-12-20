@@ -2,8 +2,8 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 526 (38 automatic) · 🟡 Playable with issues 39  
-**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 13 · 🧪 Needs testing 113 (64 automatic)  
+**Runs:** ✅ Works perfectly 528 (38 automatic) · 🟡 Playable with issues 39  
+**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 13 · 🧪 Needs testing 111 (62 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -33,7 +33,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Amenti | ✅ Works perfectly | 2.6.1 |  | Keyboard & mouse | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Keyboard & mouse; Frame generation off; Memory Auto; CPU sharing off |  | [#808](https://github.com/bornaradusin/PC5/discussions/808) by cerci123, 2026-11-30 |
 | American Truck Simulator | ✅ Works perfectly | 2.3.5 | ElAmigos, Update1.61.3.1 | Xbox controller | Resolution>1440p Graphicsmem.>2gb StutterFIX>ON | 45~60 FPS at 1440p, with all settings on "High" =D | [#560](https://github.com/bornaradusin/PC5/discussions/560) by nyksca, 2026-11-07 |
 | ANOMALITH | 🧪 Needs testing | 2.4.6 |  |  |  | No reply: another copy or version may run. Stops with an error | [#755](https://github.com/bornaradusin/PC5/issues/755) by videoman190, 2026-11-22 |
-| Anuchard | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  | Build 8893292 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
+| Anuchard | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.7.0 | Build 8893292 | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#1030](https://github.com/bornaradusin/PC5/discussions/1030) by cerci123, 2026-12-20 |
 | Apartement Story | ✅ Works perfectly | 2.2.7 | TENOKE | Xbox controller |  | Everything works | [#431](https://github.com/bornaradusin/PC5/discussions/431) by Kusanagit, 2026-11-04 |
 | Aphelion | ✅ Works perfectly | 1.8.5 |  | DualSense |  | It runs at 1080p (upscaled to 4K by the console) at 30 FPS without any issues. You can enable frame generation to achieve a stable 60 FPS, and even turn on FSR in "quality" mode within the game itself it all works perfectly. The game also supports the DualSense controller, so everything is great. | [#111](https://github.com/bornaradusin/PC5/discussions/111) by JKeyRandom, 2026-10-27; issue [#79](https://github.com/bornaradusin/PC5/issues/79) fixed |
 | A PLAGUE TALE Innocence | ✅ Works perfectly | 2.6.2 | Ovagames elamigos lastver... | Xbox controller | Works perfect. |  | [#928](https://github.com/bornaradusin/PC5/discussions/928) by evilyashiro666-art, 2026-12-12 |
@@ -146,7 +146,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Crashlands 2 | ✅ Works perfectly | 1.6.2 |  | DualSense |  |  | [#48](https://github.com/bornaradusin/PC5/discussions/48) by Theuniquejimmy, 2026-10-25 |
 | The Crew Motorfest | 🛡️ Anti-cheat: can't run | 2.6.2 |  |  |  | It runs anti-cheat, which needs Windows' own kernel and can't run on the PS5, whichever copy. | [#1019](https://github.com/bornaradusin/PC5/issues/1019) by adonayart, 2026-12-20 |
 | Cricket 26 | 🧪 Needs testing | 2.4.4 |  |  |  | No reply: another copy or version may run. Closes before showing anything | [#732](https://github.com/bornaradusin/PC5/issues/732) by abhichot, 2026-11-20 |
-| Crimson Capes | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
+| Crimson Capes | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.7.0 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#1031](https://github.com/bornaradusin/PC5/discussions/1031) by cerci123, 2026-12-20 |
 | Crisis Core Final Fantasy 7 Reunion | 🟡 Playable with issues | 2.3.1 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation on; Memory Auto; CPU sharing off | The game works very well, however, there's a small detail: the action buttons (attack, dodge) are shared with the button for using materia; you need to swap the buttons. It works, but you'll need to keep Without two material slots to adjust all the functions, if they can fix that, it will be perfect. | [#463](https://github.com/bornaradusin/PC5/discussions/463) by Darckbreaker, 2026-11-05 |
 | Crisol: Theater of Idols | ✅ Works perfectly | 2.2.5 |  | Xbox controller | Game runs well. When you first boot up and arrive in the mainmenu the FPS drops a little, but ater that everything runs fine. |  | [#386](https://github.com/bornaradusin/PC5/discussions/386) by cerci123, 2026-11-03 |
 | Crown of Silence | ✅ Works perfectly | 2.5.8 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#796](https://github.com/bornaradusin/PC5/discussions/796) by cerci123, 2026-11-29 |
