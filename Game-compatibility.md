@@ -2,8 +2,8 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 528 (38 automatic) · 🟡 Playable with issues 39  
-**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 13 · 🧪 Needs testing 111 (62 automatic)  
+**Runs:** ✅ Works perfectly 529 (38 automatic) · 🟡 Playable with issues 39  
+**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 13 · 🧪 Needs testing 110 (61 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -153,7 +153,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | CRYMACHINA | ✅ Works perfectly | 2.3.13 | Steam (latest version) | Xbox controller | Did not change much of anything to make it run good as it already ran very well with the out of the box PC5 settings. Highly recommended to play it at 1080p/1440p as it runs at a way higher FPS than native 4k. Keep PC5's frame generation off, it appears to be broken. | Game runs perfectly. At native 1440p with maximum in-game graphics settings (all relevant settings set to "High") and uncapped frame rate, the game was running at around 90-100 FPS (console VRR on) with zero stuttering or hitching. Everything looks and hears correct, graphics are not broken or glitching and the audio plays as it should. Loading times are basically instant (installed on the console storage). Does not run that well at native 4k unfortunately, in which it ran at around 40-50 FPS. Looks and runs far better than the native PS5 version. PC5 frame generation option appears to not be functioning correctly however. So it is advised to turn that off. | [#673](https://github.com/bornaradusin/PC5/discussions/673) by ExplodingFistz, 2026-11-14 |
 | Crypt Custodian | ✅ Works perfectly | 2.2.6 |  | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Game works fine | [#414](https://github.com/bornaradusin/PC5/discussions/414) by cerci123, 2026-11-04; also [#387](https://github.com/bornaradusin/PC5/discussions/387) ✅ Works perfectly |
 | Crysis 2 Maximum Edition | ✅ Works perfectly | 2.6.2 | Repack | DualSense | 32-bit, draws with DirectX 10; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#951](https://github.com/bornaradusin/PC5/discussions/951) by thvibcuvgcjvj-dot, 2026-12-13 |
-| CULTIC Complete Edition V2 02i | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
+| CULTIC Complete Edition V2 02i | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.7.0 |  | None | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#1032](https://github.com/bornaradusin/PC5/discussions/1032) by cerci123, 2026-12-20 |
 | DAMON and BABY | ✅ Works perfectly | 2.3.5 | Steam | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Steam emulator off |  | [#551](https://github.com/bornaradusin/PC5/discussions/551) by JKeyRandom, 2026-11-07 |
 | Dance Dance Revolution World | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Darksiders III | ✅ Works perfectly | 2.2.5 |  | Xbox controller |  |  | [#372](https://github.com/bornaradusin/PC5/discussions/372) by majkpe, 2026-11-03 |
