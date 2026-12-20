@@ -3,7 +3,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
 **Runs:** ✅ Works perfectly 490 (4 automatic) · 🟡 Playable with issues 39  
-**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 11 · 🧪 Needs testing 53 (4 automatic)  
+**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 11 · 🧪 Needs testing 54 (5 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 4 · ❌ Unresolved: doesn't run 20
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -143,6 +143,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Crypt Custodian | ✅ Works perfectly | 2.2.6 |  | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Game works fine | [#414](https://github.com/bornaradusin/PC5/discussions/414) by cerci123, 2026-11-04; also [#387](https://github.com/bornaradusin/PC5/discussions/387) ✅ Works perfectly |
 | Crysis 2 Maximum Edition | ✅ Works perfectly | 2.6.2 | Repack | DualSense | 32-bit, draws with DirectX 10; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#951](https://github.com/bornaradusin/PC5/discussions/951) by thvibcuvgcjvj-dot, 2026-12-13 |
 | DAMON and BABY | ✅ Works perfectly | 2.3.5 | Steam | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Steam emulator off |  | [#551](https://github.com/bornaradusin/PC5/discussions/551) by JKeyRandom, 2026-11-07 |
+| Dance Dance Revolution World | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Darksiders III | ✅ Works perfectly | 2.2.5 |  | Xbox controller |  |  | [#372](https://github.com/bornaradusin/PC5/discussions/372) by majkpe, 2026-11-03 |
 | DARQ | ✅ Works perfectly | 2.3.11 | V1.3.2 | Keyboard & mouse | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Keyboard & mouse; Frame generation off; Memory Auto; CPU sharing off |  | [#654](https://github.com/bornaradusin/PC5/discussions/654) by youss17x, 2026-11-13 |
 | Data Center (2026) | 🧪 Needs testing | 2.3.13 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#679](https://github.com/bornaradusin/PC5/issues/679) by davi617, 2026-11-14 |
