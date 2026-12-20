@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 514 (26 automatic) · 🟡 Playable with issues 39  
+**Runs:** ✅ Works perfectly 515 (27 automatic) · 🟡 Playable with issues 39  
 **Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 13 · 🧪 Needs testing 94 (45 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 4 · ❌ Unresolved: doesn't run 20
 
@@ -263,7 +263,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Gears of War: E-Day | 🟡 Playable with issues | 2.1.3 |  |  | Video memory 6 GB; TSR Performance or 720p to avoid crashes at 1080p | It runs: the issue says what to set, or what is still wrong. | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28; issue [#964](https://github.com/bornaradusin/PC5/issues/964) doesn't run; issue [#867](https://github.com/bornaradusin/PC5/issues/867) doesn't run; issue [#652](https://github.com/bornaradusin/PC5/issues/652) doesn't run |
 | Gears of War Redux | 🟡 Playable with issues | 2.4.0 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#668](https://github.com/bornaradusin/PC5/issues/668) by mikeshot, 2026-11-13 |
 | Gears Tactics | 🏪 Copy needs its store's app | 2.1.1 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#279](https://github.com/bornaradusin/PC5/issues/279) by volko04, 2026-11-01 |
-| Geometry Dash - SteamGG.NET | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
+| Geometry Dash | 🧪 Needs testing<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | GetsuFumaDen: Undying Moon | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | Starts, but isn't playable | [#232](https://github.com/bornaradusin/PC5/issues/232) by codyng, 2026-11-01 |
 | GIGASWORD | ✅ Works perfectly | 2.4.5 |  |  |  |  | [#485](https://github.com/bornaradusin/PC5/issues/485) by cerci123, 2026-11-05 |
 | Godfall | 🏪 Copy needs its store's app | 2.2.1 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#331](https://github.com/bornaradusin/PC5/issues/331) by volko04, 2026-11-02 |
@@ -321,6 +321,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Ittle Dew 2 | ✅ Works perfectly | 2.1.7 |  |  |  |  | [#286](https://github.com/bornaradusin/PC5/issues/286) by cerci123, 2026-11-01 |
 | Jett: The Far Shore + Given Time | ✅ Works perfectly | 2.0.7 | Build.11026697 | DualSense |  | https://streamable.com/xds8yy game detects dualsense, runs mostly 60 fps sometimes 45-50 fps https://imgup.uk/v/qAahMbGk | [#220](https://github.com/bornaradusin/PC5/discussions/220) by volko04, 2026-10-31 |
 | John Carpenters Toxic Commando | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  | v4.1 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
+| Juegos Pc | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Just Cause 2 | 🧪 Needs testing | 2.6.1 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#819](https://github.com/bornaradusin/PC5/issues/819) by tongilomp-commits, 2026-12-01 |
 | Katana Zero | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.0.8 | windows version | Xbox controller |  |  | [#250](https://github.com/bornaradusin/PC5/discussions/250) by majkpe, 2026-11-01 |
 | Keeper | ✅ Works perfectly | 1.4.0 | 5.5.4.0 | Xbox controller |  |  | [#199](https://github.com/bornaradusin/PC5/discussions/199) by 1crossover, 2026-10-31 |
