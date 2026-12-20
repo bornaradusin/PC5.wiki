@@ -3,7 +3,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
 **Runs:** ✅ Works perfectly 490 (4 automatic) · 🟡 Playable with issues 39  
-**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 12 · 🧪 Needs testing 53 (4 automatic)  
+**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 11 · 🧪 Needs testing 53 (4 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 4 · ❌ Unresolved: doesn't run 20
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -95,7 +95,6 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Cairn | ✅ Works perfectly | 2.3.5 | Steam | DualSense |  |  | [#535](https://github.com/bornaradusin/PC5/discussions/535) by JKeyRandom, 2026-11-06 |
 | Call of Duty 2 | ✅ Works perfectly | 2.3.13 |  | Keyboard & mouse | 32-bit, draws with DirectX 9; Graphics mode WineD3D; Controller Keyboard & mouse; Frame generation off; Memory 4 GB; CPU sharing on |  | [#696](https://github.com/bornaradusin/PC5/discussions/696) by leojake479-hub, 2026-11-16 |
 | Call of Duty - Black Ops | ✅ Works perfectly | 2.6.2 | Repack | DualSense | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#950](https://github.com/bornaradusin/PC5/discussions/950) by thvibcuvgcjvj-dot, 2026-12-13 |
-| Call of Duty Ghosts | 🔍 Being looked at | 2.6.3 |  |  |  | [issue-2026-12-19_03-20_call-of-duty-ghosts.zip](https://github.com/user-attachments/files/36577424/issue-2026-12-19_03-20_call-of-duty-ghosts.zip) | [#1008](https://github.com/bornaradusin/PC5/issues/1008) by evilyashiro666-art, 2026-12-19 |
 | Call of Duty: Modern Warfare II (2022) | 🛡️ Anti-cheat: can't run | 13.60 |  |  |  | It runs anti-cheat, which needs Windows' own kernel and can't run on the PS5, whichever copy. | [#781](https://github.com/bornaradusin/PC5/issues/781) by sametcan93, 2026-11-24 |
 | Call of Duty: Modern Warfare 2 Campaign Remastered | ✅ Works perfectly |  | Razor 1911 | Xbox controller |  |  | [#475](https://github.com/bornaradusin/PC5/discussions/475) by Pazuzo, 2026-11-05; also [#471](https://github.com/bornaradusin/PC5/discussions/471) ✅ Works perfectly |
 | Call of Duty - Modern Warfare 4 (2026) | 🛡️ Anti-cheat: can't run | 2.0.4 |  |  |  | It runs anti-cheat, which needs Windows' own kernel and can't run on the PS5, whichever copy. | [#197](https://github.com/bornaradusin/PC5/issues/197) by MNGPLAYS, 2026-10-31 |
