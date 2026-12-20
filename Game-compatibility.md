@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 515 (27 automatic) · 🟡 Playable with issues 39  
+**Runs:** ✅ Works perfectly 516 (28 automatic) · 🟡 Playable with issues 39  
 **Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 13 · 🧪 Needs testing 94 (45 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 4 · ❌ Unresolved: doesn't run 20
 
@@ -561,6 +561,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Sin Spire | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Skater XL | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.3.13 | Steam. Skater XL v1.2.2.8 | DualSense | The game runs well on most devices so we can gloss over that. In order to mod the game there are two directories youre looking for. Where unity mod manager installs the mods, and where you import things like maps, gear, etc. Unity Mod Manager Directory: data/prospero-win/prefixes/skater-xl/drive_c/games/skater xl/mods Directory to import your own mods manually (gear, maps, xxlmod3 presets, etc): /data/prospero-win/prefixes/skater-xl/drive_c/users/prospero/documents/skaterxl The game runs pretty well. On a PS5 Slim it consistantly reaches 120fps on maps that are optimized for it. The only other things you need to make the game actually bearable and fun to play are mods like XXLMod3 and other essensials. SkaterXL v1.2.2.8 is where most mods are compatible. How i got this version of the game was buying it on steam and using playden to connect my steam account. When you press "install" make sure you choose the alpha branch. The other branches have poor mod support in comparison. | N/A | [#688](https://github.com/bornaradusin/PC5/discussions/688) by TaterNater2004, 2026-11-15 |
 | SKYHILL Black Mist | ✅ Works perfectly | 2.3.4 | steam | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | it runs well | [#483](https://github.com/bornaradusin/PC5/discussions/483) by volko04, 2026-11-05 |
+| Skyrim Anniversary Edition | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Sleeping Dogs: Definitive Edition | ✅ Works perfectly |  | GOG v1.0 | Xbox controller | I started it without tweaking any settings and it appears I don't need to | For fps for me it runs on 60 but I have tv that is capped to 60hz so it may run more than that idk | [#497](https://github.com/bornaradusin/PC5/discussions/497) by japansirvar5-beep, 2026-11-05 |
 | Slime Rancher 2 | ✅ Works perfectly | 2.3.10 | 1.00 | Xbox controller |  |  | [#649](https://github.com/bornaradusin/PC5/discussions/649) by mamdreza, 2026-11-12 |
 | Solasta 2 | ✅ Works perfectly |  |  | Keyboard & mouse |  |  | [#504](https://github.com/bornaradusin/PC5/discussions/504) by lucioapply-ux, 2026-11-06 |
