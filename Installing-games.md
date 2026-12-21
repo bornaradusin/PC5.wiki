@@ -160,24 +160,9 @@ Good to know:
 - It uses port 2125, so it doesn't clash with the FTP server of your jailbreak (often 2121 or 1337), which keeps working as before.
 - It is plain FTP: with no username or password set in **Settings › Network**, anyone on your network can use it, and even with them nothing is encrypted. Use it on your home network only.
 
-### Sending a game as one .zip
-
-From 2.6.3-test13, a game can also go to the console as **one .zip file**. Copying one big file over FTP is far quicker than copying thousands of small ones, so this is the fastest way to send a game with many files. PC5 unpacks it on the console and installs the game as any other; the game then runs from an ordinary folder, as always. Nothing runs from inside the zip ([discussion #1015](https://github.com/bornaradusin/PC5/discussions/1015)).
-
-1. On the PC, put the game's installed folder in a .zip: on Windows, right-click the folder › **Compress to** › **ZIP file**, or with 7-Zip choose the **zip** format (**Store** is quickest to make and to unpack).
-2. Copy the .zip into `INSTALL` over FTP, from the web page or with the file manager, or put it at the top of a USB drive (or its `Games` folder, or the drive's `PC5/INSTALL`).
-3. PC5 offers it like a game folder, marked **Zip**. Choose it: PC5 reads the zip and asks **Unpack <game>?**
-4. Choose **Unpack**. PC5 unpacks every file, checking each against the checksum the zip carries, into a folder in the INSTALL folder (on the same drive when the zip is in a USB drive's `PC5/INSTALL`), then goes on to install the game as usual. Once the game is installed, the zip is **deleted**, wherever it was (an INSTALL folder or a USB drive). If the install fails or is stopped, the zip stays.
-
-- When everything in the zip is in one folder (the game's folder, zipped as it is), that folder becomes the game's folder; it isn't put in another one. Otherwise the game is named after the zip.
-- The console needs room for the zip and the unpacked game together while it unpacks: a 30 GB game needs about 60 GB free.
-- If you stop the unpacking, or the console turns off part way, the zip stays as it was and what was unpacked is deleted.
-- Zips over 4 GB and with more than 65,535 files are fine (ZIP64). PC5 unpacks files that are stored or packed with Deflate, which is what Windows and most zip apps make. A zip made with another method (Deflate64, which Windows' own zipping can choose for very large folders, BZIP2, LZMA), one in several parts, or one with a password is refused with a message saying so: make it again with **Store** or **Deflate** in 7-Zip.
-- A zip with a file name that would land outside the game's folder, or one the console's drives can't hold, is refused before anything is written.
-
 ### Sending games from the web page
 
-With **Settings › Network › Web page** on, open the address it shows (for example `http://192.168.1.20:8125`) in a browser on a PC, and choose **Choose a folder** under **Send a game**. The game's folder goes to the INSTALL folder, and PC5 asks to install it, as after FTP. From 2.6.3-test13 a [game's .zip](#sending-a-game-as-one-zip) can be sent too: choose it with **Choose files**, without typing a name. See [Web page](Web-page).
+With **Settings › Network › Web page** on, open the address it shows (for example `http://192.168.1.20:8125`) in a browser on a PC, and choose **Choose a folder** under **Send a game**. The game's folder goes to the INSTALL folder, and PC5 asks to install it, as after FTP. See [Web page](Web-page).
 
 ## Games from your Steam library
 
