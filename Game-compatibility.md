@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 605 (113 automatic) · 🟡 Playable with issues 39  
+**Runs:** ✅ Works perfectly 606 (113 automatic) · 🟡 Playable with issues 39  
 **Being worked on:** 🔧 Fix out, needs testing 2 · 🔍 Being looked at 11 · 🧪 Needs testing 203 (150 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
@@ -202,7 +202,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Dead as Disco | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Dead Cells | 🧪 Needs testing<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | DEAD OR ALIVE 6 | ✅ Works perfectly | 2.6.2 | Repack | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#949](https://github.com/bornaradusin/PC5/discussions/949) by thvibcuvgcjvj-dot, 2026-12-13; also [#948](https://github.com/bornaradusin/PC5/discussions/948) ✅ Works perfectly |
-| Deadpool | ✅ Works perfectly | 2.3.5 | Steam | Xbox controller | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#532](https://github.com/bornaradusin/PC5/discussions/532) by wherearethehamsters, 2026-11-06; also [#430](https://github.com/bornaradusin/PC5/discussions/430) ✅ Works perfectly |
+| Deadpool | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.3.5 | Steam | Xbox controller | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#532](https://github.com/bornaradusin/PC5/discussions/532) by wherearethehamsters, 2026-11-06; also [#430](https://github.com/bornaradusin/PC5/discussions/430) ✅ Works perfectly |
 | Dead Space | 🟡 Playable with issues<br><sub>🤖 Auto: starts on 1 console</sub> | 2.3.4 | GOG 1.0.0.222 | Xbox controller | The game plays perfectly fine, visually you may need to turn the brightness down as the default on the pc version can be set too high | THE GAME WILL CRASH WHEN SAVING to prevent this you will need to add saves for the game to overwrite follow this guide here, i tested this myself and it works https://steamcommunity.com/sharedfiles/filedetails/?id=825754418 | [#513](https://github.com/bornaradusin/PC5/discussions/513) by BelleFoxo, 2026-11-06 |
 | Dead Space 2 | ✅ Works perfectly | 2.3.6 |  |  |  |  | [#351](https://github.com/bornaradusin/PC5/issues/351) by hywei2026, 2026-11-03; also [#297](https://github.com/bornaradusin/PC5/discussions/297) 🟡 Playable with issues |
 | Dead Space (2008) | ✅ Works perfectly | 2.3.5 |  | Xbox controller | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Flawless 60 fps with everything as high as possible. | [#568](https://github.com/bornaradusin/PC5/discussions/568) by anon76476, 2026-11-07 |
@@ -513,7 +513,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Mortal Kombat Komplete Edition | 🟡 Playable with issues | 2.4.5 | B344915 | Xbox controller | Default settings | Dont left you change video options, in tournament battle dont show the screen for choose fighter, history mode playable | [#752](https://github.com/bornaradusin/PC5/discussions/752) by evilyashiro666-art, 2026-11-21 |
 | Mortal Kombat Platinum | 🔍 Being looked at | 2.7.0 |  |  |  | Stops with an error | [#1037](https://github.com/bornaradusin/PC5/issues/1037) by evilyashiro666-art, 2026-12-20 |
 | Mortal Kombat Platinum Lite | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, menu on 3 consoles, starts on 4 consoles, 3 builds</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
-| Mortal Kombat Trilogy Remake | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, 2 builds</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
+| Mortal Kombat Remarter | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, starts on 3 consoles, 2 builds</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Mortal Kombat XL | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.6.2 | Repack | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#957](https://github.com/bornaradusin/PC5/discussions/957) by thvibcuvgcjvj-dot, 2026-12-14 |
 | Mortal Shell | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Mortal Shell II | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
@@ -852,6 +852,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Virtua Fighter 5 | ✅ Works perfectly | 2.6.2 | Steam | DualSense | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#953](https://github.com/bornaradusin/PC5/discussions/953) by thvibcuvgcjvj-dot, 2026-12-13 |
 | Virtua Fighter 5 V1 08 | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Virtua Tennis 3 | ✅ Works perfectly | 2.6.1 |  |  |  |  | [#863](https://github.com/bornaradusin/PC5/issues/863) by jass4l, 2026-12-05 |
+| Void Reaver | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.7.1 | Build 27186846 | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off |  | [#1047](https://github.com/bornaradusin/PC5/discussions/1047) by Dongfanglongja, 2026-12-22 |
 | Voidwrought | ✅ Works perfectly | 2.3.4 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#496](https://github.com/bornaradusin/PC5/discussions/496) by cerci123, 2026-11-05 |
 | VOIN | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  | Build 27469447 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | W40K Kill Team | ✅ Works perfectly | 2.6.1 | steam | Xbox controller | 32-bit, draws with DirectX 10; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#829](https://github.com/bornaradusin/PC5/discussions/829) by volko04, 2026-12-02 |
