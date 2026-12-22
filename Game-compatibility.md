@@ -2,8 +2,8 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 603 (113 automatic) · 🟡 Playable with issues 39  
-**Being worked on:** 🔧 Fix out, needs testing 2 · 🔍 Being looked at 11 · 🧪 Needs testing 202 (149 automatic)  
+**Runs:** ✅ Works perfectly 604 (113 automatic) · 🟡 Playable with issues 39  
+**Being worked on:** 🔧 Fix out, needs testing 2 · 🔍 Being looked at 11 · 🧪 Needs testing 203 (150 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -21,6 +21,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Ace Combat Assault Horizon Enhanced Edition | ✅ Works perfectly | 2.0.7 |  | DualSense |  |  | [#217](https://github.com/bornaradusin/PC5/discussions/217) by swizzbeatz, 2026-10-31 |
 | Acts of Blood Demo | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | The Adventures | 🔍 Being looked at | 2.6.2 | v1.1.0 |  |  | closed before showing anything | [#968](https://github.com/bornaradusin/PC5/issues/968) by tutu7452, 2026-12-15 |
+| The Adventures of Elliot | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | The Adventures of Elliot The Millennium Tales | ❌ Unresolved: doesn't run | 2.3.5 |  |  |  | nothing went wrong that PC5 could see | [#518](https://github.com/bornaradusin/PC5/issues/518) by cerci123, 2026-11-06 |
 | Aeterna Lucis | ✅ Works perfectly | 2.6.1 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#840](https://github.com/bornaradusin/PC5/discussions/840) by cerci123, 2026-12-03 |
 | Agent 64 | ✅ Works perfectly | 2.3.7 | Steam v1020 | Xbox controller |  |  | [#598](https://github.com/bornaradusin/PC5/discussions/598) by jei987, 2026-11-09 |
@@ -424,6 +425,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Kingdoms of Amalur Re-Reckoning | ✅ Works perfectly | 2.3.1 |  | Xbox controller | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation on; Memory Auto; CPU sharing off | Perfeito | [#465](https://github.com/bornaradusin/PC5/discussions/465) by Darckbreaker, 2026-11-05 |
 | Kingdoms of the Dump | ✅ Works perfectly | 2.3.5 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#545](https://github.com/bornaradusin/PC5/discussions/545) by cerci123, 2026-11-07; issue [#825](https://github.com/bornaradusin/PC5/issues/825) needs testing |
 | Kingdom Two Crowns | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
+| The King of Fighters 2002 Ultimate Match | ✅ Works perfectly | 2.7.0 | Elenemigos package | Xbox controller |  |  | [#1045](https://github.com/bornaradusin/PC5/discussions/1045) by evilyashiro666-art, 2026-12-22 |
 | The King of Fighters'98 Unlimited Match | ✅ Works perfectly | 2.7.1 | Steam elenemigos package | Xbox controller |  |  | [#1043](https://github.com/bornaradusin/PC5/discussions/1043) by evilyashiro666-art, 2026-12-22 |
 | The King of Fighters Memorial LV2 | ✅ Works perfectly | 2.4.5 | Gamejolt ver 1.0.0 | Keyboard & mouse | Need reconfig the button keys in game options and save it, dont press options button on ps5controller because is "quit" on the game. |  | [#846](https://github.com/bornaradusin/PC5/discussions/846) by evilyashiro666-art, 2026-12-04 |
 | The King of Fighters XIII | ✅ Works perfectly | 2.6.2 | Steam, v2013.12.03 | DualSense | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#962](https://github.com/bornaradusin/PC5/discussions/962) by thvibcuvgcjvj-dot, 2026-12-14; issue [#991](https://github.com/bornaradusin/PC5/issues/991) open |
