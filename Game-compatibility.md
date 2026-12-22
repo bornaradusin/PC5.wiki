@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 606 (113 automatic) · 🟡 Playable with issues 39  
+**Runs:** ✅ Works perfectly 607 (113 automatic) · 🟡 Playable with issues 39  
 **Being worked on:** 🔧 Fix out, needs testing 2 · 🔍 Being looked at 11 · 🧪 Needs testing 203 (150 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
@@ -335,7 +335,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Ghost of Tsushima DIRECTORS CUT | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | GIGASWORD | ✅ Works perfectly | 2.4.5 |  |  |  |  | [#485](https://github.com/bornaradusin/PC5/issues/485) by cerci123, 2026-11-05 |
 | Gioco Completo Da Spostare | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
-| Goat Simulator Remastered | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
+| Goat Simulator Remastered | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Godfall | 🏪 Copy needs its store's app | 2.2.1 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#331](https://github.com/bornaradusin/PC5/issues/331) by volko04, 2026-11-02 |
 | God of War | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.3.7 | windows version | None |  | 60-80fps | [#498](https://github.com/bornaradusin/PC5/discussions/498) by majkpe, 2026-11-05 |
 | Golf 5 Max | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
@@ -400,7 +400,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | InitialD Arcade Stage 3 | ✅ Works perfectly | 2.2.9 | distilledorion-sketch/Initial-D-Arcade-… | Xbox controller | Make sure the correct program InitialDUnity.exe is selected | Everything works. Save, extra stages, online play, replays, community high scores. | [#435](https://github.com/bornaradusin/PC5/discussions/435) by eVenom, 2026-11-04 |
 | INSIDE | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Into the Dead | 🧪 Needs testing | 2.6.3 | v0.20.1.23682 |  |  | No reply: another copy or version may run. closed before showing anything | [#1000](https://github.com/bornaradusin/PC5/issues/1000) by kraddk, 2026-12-17 |
-| Into the Dead Our Darkest Days | ✅ Works perfectly |  | Crack-V0.17.1 | DualSense |  |  | [#368](https://github.com/bornaradusin/PC5/discussions/368) by rifat1616rk-create, 2026-11-03 |
+| Into the Dead Our Darkest Days | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> |  | Crack-V0.17.1 | DualSense |  |  | [#368](https://github.com/bornaradusin/PC5/discussions/368) by rifat1616rk-create, 2026-11-03 |
 | Isle of Reveries | ❌ Unresolved: doesn't run | 2.1.9 |  |  |  | Closes before showing anything | [#317](https://github.com/bornaradusin/PC5/issues/317) by cerci123, 2026-11-02 |
 | ISS | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Ittle Dew 2 | ✅ Works perfectly | 2.1.7 |  |  |  |  | [#286](https://github.com/bornaradusin/PC5/issues/286) by cerci123, 2026-11-01 |
@@ -508,6 +508,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Mmv-lite | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | MMW-64 | ✅ Works perfectly | 2.2.9 |  |  |  |  | [#282](https://github.com/bornaradusin/PC5/issues/282) by jei987, 2026-11-01 |
 | Moadra | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.7.1 | v1.1.0 | DualSense | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off | No issues at all | [#1046](https://github.com/bornaradusin/PC5/discussions/1046) by Dongfanglongja, 2026-12-22 |
+| Moonlighter 2 The Endless Vault | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.7.1 | v1.1.2.6 | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off |  | [#1048](https://github.com/bornaradusin/PC5/discussions/1048) by Dongfanglongja, 2026-12-22 |
 | Moonscars-SteamRIP.com | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Moon Sweepers | ✅ Works perfectly | 1.4 |  | DualSense |  | Worked instally | [#783](https://github.com/bornaradusin/PC5/discussions/783) by mazinmobark-sys, 2026-11-26 |
 | Mortal Kombat Komplete Edition | 🟡 Playable with issues | 2.4.5 | B344915 | Xbox controller | Default settings | Dont left you change video options, in tournament battle dont show the screen for choose fighter, history mode playable | [#752](https://github.com/bornaradusin/PC5/discussions/752) by evilyashiro666-art, 2026-11-21 |
