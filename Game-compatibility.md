@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 604 (113 automatic) · 🟡 Playable with issues 39  
+**Runs:** ✅ Works perfectly 605 (113 automatic) · 🟡 Playable with issues 39  
 **Being worked on:** 🔧 Fix out, needs testing 2 · 🔍 Being looked at 11 · 🧪 Needs testing 203 (150 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
@@ -194,7 +194,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | DAMON and BABY | ✅ Works perfectly | 2.3.5 | Steam | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Steam emulator off |  | [#551](https://github.com/bornaradusin/PC5/discussions/551) by JKeyRandom, 2026-11-07 |
 | Dance Dance Revolution World | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Darksiders III | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.2.5 |  | Xbox controller |  |  | [#372](https://github.com/bornaradusin/PC5/discussions/372) by majkpe, 2026-11-03 |
-| Dark Souls 3 - Convergence | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, 2 builds</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
+| Dark Souls 3 - Convergence | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, 2 builds</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | DARQ | ✅ Works perfectly | 2.3.11 | V1.3.2 | Keyboard & mouse | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Keyboard & mouse; Frame generation off; Memory Auto; CPU sharing off |  | [#654](https://github.com/bornaradusin/PC5/discussions/654) by youss17x, 2026-11-13 |
 | Data Center (2026) | 🧪 Needs testing | 2.3.13 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#679](https://github.com/bornaradusin/PC5/issues/679) by davi617, 2026-11-14 |
 | Daytona Usa 2 | ✅ Works perfectly | 2.4.5 | Wanszai Daytona2 github | Xbox controller | Everything perfect in max graphic setting, the control rumble is very strong XD |  | [#802](https://github.com/bornaradusin/PC5/discussions/802) by evilyashiro666-art, 2026-11-29 |
@@ -507,6 +507,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | MLLTMDJCK-v106-PGME | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Mmv-lite | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | MMW-64 | ✅ Works perfectly | 2.2.9 |  |  |  |  | [#282](https://github.com/bornaradusin/PC5/issues/282) by jei987, 2026-11-01 |
+| Moadra | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.7.1 | v1.1.0 | DualSense | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off | No issues at all | [#1046](https://github.com/bornaradusin/PC5/discussions/1046) by Dongfanglongja, 2026-12-22 |
 | Moonscars-SteamRIP.com | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Moon Sweepers | ✅ Works perfectly | 1.4 |  | DualSense |  | Worked instally | [#783](https://github.com/bornaradusin/PC5/discussions/783) by mazinmobark-sys, 2026-11-26 |
 | Mortal Kombat Komplete Edition | 🟡 Playable with issues | 2.4.5 | B344915 | Xbox controller | Default settings | Dont left you change video options, in tournament battle dont show the screen for choose fighter, history mode playable | [#752](https://github.com/bornaradusin/PC5/discussions/752) by evilyashiro666-art, 2026-11-21 |
