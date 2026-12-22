@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 602 (113 automatic) · 🟡 Playable with issues 39  
+**Runs:** ✅ Works perfectly 603 (113 automatic) · 🟡 Playable with issues 39  
 **Being worked on:** 🔧 Fix out, needs testing 2 · 🔍 Being looked at 11 · 🧪 Needs testing 201 (148 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
@@ -318,7 +318,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | From The Darkness | 🔍 Being looked at<br><sub>🤖 Auto: starts on 1 console</sub> | 2.7.0 |  |  |  | nothing went wrong that PC5 could see | [#1029](https://github.com/bornaradusin/PC5/issues/1029) by cerci123, 2026-12-20 |
 | Fuck Everything | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | FUMES | ✅ Works perfectly |  | crack-V0.1 | Xbox controller |  |  | [#451](https://github.com/bornaradusin/PC5/discussions/451) by rifat1616rk-create, 2026-11-04 |
-| Galactic Glitch | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
+| Galactic Glitch | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Gamble With Your Friends | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Game | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, starts on 3 consoles, 4 builds</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Game of Thrones Telltale All Episodes | ✅ Works perfectly | 2.6.2 | Repack | DualSense | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#960](https://github.com/bornaradusin/PC5/discussions/960) by thvibcuvgcjvj-dot, 2026-12-14 |
@@ -424,6 +424,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Kingdoms of Amalur Re-Reckoning | ✅ Works perfectly | 2.3.1 |  | Xbox controller | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation on; Memory Auto; CPU sharing off | Perfeito | [#465](https://github.com/bornaradusin/PC5/discussions/465) by Darckbreaker, 2026-11-05 |
 | Kingdoms of the Dump | ✅ Works perfectly | 2.3.5 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#545](https://github.com/bornaradusin/PC5/discussions/545) by cerci123, 2026-11-07; issue [#825](https://github.com/bornaradusin/PC5/issues/825) needs testing |
 | Kingdom Two Crowns | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
+| The King of Fighters'98 Unlimited Match | ✅ Works perfectly | 2.7.1 | Steam elenemigos package | Xbox controller |  |  | [#1043](https://github.com/bornaradusin/PC5/discussions/1043) by evilyashiro666-art, 2026-12-22 |
 | The King of Fighters Memorial LV2 | ✅ Works perfectly | 2.4.5 | Gamejolt ver 1.0.0 | Keyboard & mouse | Need reconfig the button keys in game options and save it, dont press options button on ps5controller because is "quit" on the game. |  | [#846](https://github.com/bornaradusin/PC5/discussions/846) by evilyashiro666-art, 2026-12-04 |
 | The King of Fighters XIII | ✅ Works perfectly | 2.6.2 | Steam, v2013.12.03 | DualSense | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#962](https://github.com/bornaradusin/PC5/discussions/962) by thvibcuvgcjvj-dot, 2026-12-14; issue [#991](https://github.com/bornaradusin/PC5/issues/991) open |
 | The King of Fighters XIV | ✅ Works perfectly | 2.6.2 | Last ver elenemigos | Xbox controller | Works Flawlessly with default settings, the game is the steam ver, i try the nesica live version without good results, dont load the emu dlls...thanks for the help to the pc5's developer. |  | [#990](https://github.com/bornaradusin/PC5/discussions/990) by evilyashiro666-art, 2026-12-17; issue [#938](https://github.com/bornaradusin/PC5/issues/938) fixed |
@@ -510,7 +511,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Mortal Kombat Platinum | 🔍 Being looked at | 2.7.0 |  |  |  | Stops with an error | [#1037](https://github.com/bornaradusin/PC5/issues/1037) by evilyashiro666-art, 2026-12-20 |
 | Mortal Kombat Platinum Lite | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, menu on 3 consoles, starts on 4 consoles, 3 builds</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Mortal Kombat Trilogy Remake | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, 2 builds</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
-| Mortal Kombat XL | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.6.2 | Repack | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#957](https://github.com/bornaradusin/PC5/discussions/957) by thvibcuvgcjvj-dot, 2026-12-14 |
+| Mortal Kombat XL | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.6.2 | Repack | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#957](https://github.com/bornaradusin/PC5/discussions/957) by thvibcuvgcjvj-dot, 2026-12-14 |
 | Mortal Shell | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Mortal Shell II | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | The Mortuary Assistant Definitive Edition | ✅ Works perfectly | 2.3.13 |  | None | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#683](https://github.com/bornaradusin/PC5/discussions/683) by cerci123, 2026-11-14 |
@@ -540,7 +541,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Nocturnal 2 | ✅ Works perfectly<br><sub>🤖 Auto: starts on 1 console</sub> | 2.3.10 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#637](https://github.com/bornaradusin/PC5/discussions/637) by cerci123, 2026-11-11 |
 | No, I'm Not a Human | ✅ Works perfectly | 2.3.0 | Portable | DualSense |  |  | [#439](https://github.com/bornaradusin/PC5/discussions/439) by jkyoshy, 2026-11-04 |
 | No Man's Sky | 🧪 Needs testing | 2.3.4 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#509](https://github.com/bornaradusin/PC5/issues/509) by lulurigia, 2026-11-06 |
-| No Rest for the Wicked | ✅ Works perfectly | 2.6.2 | v28175 | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#993](https://github.com/bornaradusin/PC5/discussions/993) by adonayart, 2026-12-17; issue [#760](https://github.com/bornaradusin/PC5/issues/760) fixed |
+| No Rest for the Wicked | ✅ Works perfectly<br><sub>🤖 Auto: starts on 1 console</sub> | 2.6.2 | v28175 | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#993](https://github.com/bornaradusin/PC5/discussions/993) by adonayart, 2026-12-17; issue [#760](https://github.com/bornaradusin/PC5/issues/760) fixed |
 | Noreya: The Gold Project | 🧪 Needs testing | 2.3.13 |  |  |  | No reply: another copy or version may run. ended unexpectedly | [#693](https://github.com/bornaradusin/PC5/issues/693) by cerci123, 2026-11-15; issue [#550](https://github.com/bornaradusin/PC5/issues/550) doesn't run |
 | Observation | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Oceaneers V0 1 4o | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
@@ -611,7 +612,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Race Driver Grid | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.2.2 | Elamigos | Xbox controller | Install OpenAL first with the game launcher setting before playing |  | [#360](https://github.com/bornaradusin/PC5/discussions/360) by narilala100, 2026-11-03 |
 | RDR1-SteamRIP.com | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Ready or Not | ✅ Works perfectly | 2.6.2 |  | DualSense |  |  | [#931](https://github.com/bornaradusin/PC5/discussions/931) by kd19mm, 2026-12-12 |
-| Reanimal | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
+| Reanimal | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 3 consoles, 3 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Reblade the Death Spiral Demo | ✅ Works perfectly | 2.3.0 | Steam demo | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Seems work fine for a 30 GB demo | [#452](https://github.com/bornaradusin/PC5/discussions/452) by volko04, 2026-11-04 |
 | ReCore - Definitive Edition | ✅ Works perfectly |  | CODEX-Last Version | DualSense |  |  | [#274](https://github.com/bornaradusin/PC5/discussions/274) by rifat1616rk-create, 2026-11-01 |
 | Rec Rewind | ✅ Works perfectly | 2.4.7 |  |  |  |  | [#701](https://github.com/bornaradusin/PC5/issues/701) by cerci123, 2026-11-16 |
