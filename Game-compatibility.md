@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 623 (126 automatic) · 🟡 Playable with issues 39  
+**Runs:** ✅ Works perfectly 624 (127 automatic) · 🟡 Playable with issues 39  
 **Being worked on:** 🔍 Being looked at 11 · 🧪 Needs testing 236 (182 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
@@ -124,7 +124,6 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Bum Simulator | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Burning Sword Death Sun | 🟡 Playable with issues | 2.4.7 |  |  |  | The opening cinematic doesn't play; skip it, and the game plays well | [#733](https://github.com/bornaradusin/PC5/issues/733) by cerci123, 2026-11-20 |
 | Bus Driver Simulator | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  | v7.61 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
-| CactusMcCoy | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Cairn | ✅ Works perfectly | 2.3.5 | Steam | DualSense |  |  | [#535](https://github.com/bornaradusin/PC5/discussions/535) by JKeyRandom, 2026-11-06 |
 | Call of Duty 2 | ✅ Works perfectly | 2.3.13 |  | Keyboard & mouse | 32-bit, draws with DirectX 9; Graphics mode WineD3D; Controller Keyboard & mouse; Frame generation off; Memory 4 GB; CPU sharing on |  | [#696](https://github.com/bornaradusin/PC5/discussions/696) by leojake479-hub, 2026-11-16 |
 | Call of Duty - Black Ops | ✅ Works perfectly | 2.6.2 | Repack | DualSense | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#950](https://github.com/bornaradusin/PC5/discussions/950) by thvibcuvgcjvj-dot, 2026-12-13 |
@@ -350,7 +349,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Goat Simulator Remastered | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Godfall | 🏪 Copy needs its store's app | 2.2.1 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#331](https://github.com/bornaradusin/PC5/issues/331) by volko04, 2026-11-02 |
 | The Godfather The Game | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
-| God of War | ✅ Works perfectly | 2.3.7 | windows version | None |  | 60-80fps | [#498](https://github.com/bornaradusin/PC5/discussions/498) by majkpe, 2026-11-05 |
+| God of War | ✅ Works perfectly<br><sub>🤖 Auto: starts on 1 console</sub> | 2.3.7 | windows version | None |  | 60-80fps | [#498](https://github.com/bornaradusin/PC5/discussions/498) by majkpe, 2026-11-05 |
 | Golf 5 Max | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Gord | ✅ Works perfectly | 2.3.7 |  |  |  |  | [#455](https://github.com/bornaradusin/PC5/issues/455) by volko04, 2026-11-04 |
 | Gouketsuji Ichizoku NxL | ✅ Works perfectly | 2.3.4 | 1.0.0 | Xbox controller | Just configure it according to jconfig-universe, be fun | https://jconfig-universe.fandom.com/wiki/Gouketsuji_Ichizoku:_Senzo_Kuyou_for_NESiCAxLive | [#850](https://github.com/bornaradusin/PC5/discussions/850) by evilyashiro666-art, 2026-12-04 |
@@ -419,6 +418,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | INSIDE | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Into the Dead | 🧪 Needs testing | 2.6.3 | v0.20.1.23682 |  |  | No reply: another copy or version may run. closed before showing anything | [#1000](https://github.com/bornaradusin/PC5/issues/1000) by kraddk, 2026-12-17 |
 | Into the Dead Our Darkest Days | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> |  | Crack-V0.17.1 | DualSense |  |  | [#368](https://github.com/bornaradusin/PC5/discussions/368) by rifat1616rk-create, 2026-11-03 |
+| Intrusion | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, 2 builds</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Isle of Reveries | ❌ Unresolved: doesn't run | 2.1.9 |  |  |  | Closes before showing anything | [#317](https://github.com/bornaradusin/PC5/issues/317) by cerci123, 2026-11-02 |
 | ISS | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Ittle Dew 2 | ✅ Works perfectly | 2.1.7 |  |  |  |  | [#286](https://github.com/bornaradusin/PC5/issues/286) by cerci123, 2026-11-01 |
@@ -431,6 +431,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Juegos Pc | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Jump Force | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, 3 builds</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Jump Ultimate Stars.win | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
+| Just Cause 2 | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Just Cause 2 - Complete Edition | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Katana Zero | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.0.8 | windows version | Xbox controller |  |  | [#250](https://github.com/bornaradusin/PC5/discussions/250) by majkpe, 2026-11-01 |
 | Keeper | ✅ Works perfectly | 1.4.0 | 5.5.4.0 | Xbox controller |  |  | [#199](https://github.com/bornaradusin/PC5/discussions/199) by 1crossover, 2026-10-31 |
@@ -514,7 +515,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Mega Man X Regenesis 1.03.0 PC | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | MERRY BUNNY GARDEN | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Metal Gear Online 2 | ✅ Works perfectly | 2.2.2 | 2.18.8 | DualSense |  |  | [#328](https://github.com/bornaradusin/PC5/discussions/328) by s7007-sudo, 2026-11-02 |
-| Metal Gear Rising: Revengeance | ✅ Works perfectly | 2.1.2 | windows version | Xbox controller |  |  | [#284](https://github.com/bornaradusin/PC5/discussions/284) by majkpe, 2026-11-01; issue [#912](https://github.com/bornaradusin/PC5/issues/912) open |
+| Metal Gear Rising: Revengeance | ✅ Works perfectly | 2.7.1 |  |  |  |  | [#912](https://github.com/bornaradusin/PC5/issues/912) by FullTimeAttacker, 2026-12-11; also [#284](https://github.com/bornaradusin/PC5/discussions/284) ✅ Works perfectly |
 | Metal Slug SB Fanthology | ✅ Works perfectly | 2.3.4 | Gamejolt last version | Xbox controller | Default settings. | Run excelent, no issues present. | [#641](https://github.com/bornaradusin/PC5/discussions/641) by evilyashiro666-art, 2026-11-12 |
 | Metroid Dread | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#921](https://github.com/bornaradusin/PC5/issues/921) by cerci123, 2026-12-11 |
 | Metroid Prime 4 Beyond | 🧪 Needs testing | 2.3.6 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#595](https://github.com/bornaradusin/PC5/issues/595) by cerci123, 2026-11-09 |
