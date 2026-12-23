@@ -3,7 +3,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
 **Runs:** ✅ Works perfectly 678 (174 automatic) · 🟡 Playable with issues 40  
-**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 11 · 🧪 Needs testing 318 (267 automatic)  
+**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 11 · 🧪 Needs testing 319 (268 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -257,6 +257,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Digimon Rebirth | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Digimon Story - Time Stranger | ❌ Unresolved: doesn't run | 2.4.2 |  |  |  | It asks for 12.2 GB of memory in one piece at the start, more than the console can give a game. | [#716](https://github.com/bornaradusin/PC5/issues/716) by wxtye, 2026-11-18 |
 | DinoCrisisME | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, 2 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
+| Dino Crisis Seamless HD Project | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | DiRT 3 Complete Edition | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 2 builds</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Dirt Town | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Disco Elysium | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
@@ -386,7 +387,6 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Ghost of Tsushima DC | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 2 builds</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | GHWoRRecomp | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | GIGASWORD | ✅ Works perfectly | 2.4.5 |  |  |  |  | [#485](https://github.com/bornaradusin/PC5/issues/485) by cerci123, 2026-11-05 |
-| Gioco Completo Da Spostare | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, starts on 2 consoles, 2 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Gloomwood | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 | v0.1.315.14 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Goat Simulator 3 | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 2 builds</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Goat Simulator Remastered | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
@@ -513,7 +513,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | The Last of Us Part II | ❌ Unresolved: doesn't run | 2.1.1 |  |  |  | stopped with an error | [#276](https://github.com/bornaradusin/PC5/issues/276) by HusseinBakkal, 2026-11-01 |
 | Last Vanguard | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#419](https://github.com/bornaradusin/PC5/discussions/419) by cerci123, 2026-11-04 |
 | Leafy Corner | ✅ Works perfectly | 2.4.2 | GOG | Xbox controller |  |  | [#709](https://github.com/bornaradusin/PC5/discussions/709) by GabrielSilla, 2026-11-17 |
-| Left 4 Dead | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
+| Left 4 Dead | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Legacy of Kain - Ascendance | ✅ Works perfectly | 2.2.2 | GOG | DualSense |  |  | [#337](https://github.com/bornaradusin/PC5/discussions/337) by JKeyRandom, 2026-11-02 |
 | Legacy of Kain Soul Reaver | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | The Legend of Enveloped Demons | ✅ Works perfectly | 2.1.5 |  |  |  |  | [#290](https://github.com/bornaradusin/PC5/issues/290) by cupben, 2026-11-01 |
@@ -682,7 +682,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Pankapu | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Papers, Please | ✅ Works perfectly | 2.2.2 |  | Keyboard & mouse |  |  | [#348](https://github.com/bornaradusin/PC5/discussions/348) by WolfgarDrastic, 2026-11-03 |
 | ParasiteEve2HD | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 3 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
-| Path of Exile 2 | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.6.2 |  |  |  |  | [#905](https://github.com/bornaradusin/PC5/issues/905) by mataide, 2026-12-10 |
+| Path of Exile 2 | ✅ Works perfectly<br><sub>🤖 Auto: menu on 2 consoles</sub> | 2.6.2 |  |  |  |  | [#905](https://github.com/bornaradusin/PC5/issues/905) by mataide, 2026-12-10 |
 | PC | ✅ Works perfectly<br><sub>🤖 Auto: played on 4 consoles, 4 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Pc-client | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Pcsx2x6 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
@@ -901,6 +901,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Spider-Man: Web of Shadows | 🟡 Playable with issues | 2.2.5 | 1.1 | DualSense |  | Game boots using the main .exe file, but crashes as soon as you press start in the first menu. | [#399](https://github.com/bornaradusin/PC5/discussions/399) by izx-wav, 2026-11-03 |
 | Spindle | ✅ Works perfectly | 2.3.10 | GOG | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#638](https://github.com/bornaradusin/PC5/discussions/638) by cerci123, 2026-11-11 |
 | Spin Rhythm XD | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#34](https://github.com/bornaradusin/PC5/discussions/34) by Theuniquejimmy, 2026-10-25 |
+| SPLINTER CELL | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, 2 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Splinter Cell Blacklist | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, starts on 2 consoles, 2 builds</sub> | 1.8.7 | v1.03 | Xbox controller |  | Test Results * Status: 100% Working * Graphics: Maximum settings * FPS: Stable 60 FPS * Performance: Excellent * Stability: Very high * Gameplay: No issues encountered * Crashes: None | [#118](https://github.com/bornaradusin/PC5/discussions/118) by youss17x, 2026-10-28 |
 | Split Fiction | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Split/Second | 🧪 Needs testing | 2.3.5 |  |  |  | No reply: another copy or version may run. Closes before showing anything | [#525](https://github.com/bornaradusin/PC5/issues/525) by majkpe, 2026-11-06 |
@@ -997,7 +998,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Toziuha Night Order of the Alchemists | ✅ Works perfectly | 2.6.1 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#836](https://github.com/bornaradusin/PC5/discussions/836) by cerci123, 2026-12-03 |
 | TP Perfect Cherry Blossom | ✅ Works perfectly | 2.3.4 | Archive.org | DualSense | Default Settings | Works Perfect | [#698](https://github.com/bornaradusin/PC5/discussions/698) by evilyashiro666-art, 2026-11-16 |
 | Tradução STASIS | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
-| Trails in the Sky 2nd Chapter | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
+| Trails in the Sky 2nd Chapter | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, 2 builds</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Trakonius | ✅ Works perfectly | 2.4.2 | 1 | DualSense |  |  | [#707](https://github.com/bornaradusin/PC5/discussions/707) by play2free, 2026-11-17 |
 | Trinity Fusion | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#33](https://github.com/bornaradusin/PC5/discussions/33) by Theuniquejimmy, 2026-10-25 |
 | Tunic | ✅ Works perfectly | 2.3.1 |  | Xbox controller |  | 120 fps | [#469](https://github.com/bornaradusin/PC5/discussions/469) by majkpe, 2026-11-05 |
