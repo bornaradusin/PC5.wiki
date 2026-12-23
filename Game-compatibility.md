@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 664 (163 automatic) · 🟡 Playable with issues 40  
+**Runs:** ✅ Works perfectly 665 (163 automatic) · 🟡 Playable with issues 40  
 **Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 11 · 🧪 Needs testing 301 (250 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
@@ -988,6 +988,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Unturned | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | UptoGames Net Chicken | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | UptoGames Net Chicken-Invaders | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
+| Valfaris | ✅ Works perfectly | 2.7.2 | Ovagames repack | Xbox controller |  |  | [#1056](https://github.com/bornaradusin/PC5/discussions/1056) by evilyashiro666-art, 2026-12-23 |
 | Valkyrie Elysium | ✅ Works perfectly | 2.3.6 | (UNKNOWN) | None | Default |  | [#586](https://github.com/bornaradusin/PC5/discussions/586) by Alucard-92, 2026-11-09 |
 | ValorMortis | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.6.2 |  |  |  |  | [#877](https://github.com/bornaradusin/PC5/issues/877) by Bablegumum, 2026-12-08; issue [#761](https://github.com/bornaradusin/PC5/issues/761) doesn't run |
 | Vampire Savior Lord of Vampire Nesica Live | ✅ Works perfectly | 2.3.4 | 1.0.0 | Xbox controller | Just configure according to jconfig-universe (google it). | https://jconfig-universe.fandom.com/wiki/Vampire_Savior_-_The_Lord_of_Vampire_for_NESiCAxLive | [#847](https://github.com/bornaradusin/PC5/discussions/847) by evilyashiro666-art, 2026-12-04 |
