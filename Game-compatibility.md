@@ -2,8 +2,8 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 660 (160 automatic) · 🟡 Playable with issues 40  
-**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 11 · 🧪 Needs testing 297 (246 automatic)  
+**Runs:** ✅ Works perfectly 664 (163 automatic) · 🟡 Playable with issues 40  
+**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 11 · 🧪 Needs testing 301 (250 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -39,9 +39,11 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Aliens vs Predator | ✅ Works perfectly | 2.2.8 |  |  |  |  | [#426](https://github.com/bornaradusin/PC5/issues/426) by yaredcf, 2026-11-04; issue [#642](https://github.com/bornaradusin/PC5/issues/642) needs testing |
 | Alone in the Dark: The New Nightmare | ✅ Works perfectly | 2.3.0 |  |  |  |  | [#239](https://github.com/bornaradusin/PC5/issues/239) by ReganW0lf, 2026-11-01 |
 | Alpha | 🧪 Needs testing<br><sub>🤖 Auto: starts on 2 consoles</sub> |  | 1.66 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
+| Amazing Frog | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Amenti | ✅ Works perfectly<br><sub>🤖 Auto: starts on 1 console</sub> | 2.6.1 |  | Keyboard & mouse | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Keyboard & mouse; Frame generation off; Memory Auto; CPU sharing off |  | [#808](https://github.com/bornaradusin/PC5/discussions/808) by cerci123, 2026-11-30 |
 | American Truck Simulator | ✅ Works perfectly | 2.3.5 | ElAmigos, Update1.61.3.1 | Xbox controller | Resolution>1440p Graphicsmem.>2gb StutterFIX>ON | 45~60 FPS at 1440p, with all settings on "High" =D | [#560](https://github.com/bornaradusin/PC5/discussions/560) by nyksca, 2026-11-07 |
 | ANOMALITH | 🧪 Needs testing | 2.4.6 |  |  |  | No reply: another copy or version may run. Stops with an error | [#755](https://github.com/bornaradusin/PC5/issues/755) by videoman190, 2026-11-22 |
+| Anomalous Coffee Machine | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Another Mans Wife | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Anuchard | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.7.0 | Build 8893292 | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#1030](https://github.com/bornaradusin/PC5/discussions/1030) by cerci123, 2026-12-20 |
 | Apartement Story | ✅ Works perfectly | 2.2.7 | TENOKE | Xbox controller |  | Everything works | [#431](https://github.com/bornaradusin/PC5/discussions/431) by Kusanagit, 2026-11-04 |
@@ -188,6 +190,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | CONSTANCE | ✅ Works perfectly | 2.4.5 | Somewhereonthenet | Xbox controller |  | Run great. | [#753](https://github.com/bornaradusin/PC5/discussions/753) by evilyashiro666-art, 2026-11-21 |
 | Contra Evolution | 🧪 Needs testing | 2.3.4 |  |  |  | No reply: another copy or version may run. Return to main pc5 screen and show log error route ^^* | [#500](https://github.com/bornaradusin/PC5/issues/500) by evilyashiro666-art, 2026-11-05 |
 | CONTRA ROGUE CORPS | ✅ Works perfectly | 2.6.2 | Steam | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#959](https://github.com/bornaradusin/PC5/discussions/959) by thvibcuvgcjvj-dot, 2026-12-14 |
+| CONTROL Resonant | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Cookie Cutter | ✅ Works perfectly | 2.2.6 | Build 13926524 | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 | Game works perfect | [#413](https://github.com/bornaradusin/PC5/discussions/413) by cerci123, 2026-11-04; also [#388](https://github.com/bornaradusin/PC5/discussions/388) ✅ Works perfectly |
 | Cooking Academy 3 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Cooking Simulator | ✅ Works perfectly | 2.3.10 |  |  |  |  | [#512](https://github.com/bornaradusin/PC5/issues/512) by Root78, 2026-11-06 |
@@ -249,6 +252,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Diablo II | 🧪 Needs testing | 2.6.3 | v3.3.94995 |  |  | No reply: another copy or version may run. closed before showing anything | [#996](https://github.com/bornaradusin/PC5/issues/996) by kraddk, 2026-12-17 |
 | Diablo + Hellfire | ✅ Works perfectly | 1.6.0 | GOG 1.09 Hellfire v4 | Mouse & Keyboard |  | 1920x1080, native 60fps | [#129](https://github.com/bornaradusin/PC5/discussions/129) by ReganW0lf, 2026-10-28 |
 | Diddy Kong Racing Recomp | ✅ Works perfectly | 2.3.4 | Github ver last | DualSense | Run very well. | Dont can load the texture packs, because this need a new subwindow and the launcher is in first plane always.. out of that 100% playable | [#502](https://github.com/bornaradusin/PC5/discussions/502) by evilyashiro666-art, 2026-11-05 |
+| Digimon Rebirth | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Digimon Story - Time Stranger | ❌ Unresolved: doesn't run | 2.4.2 |  |  |  | It asks for 12.2 GB of memory in one piece at the start, more than the console can give a game. | [#716](https://github.com/bornaradusin/PC5/issues/716) by wxtye, 2026-11-18 |
 | DinoCrisisME | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, 2 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | DiRT 3 Complete Edition | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 2 builds</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
@@ -258,6 +262,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Disgaea 6 Complete | 🧪 Needs testing | 2.3.7 |  |  |  | No reply: another copy or version may run. stopped with an error | [#602](https://github.com/bornaradusin/PC5/issues/602) by jei987, 2026-11-09 |
 | Disgaea 7 Vows of the Virtueless | ✅ Works perfectly | 2.3.7 | Steam | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#603](https://github.com/bornaradusin/PC5/discussions/603) by jei987, 2026-11-09 |
 | Disgaea PC | 🧪 Needs testing | 2.3.7 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#605](https://github.com/bornaradusin/PC5/issues/605) by jei987, 2026-11-09 |
+| Disney Infinity | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 | 1.0 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Dispatch | ✅ Works perfectly | 1.5.0 | Repack | Xbox controller |  |  | [#507](https://github.com/bornaradusin/PC5/discussions/507) by greenarcotics, 2026-11-06 |
 | Divinum | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 | Game works perfect | [#415](https://github.com/bornaradusin/PC5/discussions/415) by cerci123, 2026-11-04 |
 | DKR-R-1 0 21-Windows | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
@@ -280,7 +285,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Dreadmoor | ✅ Works perfectly | 2.3.11 | Steam | DualSense |  |  | [#656](https://github.com/bornaradusin/PC5/discussions/656) by Alice89634, 2026-11-13 |
 | Dreams of Saturn FE | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Dreamspring | ✅ Works perfectly | 2.6.3 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#969](https://github.com/bornaradusin/PC5/discussions/969) by cerci123, 2026-12-15 |
-| Driver San Francisco | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
+| Driver-San-Francisco Win EN-FR-DE-ES-IT-NL-SV-NO-DA-PL-CS-R… | 🧪 Needs testing<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Drunken Goddess Reflux | ✅ Works perfectly | 2.6.2 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing on; Sound 5.1 | It works well; I haven’t had any issues with 1080p resolution, but in 4K, it crashed after several minutes of gameplay. | [#1009](https://github.com/bornaradusin/PC5/discussions/1009) by ragamurffin, 2026-12-19 |
 | Dune: Awakening | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console, 2 builds</sub> | 2.6.2 |  |  |  |  | [#946](https://github.com/bornaradusin/PC5/issues/946) by piotr21l, 2026-12-13; issue [#264](https://github.com/bornaradusin/PC5/issues/264) doesn't run |
 | Dungeon Siege III | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
@@ -302,7 +307,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Enlisted | 🛡️ Anti-cheat: can't run | 2.0.8 |  |  |  | It runs anti-cheat, which needs Windows' own kernel and can't run on the PS5, whichever copy. | [#234](https://github.com/bornaradusin/PC5/issues/234) by sahedmawlod479-glitch, 2026-11-01 |
 | Enshrouded | ✅ Works perfectly | 2.2.6 |  |  |  |  | [#400](https://github.com/bornaradusin/PC5/issues/400) by Theuniquejimmy, 2026-11-03; also [#30](https://github.com/bornaradusin/PC5/discussions/30) ✅ Works perfectly |
 | Enslaved | ✅ Works perfectly | 2.2.2 | Steamrip | Xbox controller |  | Maxima calidad. 60 fps estables | [#350](https://github.com/bornaradusin/PC5/discussions/350) by ronrivas18-jpg, 2026-11-03 |
-| Escape Academy 2 Back 2 School=stopmewing | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
+| Escape Academy 2 Back 2 School=stopmewing | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Escape from Duckov | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 | v2.3.30 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Escape from Ever After | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#417](https://github.com/bornaradusin/PC5/discussions/417) by cerci123, 2026-11-04 |
 | The Escapists 2 | ✅ Works perfectly |  |  | DualSense |  |  | [#558](https://github.com/bornaradusin/PC5/discussions/558) by Kusanagit, 2026-11-07 |
@@ -574,7 +579,6 @@ Which games run in PC5: the games players report running, from the [Game compati
 | MK2 Remix MUGEN | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.6.2 | Repack | DualSense | 32-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#956](https://github.com/bornaradusin/PC5/discussions/956) by thvibcuvgcjvj-dot, 2026-12-14 |
 | MK NEW ERA 2026 | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Mktr | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
-| MK Trilogy HD Public Beta 1 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | MLLTMDJCK-v106-PGME | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Mmv-lite | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | MMW-64 | ✅ Works perfectly | 2.2.9 |  |  |  |  | [#282](https://github.com/bornaradusin/PC5/issues/282) by jei987, 2026-11-01 |
@@ -626,7 +630,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | No Man's Sky | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console; was 🧪 Needs testing</sub> | 2.7.1 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#509](https://github.com/bornaradusin/PC5/issues/509) by lulurigia, 2026-11-06 |
 | No Rest for the Wicked | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.6.2 | v28175 | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#993](https://github.com/bornaradusin/PC5/discussions/993) by adonayart, 2026-12-17; also [#1044](https://github.com/bornaradusin/PC5/discussions/1044) 🟡 Playable with issues; issue [#760](https://github.com/bornaradusin/PC5/issues/760) fixed |
 | Noreya: The Gold Project | 🧪 Needs testing | 2.3.13 |  |  |  | No reply: another copy or version may run. ended unexpectedly | [#693](https://github.com/bornaradusin/PC5/issues/693) by cerci123, 2026-11-15; issue [#550](https://github.com/bornaradusin/PC5/issues/550) doesn't run |
-| Observation | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
+| Observation | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Oceaneers V0 1 4o | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Ocean's Heart | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.6.3-test10 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-18 |
 | Odio El Chocolate | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
@@ -752,7 +756,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | RIDE 6 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  | v1913756 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Ridge Racer Collection | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | R I P Reincarnation Insurance Program | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
-| Risen | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
+| Risen | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Risen 3: Titan Lords Enhanced Edition | 🟡 Playable with issues | 2.6.1 | Steam/3.03 | Keyboard & mouse | Standard settings but locked at 30fps | Plays well for most part with stable FPS I think. Intro logos and main menu background movie doesn't play. Sound is ok, saves are ok. Biggest issue: trees glitch a bit, they bend and warp horizontally for a split second, happens several times but seems to become less severe the longer you stay in a given area. | [#821](https://github.com/bornaradusin/PC5/discussions/821) by TonyCliffton, 2026-12-02 |
 | Risk of Rain 2 | ✅ Works perfectly | 1.4.0 |  | DualSense |  | Seems to work perfectly. I tried the splitscreen mod and it worked with two controllers as well | [#245](https://github.com/bornaradusin/PC5/discussions/245) by xDoughx, 2026-11-01 |
 | Rivage | ✅ Works perfectly | 2.3.5 | v1.3.5 | Xbox controller | Do not set the graphics settings higher than “high” |  | [#626](https://github.com/bornaradusin/PC5/discussions/626) by Kusanagit, 2026-11-11 |
@@ -774,6 +778,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Sacred Underworld | ✅ Works perfectly | 1.8.8 |  |  |  | The mouse pointer reaches every edge of the 4:3 picture from PC5 1.8.8. | [#99](https://github.com/bornaradusin/PC5/issues/99) by gaoyimin1980, 2026-10-27 |
 | Saint Seiya Soldiers Soul PC | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Saints Row 2 | ✅ Works perfectly | 2.4.7 |  |  |  |  | [#741](https://github.com/bornaradusin/PC5/issues/741) by Bellzers96, 2026-11-21 |
+| Salt and Santuary | ✅ Works perfectly | 2.7.2 | Elenemigos repack | Xbox controller | Works perfect |  | [#1055](https://github.com/bornaradusin/PC5/discussions/1055) by evilyashiro666-art, 2026-12-23 |
 | Sam & Max Save the World | ✅ Works perfectly | 2.6.1 | GoG 2.0.0.25 | Keyboard & mouse | Don't know if they were needed but I used: Game Mem 4gb, Graphics Mem 3gb, Stutter Fix ON. 1080p | This is the original TellTale version, NOT the censored Skunkape "remaster". Cover had to be manually searched for by full actual name. The games in built chapter select launcher appears but does not work. I have to manually switch the .exe target to the particular individual episodes .exe. Be aware that the old invisible Sybil bug can still happen. Completed episode 1. Ran perfectly smooth. Original pc version never had controller support but PC5 kbm setting works fine on the dual sense. Also tried a real mouse, worked fine. | [#920](https://github.com/bornaradusin/PC5/discussions/920) by MeinStuff, 2026-12-11 |
 | Samurai | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Samurai Warriors 4 DX | ✅ Works perfectly | 1.9.8 | 1.0.10 | Xbox controller |  |  | [#173](https://github.com/bornaradusin/PC5/discussions/173) by SuperLeiyan, 2026-10-30 |
@@ -796,6 +801,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Sega Model 3 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Sega Rally | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Segarally2 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
+| Sega VS Capcom S1 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Sekiro: Shadows Die Twice | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.1.1 | Steam (Cracked), 1.06 | None |  | It works perfectly at 2K resolution with the highest settings. | [#278](https://github.com/bornaradusin/PC5/discussions/278) by HusseinBakkal, 2026-11-01; issue [#650](https://github.com/bornaradusin/PC5/issues/650) playable with issues |
 | Sephiria | ✅ Works perfectly | 1.8.5 |  | None | Xbox controller. |  | [#105](https://github.com/bornaradusin/PC5/discussions/105) by Theuniquejimmy, 2026-10-27 |
 | Serious Sam 4 | ✅ Works perfectly |  | GOG-V1.09 | Xbox controller |  | Click 'yes' to bypass the error that appears. | [#477](https://github.com/bornaradusin/PC5/discussions/477) by rifat1616rk-create, 2026-11-05 |
@@ -875,6 +881,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | STAGE TOUR | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | The Stanley Parable: Ultra Deluxe | ✅ Works perfectly | 2.3.5 | GOG | Keyboard & mouse | If the mouse is not visible during initial setup, use the right joystick to highlight the options |  | [#557](https://github.com/bornaradusin/PC5/discussions/557) by Kusanagit, 2026-11-07 |
 | Starbites | ✅ Works perfectly |  | Store | DualSense |  |  | [#505](https://github.com/bornaradusin/PC5/discussions/505) by lucioapply-ux, 2026-11-06 |
+| Starship-Troopers Win EN Full | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Star Wars - Knights of the Old Republic | 🔍 Being looked at | 2.7.0 |  |  |  | Freezes, or has to be closed | [#1024](https://github.com/bornaradusin/PC5/issues/1024) by Klift84, 2026-12-20 |
 | Star Wars - KotOR | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Star Wars Outlaws | 🏪 Copy needs its store's app | 2.0.8 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#230](https://github.com/bornaradusin/PC5/issues/230) by HusseinBakkal, 2026-11-01 |
@@ -929,6 +936,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | TCG Card Shop Simulator Prologue | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | TDU2 | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  | Build 16, v034 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Teaka2 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
+| Teenage-Mutant-Ninja-Turtles Win EN RIP | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | TEKKEN 7 | ✅ Works perfectly | 2.6.2 | Repack | DualSense | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#954](https://github.com/bornaradusin/PC5/discussions/954) by thvibcuvgcjvj-dot, 2026-12-14 |
 | TEKKEN 7 V5 10 Incl | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Tekken 8 | ✅ Works perfectly<br><sub>🤖 Auto: menu on 2 consoles, starts on 3 consoles, 3 builds</sub> | 2.3.10 | Elamigos | Xbox controller |  |  | [#643](https://github.com/bornaradusin/PC5/discussions/643) by narilala100, 2026-11-12 |
@@ -972,7 +980,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Ultimate Sonic Smackdown | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Ultimate-Spider-Man Win EN Full | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | UNBEATABLE-SteamRIP.com | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
-| Undertale | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
+| Undertale | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Under the Island | ✅ Works perfectly | 1.8.5 |  | DualSense |  |  | [#107](https://github.com/bornaradusin/PC5/discussions/107) by Theuniquejimmy, 2026-10-27 |
 | Unicycle Together | 🧪 Needs testing | 2.2.5 | v1.2.1.0 |  |  | No reply: another copy or version may run. closed before showing anything | [#385](https://github.com/bornaradusin/PC5/issues/385) by joker-zone, 2026-11-03 |
 | Unreal Tournament 2004 | ✅ Works perfectly | 2.6.2 |  | Keyboard & mouse | 64-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Look very nice and my Nostalgie Heart is gone crasy with a real Key you can play online | [#978](https://github.com/bornaradusin/PC5/discussions/978) by bloodydevil45-max, 2026-12-16 |
