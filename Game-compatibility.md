@@ -2,8 +2,8 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 679 (174 automatic) · 🟡 Playable with issues 40  
-**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 11 · 🧪 Needs testing 319 (268 automatic)  
+**Runs:** ✅ Works perfectly 678 (174 automatic) · 🟡 Playable with issues 40  
+**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 11 · 🧪 Needs testing 320 (269 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -26,7 +26,6 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Aeterna Lucis | ✅ Works perfectly | 2.6.1 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#840](https://github.com/bornaradusin/PC5/discussions/840) by cerci123, 2026-12-03 |
 | Agent 64 | ✅ Works perfectly | 2.3.7 | Steam v1020 | Xbox controller |  |  | [#598](https://github.com/bornaradusin/PC5/discussions/598) by jei987, 2026-11-09 |
 | Age of Barbarians Chronicles | ✅ Works perfectly | 2.2.2 | GOG | Xbox controller |  |  | [#332](https://github.com/bornaradusin/PC5/discussions/332) by JKeyRandom, 2026-11-02 |
-| Age of Empires III: Definitive Edition | ✅ Works perfectly | 2.7.2 | Version 6.66 Update 9 (modified PC rele… | Keyboard & mouse | Age of Empires III: Definitive Edition successfully runs on PS5 using PC5 2.7.2. - PS5 firmware: 12.40 - Game version: 100.19.18309.0 - Release: DODI Repack - Resolution: 4K (3840 × 2160) - Graphics settings: Maximum / Ultra - Display refresh rate: 60 Hz - Controls: Physical keyboard and mouse The game runs smoothly at maximum graphics settings in 4K. Keyboard and mouse are connected and working correctly. Exact FPS has not been measured. Long-term stability and multiplayer compatibility have not been verified. |  | [#1059](https://github.com/bornaradusin/PC5/discussions/1059) by pilucecil-beep, 2026-12-23 |
 | Age of Empires HD Edition | 🟡 Playable with issues | 2.3.2 |  | Keyboard & mouse |  | Game works fine, mouse works too, but keyboard is not recognized. | [#468](https://github.com/bornaradusin/PC5/discussions/468) by matusewicz, 2026-11-05 |
 | Aggelos 2 | ✅ Works perfectly | 2.2.1 |  | Xbox controller |  | Game runs now good. No more slowdon in the menu. | [#327](https://github.com/bornaradusin/PC5/discussions/327) by cerci123, 2026-11-02; issue [#218](https://github.com/bornaradusin/PC5/issues/218) fixed |
 | Alabaster Dawn | ❌ Unresolved: doesn't run | 2.2.4 |  |  |  | NW.js game: needs several programs running at once, which the PS5 can't do. With --single-process it reaches the loading screen and hangs. | [#354](https://github.com/bornaradusin/PC5/issues/354) by cerci123, 2026-11-03; issue [#315](https://github.com/bornaradusin/PC5/issues/315) doesn't run |
@@ -715,7 +714,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Pro Evolution Soccer 2018 | 🧪 Needs testing | 2.4.7 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#780](https://github.com/bornaradusin/PC5/issues/780) by tutu7452, 2026-11-24 |
 | Pro Evolution Soccer 6 | ✅ Works perfectly | 2.1.3 |  | Xbox controller |  |  | [#296](https://github.com/bornaradusin/PC5/discussions/296) by youss17x, 2026-11-02 |
 | Professor Layton and the New World of Steam | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
-| Program Files (X86) | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
+| Program Files (X86) | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Project 06 - Silver Release (Patch v1.45) | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Project Dream PC | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#778](https://github.com/bornaradusin/PC5/issues/778) by GymBroSkeletor, 2026-11-24 |
 | Project I.G.I : I’m Going In | 🟡 Playable with issues | 1.9.5 | v1.0 | Keyboard & mouse | going into the game’s Manage menu, selecting Change Program, opening dgVoodooCpl.exe, going to the DirectX tab, enabling Disable and passthrough to real DirectX, clicking Apply then OK, then returning to Manage, choosing Change Program again, selecting IGI.exe, clicking OK, and launching the game successfully | Performance was around 15 FPS in the main menu, fluctuating between 15 and 30 FPS during gameplay without Frame Generation, and reaching around 60 FPS with some drops to 47 to 50 when Frame Generation was enabled. The game is very old, which may be one reason for the low performance. It’s probably not the fault of PC5 itself, but rather compatibility limitations with the game and the software. Hopefully future PC5 updates will bring compatibility fixes that let the game run smoothly with excellent performance. | [#155](https://github.com/bornaradusin/PC5/discussions/155) by youss17x, 2026-10-29 |
@@ -996,6 +995,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Tormentum II | ✅ Works perfectly | 1.9.0 |  | Keyboard & mouse |  |  | [#137](https://github.com/bornaradusin/PC5/discussions/137) by joseandantas-boop, 2026-10-28 |
 | Touhou 12.3 - Hisoutensoku | ✅ Works perfectly | 1.9.5 |  |  | Program: th123.exe. △ › Controller: Xbox controller. | 60 fps. | [#153](https://github.com/bornaradusin/PC5/issues/153) by mikunoises1, 2026-10-28 |
 | Toxic2 | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, 5 builds</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
+| Toy Story 3 | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Toziuha Night Order of the Alchemists | ✅ Works perfectly | 2.6.1 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#836](https://github.com/bornaradusin/PC5/discussions/836) by cerci123, 2026-12-03 |
 | TP Perfect Cherry Blossom | ✅ Works perfectly | 2.3.4 | Archive.org | DualSense | Default Settings | Works Perfect | [#698](https://github.com/bornaradusin/PC5/discussions/698) by evilyashiro666-art, 2026-11-16 |
 | Tradução STASIS | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
