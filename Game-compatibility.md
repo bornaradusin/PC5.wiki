@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 678 (174 automatic) · 🟡 Playable with issues 40  
+**Runs:** ✅ Works perfectly 679 (174 automatic) · 🟡 Playable with issues 40  
 **Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 11 · 🧪 Needs testing 319 (268 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
@@ -26,6 +26,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Aeterna Lucis | ✅ Works perfectly | 2.6.1 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#840](https://github.com/bornaradusin/PC5/discussions/840) by cerci123, 2026-12-03 |
 | Agent 64 | ✅ Works perfectly | 2.3.7 | Steam v1020 | Xbox controller |  |  | [#598](https://github.com/bornaradusin/PC5/discussions/598) by jei987, 2026-11-09 |
 | Age of Barbarians Chronicles | ✅ Works perfectly | 2.2.2 | GOG | Xbox controller |  |  | [#332](https://github.com/bornaradusin/PC5/discussions/332) by JKeyRandom, 2026-11-02 |
+| Age of Empires III: Definitive Edition | ✅ Works perfectly | 2.7.2 | Version 6.66 Update 9 (modified PC rele… | Keyboard & mouse | Age of Empires III: Definitive Edition successfully runs on PS5 using PC5 2.7.2. - PS5 firmware: 12.40 - Game version: 100.19.18309.0 - Release: DODI Repack - Resolution: 4K (3840 × 2160) - Graphics settings: Maximum / Ultra - Display refresh rate: 60 Hz - Controls: Physical keyboard and mouse The game runs smoothly at maximum graphics settings in 4K. Keyboard and mouse are connected and working correctly. Exact FPS has not been measured. Long-term stability and multiplayer compatibility have not been verified. |  | [#1059](https://github.com/bornaradusin/PC5/discussions/1059) by pilucecil-beep, 2026-12-23 |
 | Age of Empires HD Edition | 🟡 Playable with issues | 2.3.2 |  | Keyboard & mouse |  | Game works fine, mouse works too, but keyboard is not recognized. | [#468](https://github.com/bornaradusin/PC5/discussions/468) by matusewicz, 2026-11-05 |
 | Aggelos 2 | ✅ Works perfectly | 2.2.1 |  | Xbox controller |  | Game runs now good. No more slowdon in the menu. | [#327](https://github.com/bornaradusin/PC5/discussions/327) by cerci123, 2026-11-02; issue [#218](https://github.com/bornaradusin/PC5/issues/218) fixed |
 | Alabaster Dawn | ❌ Unresolved: doesn't run | 2.2.4 |  |  |  | NW.js game: needs several programs running at once, which the PS5 can't do. With --single-process it reaches the loading screen and hangs. | [#354](https://github.com/bornaradusin/PC5/issues/354) by cerci123, 2026-11-03; issue [#315](https://github.com/bornaradusin/PC5/issues/315) doesn't run |
