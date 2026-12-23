@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 696 (190 automatic) · 🟡 Playable with issues 40  
+**Runs:** ✅ Works perfectly 697 (190 automatic) · 🟡 Playable with issues 40  
 **Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 13 · 🧪 Needs testing 353 (303 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
@@ -298,6 +298,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Dreadmoor | ✅ Works perfectly | 2.3.11 | Steam | DualSense |  |  | [#656](https://github.com/bornaradusin/PC5/discussions/656) by Alice89634, 2026-11-13 |
 | Dreams of Saturn FE | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Dreamspring | ✅ Works perfectly | 2.6.3 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#969](https://github.com/bornaradusin/PC5/discussions/969) by cerci123, 2026-12-15 |
+| Driver San Francisco | ✅ Works perfectly | 2.006 |  | Xbox controller | xbox + dualsense |  | [#1065](https://github.com/bornaradusin/PC5/discussions/1065) by HosseinTM165, 2026-12-23 |
 | Driver-San-Francisco Win EN-FR-DE-ES-IT-NL-SV-NO-DA-PL-CS-R… | 🧪 Needs testing<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Drunken Goddess Reflux | ✅ Works perfectly | 2.6.2 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing on; Sound 5.1 | It works well; I haven’t had any issues with 1080p resolution, but in 4K, it crashed after several minutes of gameplay. | [#1009](https://github.com/bornaradusin/PC5/discussions/1009) by ragamurffin, 2026-12-19 |
 | Dune: Awakening | ✅ Works perfectly<br><sub>🤖 Auto: menu on 2 consoles, 3 builds</sub> | 2.6.2 |  |  |  |  | [#946](https://github.com/bornaradusin/PC5/issues/946) by piotr21l, 2026-12-13; issue [#264](https://github.com/bornaradusin/PC5/issues/264) doesn't run |
