@@ -3,7 +3,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
 **Runs:** ✅ Works perfectly 702 (195 automatic) · 🟡 Playable with issues 40  
-**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 15 · 🧪 Needs testing 357 (307 automatic)  
+**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 16 · 🧪 Needs testing 357 (307 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -549,6 +549,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Last Vanguard | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#419](https://github.com/bornaradusin/PC5/discussions/419) by cerci123, 2026-11-04 |
 | Leafy Corner | ✅ Works perfectly | 2.4.2 | GOG | Xbox controller |  |  | [#709](https://github.com/bornaradusin/PC5/discussions/709) by GabrielSilla, 2026-11-17 |
 | Left 4 Dead | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
+| Left 4 Dead 2 | 🔍 Being looked at | 2.7.2 |  |  |  | Something else | [#1069](https://github.com/bornaradusin/PC5/issues/1069) by thvibcuvgcjvj-dot, 2026-12-24 |
 | Legacy of Kain - Ascendance | ✅ Works perfectly | 2.2.2 | GOG | DualSense |  |  | [#337](https://github.com/bornaradusin/PC5/discussions/337) by JKeyRandom, 2026-11-02 |
 | Legacy of Kain Soul Reaver | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | The Legend of Enveloped Demons | ✅ Works perfectly | 2.1.5 |  |  |  |  | [#290](https://github.com/bornaradusin/PC5/issues/290) by cupben, 2026-11-01 |
