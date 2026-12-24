@@ -3,7 +3,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
 **Runs:** ✅ Works perfectly 704 (196 automatic) · 🟡 Playable with issues 40  
-**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 16 · 🧪 Needs testing 357 (307 automatic)  
+**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 17 · 🧪 Needs testing 359 (309 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -163,6 +163,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Castlevania Lords of Shadow 2 | ✅ Works perfectly | 2.2.5 | ElAmigos (Spanish version): | Xbox controller | 1. The game's exe did not start as-is, so I patched it with Steamless v3.1.0.5 by atom0s (removes the Steam stub) and launched the patched exe. 2. Graphics: 4K resolution, everything set to Ultra for the options that can be selected, High for the rest. 3. Controls: installed "Castlevania Lords of Shadow 2 DualShock Mod" to map the controls and show PlayStation buttons: https://www.nexusmods.com/castlevanialordsofshadow2/mods/13 | - Gameplay: play 1 hour, no problems - Resolution: 4K - Performance: 60fps - Sound: working - Save/load: working - Setup: PS5 firmware 13.60, game on internal storage | [#407](https://github.com/bornaradusin/PC5/discussions/407) by andrespardotapia, 2026-11-04 |
 | Castlevania Lords of Shadow - Mirror of Fate HD | ✅ Works perfectly | 2.6.1 | steam | Xbox controller | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | if you get error unpack the game exe file with steamless by atom0s then choose unpacked game exe | [#827](https://github.com/bornaradusin/PC5/discussions/827) by volko04, 2026-12-02 |
 | Castlevania Lords of the Shadow - Ultimate Edition | ✅ Works perfectly | 1.8.0 | Steam, (unknown version) | None | Settings default |  | [#124](https://github.com/bornaradusin/PC5/discussions/124) by Alucard-92, 2026-10-28 |
+| Catch Me | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | Catherine Classic | 🧪 Needs testing | 2.3.10 | Build 4051080 |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#628](https://github.com/bornaradusin/PC5/issues/628) by george-asda, 2026-11-11 |
 | Cemu | 🧪 Needs testing | 2.3.5 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#517](https://github.com/bornaradusin/PC5/issues/517) by cerci123, 2026-11-06 |
 | Ceville | 🧪 Needs testing | 2.4.5 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#737](https://github.com/bornaradusin/PC5/issues/737) by Jv360, 2026-11-20 |
@@ -318,6 +319,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Egg | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 2 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Elden Ring | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 3 consoles, 3 builds</sub> | 2.3.11 | Fitgirl | Xbox controller | Game runs perfectly with stunning graphics, just keep it below 4k because it won't pass the first cutscene. I am playing the game from external hard drive and it runs smoothly, only issue is during character creation, you will need to switch to mouse and keyboard in order to name your character then switch back to xbox controller afterwards. |  | [#672](https://github.com/bornaradusin/PC5/discussions/672) by youmessaoudi007-hub, 2026-11-14; issue [#612](https://github.com/bornaradusin/PC5/issues/612) fixed |
 | Elementallis | ✅ Works perfectly | 1.5.0 |  | DualSense |  |  | [#25](https://github.com/bornaradusin/PC5/discussions/25) by Theuniquejimmy, 2026-10-25 |
+| Elven Love | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | Emery Hearts | ✅ Works perfectly | 2.6.1 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#834](https://github.com/bornaradusin/PC5/discussions/834) by cerci123, 2026-12-03 |
 | End of Abyss | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, menu on 4 consoles, 2 builds</sub> | 2.1.1 | v1.0.1.8 | DualSense |  | 1080p-epic-60 fps https://imgup.uk/v/DkwHCpxP https://www.youtube.com/watch?v=JcdAaA4j5Wc | [#281](https://github.com/bornaradusin/PC5/discussions/281) by volko04, 2026-11-01 |
 | EnGarde | ✅ Works perfectly | 2.3.6 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Another Steamstub error. install on PLAYDEN first then copied again to PC5 | [#582](https://github.com/bornaradusin/PC5/discussions/582) by volko04, 2026-11-08 |
@@ -509,12 +511,13 @@ Which games run in PC5: the games players report running, from the [Game compati
 | JDM | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Jett: The Far Shore + Given Time | ✅ Works perfectly | 2.0.7 | Build.11026697 | DualSense |  | https://streamable.com/xds8yy game detects dualsense, runs mostly 60 fps sometimes 45-50 fps https://imgup.uk/v/qAahMbGk | [#220](https://github.com/bornaradusin/PC5/discussions/220) by volko04, 2026-10-31 |
 | JOGOS PC | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
-| John Carpenters Toxic Commando | 🧪 Needs testing<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
+| John Carpenters Toxic Commando | 🔍 Being looked at<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> |  |  |  |  | I added the old logs from the old version of PC5 since this version will not create a log for it | [#1072](https://github.com/bornaradusin/PC5/issues/1072) by Dongfanglongja, 2026-12-24 |
 | Juegos Pc | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Jump Force | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, 3 builds</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Jump Ultimate Stars.win | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Just Cause 2 | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Just Cause 2 - Complete Edition | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
+| Just Shapes and Beats | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  | v1.6.50 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | Katana Zero | ✅ Works perfectly<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> | 2.0.8 | windows version | Xbox controller |  |  | [#250](https://github.com/bornaradusin/PC5/discussions/250) by majkpe, 2026-11-01 |
 | Keeper | ✅ Works perfectly | 1.4.0 | 5.5.4.0 | Xbox controller |  |  | [#199](https://github.com/bornaradusin/PC5/discussions/199) by 1crossover, 2026-10-31 |
 | Kenshi | 🟡 Playable with issues | 2.3.8 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#566](https://github.com/bornaradusin/PC5/issues/566) by LYR1C9, 2026-11-07 |
