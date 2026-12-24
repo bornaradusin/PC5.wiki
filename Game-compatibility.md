@@ -3,7 +3,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
 **Runs:** ✅ Works perfectly 702 (195 automatic) · 🟡 Playable with issues 40  
-**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 14 · 🧪 Needs testing 357 (307 automatic)  
+**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 15 · 🧪 Needs testing 357 (307 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -405,6 +405,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Gears Tactics | 🏪 Copy needs its store's app | 2.1.1 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#279](https://github.com/bornaradusin/PC5/issues/279) by volko04, 2026-11-01 |
 | Geometry Dash | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 2 builds</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | GetsuFumaDen: Undying Moon | ❌ Unresolved: doesn't run | 2.0.8 |  |  |  | Starts, but isn't playable | [#232](https://github.com/bornaradusin/PC5/issues/232) by codyng, 2026-11-01 |
+| Ghostbusters The Video Game Remastered | 🔍 Being looked at | 2.7.2 |  |  |  | Stops with an error | [#1068](https://github.com/bornaradusin/PC5/issues/1068) by thvibcuvgcjvj-dot, 2026-12-24 |
 | Ghost of Tsushima DC | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 2 builds</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | GHWoRRecomp | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | GIGASWORD | ✅ Works perfectly | 2.4.5 |  |  |  |  | [#485](https://github.com/bornaradusin/PC5/issues/485) by cerci123, 2026-11-05 |
