@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 703 (195 automatic) · 🟡 Playable with issues 40  
+**Runs:** ✅ Works perfectly 704 (196 automatic) · 🟡 Playable with issues 40  
 **Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 16 · 🧪 Needs testing 357 (307 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
@@ -523,6 +523,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Killer Instinct | ✅ Works perfectly | 2.3.4 |  | Xbox controller |  |  | [#514](https://github.com/bornaradusin/PC5/discussions/514) by majkpe, 2026-11-06; also [#269](https://github.com/bornaradusin/PC5/discussions/269) ✅ Works perfectly |
 | Killer Instinct.wine | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, menu on 6 consoles, 6 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | The Killer Is Dead Nightmare Edition | ✅ Works perfectly |  | Ovagames 2019 version update | Xbox controller |  |  | [#1050](https://github.com/bornaradusin/PC5/discussions/1050) by evilyashiro666-art, 2026-12-22 |
+| The-Killing-Antidote-AnkerGames | ✅ Works perfectly<br><sub>🤖 Auto: played on 4 consoles, 4 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | Kill It with Fire 2 | ✅ Works perfectly | 2.3.10 | 1.00 | Xbox controller |  |  | [#648](https://github.com/bornaradusin/PC5/discussions/648) by mamdreza, 2026-11-12 |
 | Killzone 2 PC Port | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Kingdoms of Amalur Re-Reckoning | ✅ Works perfectly | 2.3.1 |  | Xbox controller | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation on; Memory Auto; CPU sharing off | Perfeito | [#465](https://github.com/bornaradusin/PC5/discussions/465) by Darckbreaker, 2026-11-05 |
@@ -723,7 +724,6 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Papers, Please | ✅ Works perfectly | 2.2.2 |  | Keyboard & mouse |  |  | [#348](https://github.com/bornaradusin/PC5/discussions/348) by WolfgarDrastic, 2026-11-03 |
 | ParasiteEve2HD | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 3 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Path of Exile 2 | ✅ Works perfectly<br><sub>🤖 Auto: menu on 3 consoles, 2 builds</sub> | 2.6.2 |  |  |  |  | [#905](https://github.com/bornaradusin/PC5/issues/905) by mataide, 2026-12-10 |
-| PC | ✅ Works perfectly<br><sub>🤖 Auto: played on 4 consoles, 4 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Pc-client | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Pcsx2x6 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Persona 4 Arena Ultimax | 🔍 Being looked at | 2.7.0 |  |  |  | Closes before showing anything | [#1038](https://github.com/bornaradusin/PC5/issues/1038) by evilyashiro666-art, 2026-12-20 |
@@ -988,7 +988,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Subnautica | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Subnautica2 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Sumerian Six | ✅ Works perfectly | 2.4.5 | v1.0.3-P2P | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | Use pc5 newest update | [#735](https://github.com/bornaradusin/PC5/discussions/735) by volko04, 2026-11-20; issue [#580](https://github.com/bornaradusin/PC5/issues/580) fixed |
-| SUMMER VACATION | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
+| SUMMER VACATION | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | Sunset Overdrive | ✅ Works perfectly | 2.3.5 | 1.0 | DualSense |  | Just working in steam rip (codex) version! | [#571](https://github.com/bornaradusin/PC5/discussions/571) by Madrugabiel, 2026-11-08 |
 | Sunset Overdrive DLL | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, starts on 2 consoles, 2 builds</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Super Bomberman Collection | ✅ Works perfectly | 2.4.2 |  | DualSense |  |  | [#717](https://github.com/bornaradusin/PC5/discussions/717) by xDoughx, 2026-11-19 |
@@ -1014,6 +1014,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Takeover 2 PC | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, menu on 3 consoles, 3 builds</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Tales of Eternia | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Tales of Eternia Remastered | ✅ Works perfectly | 1.8.5 |  | None |  | Takes awhile to install and looks like it hangs due to 30000 small files. | [#106](https://github.com/bornaradusin/PC5/discussions/106) by Theuniquejimmy, 2026-10-27 |
+| TAPE TO TAPE | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | TCG CARD SHOP SIMULATOR | ✅ Works perfectly | 1.9.4 | 1.04 | DualSense |  | Status: Works perfectly ✅ Tested TCG Card Shop Simulator on a jailbroken PS5 using PC5 v1.8.0 (firmware 13.59). * ✅ Game launches successfully. * ✅ Main menu displays correctly. * ✅ DualSense controller works. * ✅ Gameplay works. * ✅ Shop interactions work. * ✅ Saving and loading work. * ✅ No issues encountered during testing. * ✅ Game executable can launch without the Steam client on Windows. Overall: Fully playable on PC5. All tested features are working correctly. Performance: No exact FPS measurements recorded. | [#152](https://github.com/bornaradusin/PC5/discussions/152) by manoesabourin488-ui, 2026-10-28 |
 | TCG Card Shop Simulator Prologue | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | TDU2 | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  | Build 16, v034 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
