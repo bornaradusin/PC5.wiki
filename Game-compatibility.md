@@ -3,7 +3,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
 **Runs:** ✅ Works perfectly 709 (201 automatic) · 🟡 Playable with issues 40  
-**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 21 · 🧪 Needs testing 377 (327 automatic)  
+**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 22 · 🧪 Needs testing 377 (327 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -104,6 +104,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | BioGun | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 | v1.7.0.0 |  |  |  | [#884](https://github.com/bornaradusin/PC5/issues/884) by cerci123, 2026-12-08; issue [#690](https://github.com/bornaradusin/PC5/issues/690) doesn't run |
 | Biomass | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.6.3 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#1011](https://github.com/bornaradusin/PC5/discussions/1011) by cerci123, 2026-12-19 |
 | Bionic Bay | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
+| Bionic Commando - Rearmed | 🔍 Being looked at | 2.7.2 |  |  |  | Stops with an error | [#1078](https://github.com/bornaradusin/PC5/issues/1078) by obeecat, 2026-12-24 |
 | BioShock Remastered | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | The Black Heart (Mugen) | ✅ Works perfectly | 2.2.2 |  | Xbox controller | Standart |  | [#349](https://github.com/bornaradusin/PC5/discussions/349) by WolfgarDrastic, 2026-11-03 |
 | Blackwood | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.6.0 |  |  |  |  | [#742](https://github.com/bornaradusin/PC5/issues/742) by Bellzers96, 2026-11-21 |
