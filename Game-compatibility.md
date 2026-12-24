@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 702 (195 automatic) · 🟡 Playable with issues 40  
+**Runs:** ✅ Works perfectly 703 (195 automatic) · 🟡 Playable with issues 40  
 **Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 16 · 🧪 Needs testing 357 (307 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
@@ -295,6 +295,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Dragonloop | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#416](https://github.com/bornaradusin/PC5/discussions/416) by cerci123, 2026-11-04 |
 | Dragon Quest VII Reimagined | ✅ Works perfectly | 2.3.11 |  | Xbox controller |  |  | [#646](https://github.com/bornaradusin/PC5/discussions/646) by wxtye, 2026-11-12 |
 | DRAGON QUEST XI S | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
+| Dragon Spear | ✅ Works perfectly | 2.7.2 | v1.015 | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing on | Glitches with dual sense selected. Must change the exe, as the default one selected is not the correct one. Besides that plays perfectly from what I played | [#1070](https://github.com/bornaradusin/PC5/discussions/1070) by Dongfanglongja, 2026-12-24 |
 | DragonSword Awakening | ✅ Works perfectly<br><sub>🤖 Auto: played on 3 consoles, 3 builds</sub> | 2.6.2 | v1.2.0 | None | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off | Default settings worked | [#1004](https://github.com/bornaradusin/PC5/discussions/1004) by Dongfanglongja, 2026-12-18 |
 | Dreadmoor | ✅ Works perfectly | 2.3.11 | Steam | DualSense |  |  | [#656](https://github.com/bornaradusin/PC5/discussions/656) by Alice89634, 2026-11-13 |
 | Dreams of Saturn FE | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
