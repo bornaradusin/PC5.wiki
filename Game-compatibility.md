@@ -3,7 +3,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
 **Runs:** ✅ Works perfectly 709 (201 automatic) · 🟡 Playable with issues 40  
-**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 20 · 🧪 Needs testing 377 (327 automatic)  
+**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 21 · 🧪 Needs testing 377 (327 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 20
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -1078,6 +1078,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Top Gear 1 Revival | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  | 1.06 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Tormentum II | ✅ Works perfectly | 1.9.0 |  | Keyboard & mouse |  |  | [#137](https://github.com/bornaradusin/PC5/discussions/137) by joseandantas-boop, 2026-10-28 |
 | Touhou 12.3 - Hisoutensoku | ✅ Works perfectly | 1.9.5 |  |  | Program: th123.exe. △ › Controller: Xbox controller. | 60 fps. | [#153](https://github.com/bornaradusin/PC5/issues/153) by mikunoises1, 2026-10-28 |
+| Touken Ranbu Warriors | 🔍 Being looked at | 2.7.2 |  |  |  | Stops with an error | [#1077](https://github.com/bornaradusin/PC5/issues/1077) by obeecat, 2026-12-24 |
 | Toxic2 | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, 5 builds</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Toy Story 3 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Toziuha Night Order of the Alchemists | ✅ Works perfectly | 2.6.1 |  | Xbox controller | 64-bit, draws with OpenGL; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#836](https://github.com/bornaradusin/PC5/discussions/836) by cerci123, 2026-12-03 |
