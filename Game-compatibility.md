@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 760 (250 automatic) · 🟡 Playable with issues 40  
+**Runs:** ✅ Works perfectly 761 (251 automatic) · 🟡 Playable with issues 40  
 **Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 21 · 🧪 Needs testing 439 (389 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 21
 
@@ -369,7 +369,8 @@ Which games run in PC5: the games players report running, from the [Game compati
 | The Escapists 2 | ✅ Works perfectly |  |  | DualSense |  |  | [#558](https://github.com/bornaradusin/PC5/discussions/558) by Kusanagit, 2026-11-07 |
 | Eternal Strands | ✅ Works perfectly | 2.2.4 |  | DualSense |  | 1440p 60fps | [#406](https://github.com/bornaradusin/PC5/discussions/406) by binderclips155, 2026-11-04 |
 | Eternity The Last Unicorn | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
-| Euro Truck Simulator 2 | ✅ Works perfectly<br><sub>🤖 Auto: played on 9 consoles, menu on 12 consoles, 8 builds</sub> | 2.2.2 |  |  |  |  | [#344](https://github.com/bornaradusin/PC5/issues/344) by AC-Lover, 2026-11-03; also [#237](https://github.com/bornaradusin/PC5/discussions/237) 🟡 Playable with issues; also [#608](https://github.com/bornaradusin/PC5/discussions/608) 🟡 Playable with issues; issue [#621](https://github.com/bornaradusin/PC5/issues/621) playable with issues; issue [#609](https://github.com/bornaradusin/PC5/issues/609) playable with issues; issue [#984](https://github.com/bornaradusin/PC5/issues/984) doesn't run |
+| Euro Truck Simulator 2 | ✅ Works perfectly | 2.2.2 |  |  |  |  | [#344](https://github.com/bornaradusin/PC5/issues/344) by AC-Lover, 2026-11-03; also [#237](https://github.com/bornaradusin/PC5/discussions/237) 🟡 Playable with issues; also [#608](https://github.com/bornaradusin/PC5/discussions/608) 🟡 Playable with issues; issue [#621](https://github.com/bornaradusin/PC5/issues/621) playable with issues; issue [#609](https://github.com/bornaradusin/PC5/issues/609) playable with issues; issue [#984](https://github.com/bornaradusin/PC5/issues/984) doesn't run |
+| Euro Truck Simulator 2 Iceland | ✅ Works perfectly<br><sub>🤖 Auto: played on 9 consoles, menu on 12 consoles, 8 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Euro Truck Simulator 2 Opti | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Everything Is Crab | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | The Evil Within.English | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, 11 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
