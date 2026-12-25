@@ -3,7 +3,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
 **Runs:** ✅ Works perfectly 761 (251 automatic) · 🟡 Playable with issues 40  
-**Being worked on:** 🔧 Fix out, needs testing 5 · 🔍 Being looked at 17 · 🧪 Needs testing 446 (396 automatic)  
+**Being worked on:** 🔧 Fix out, needs testing 5 · 🔍 Being looked at 18 · 🧪 Needs testing 448 (398 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 21
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -113,6 +113,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Bionic Bay | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Bionic Commando - Rearmed | 🔧 Fix out, needs testing | 2.7.2 |  |  |  | Stops with an error | [#1078](https://github.com/bornaradusin/PC5/issues/1078) by obeecat, 2026-12-24 |
 | BioShock Remastered | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
+| Biped 2 | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | The Black Heart (Mugen) | ✅ Works perfectly | 2.2.2 |  | Xbox controller | Standart |  | [#349](https://github.com/bornaradusin/PC5/discussions/349) by WolfgarDrastic, 2026-11-03 |
 | Blackwood | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.6.0 |  |  |  |  | [#742](https://github.com/bornaradusin/PC5/issues/742) by Bellzers96, 2026-11-21 |
 | BLACKWOOD-AnkerGames | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, 2 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
@@ -200,6 +201,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Clockwork Ambrosia | 🟡 Playable with issues | 2.3.7 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#541](https://github.com/bornaradusin/PC5/issues/541) by cerci123, 2026-11-07 |
 | Clone Hero | 🟡 Playable with issues | 2.0.7 | windows store | Keyboard & mouse | dongle is not detected so I cannot play with the guitar |  | [#223](https://github.com/bornaradusin/PC5/discussions/223) by rilho461-boop, 2026-10-31 |
 | Cloudheim | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#932](https://github.com/bornaradusin/PC5/issues/932) by cerci123, 2026-12-12 |
+| Colin McRae - DiRT | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Colin McRae Rally Remastered | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Collapse-Crunch Win EN | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Colossus Eternal Blight | ✅ Works perfectly | 2.3.10 |  | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#639](https://github.com/bornaradusin/PC5/discussions/639) by cerci123, 2026-11-11 |
@@ -351,6 +353,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Eastward | ✅ Works perfectly | 2.3.5 | steam | Xbox controller | 64-bit, draws with DirectX 10; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off | runs well <img width="3840" height="2160" alt="PC5_20261106214315" src="https://github.com/user-attachments/assets/9dc017e1-8b29-46b3-99cf-3ec116ac1f25" /> <img width="3840" height="2160" alt="PC5_20261106214317" src="https://github.com/user-attachments/assets/b727b793-5ea2-4299-a123-e09cf463cdee" /> | [#555](https://github.com/bornaradusin/PC5/discussions/555) by volko04, 2026-11-07 |
 | Echoes of the Living | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console, 2 builds</sub> | 2.3.7 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#607](https://github.com/bornaradusin/PC5/discussions/607) by cerci123, 2026-11-09 |
 | Edge of Memories | ✅ Works perfectly | 2.6.1 |  |  |  |  | [#833](https://github.com/bornaradusin/PC5/issues/833) by cerci123, 2026-12-03 |
+| eFootball | 🔍 Being looked at | 2.7.2 |  |  |  | Stops with an error | [#1086](https://github.com/bornaradusin/PC5/issues/1086) by zelda48hadji-hash, 2026-12-25 |
 | eFootball PES 2021 Season Update | 🧪 Needs testing | 2.1.1 |  |  |  | No reply: another copy or version may run. Unhandled page fault on read access to FFFFFFFFFFFFFFFF at PES2021.exe+0x3f9a60 (thread 0024); PC5 returned to launcher with a Wine error. | [#268](https://github.com/bornaradusin/PC5/issues/268) by nicolasmardonest-ops, 2026-11-01 |
 | Egg | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 2 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Elden Ring | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 3 consoles, 3 builds</sub> | 2.3.11 | Fitgirl | Xbox controller | Game runs perfectly with stunning graphics, just keep it below 4k because it won't pass the first cutscene. I am playing the game from external hard drive and it runs smoothly, only issue is during character creation, you will need to switch to mouse and keyboard in order to name your character then switch back to xbox controller afterwards. |  | [#672](https://github.com/bornaradusin/PC5/discussions/672) by youmessaoudi007-hub, 2026-11-14; issue [#612](https://github.com/bornaradusin/PC5/issues/612) fixed |
