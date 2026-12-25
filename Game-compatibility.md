@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 760 (249 automatic) · 🟡 Playable with issues 40  
+**Runs:** ✅ Works perfectly 760 (250 automatic) · 🟡 Playable with issues 40  
 **Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 21 · 🧪 Needs testing 439 (389 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 21
 
@@ -180,6 +180,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Catch Me | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | Catherine Classic | 🧪 Needs testing | 2.3.10 | Build 4051080 |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#628](https://github.com/bornaradusin/PC5/issues/628) by george-asda, 2026-11-11 |
 | Cats Hidden in Advent | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
+| Celeste | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Cemu | 🧪 Needs testing | 2.3.5 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#517](https://github.com/bornaradusin/PC5/issues/517) by cerci123, 2026-11-06 |
 | Ceville | 🧪 Needs testing | 2.4.5 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#737](https://github.com/bornaradusin/PC5/issues/737) by Jv360, 2026-11-20 |
 | Chained Together | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 3 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
@@ -486,7 +487,6 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Gt5 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | GTA San Andreas | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 4 consoles, 6 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | The Guild 3 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  | v1.0.7 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
-| Guild Wars 1 (Reforged) | ✅ Works perfectly |  | 39.167 | DualSense | Had to install wine on my pc (windows). 1. Install WSL in PowerShell as administrator ` wsl --install -d Ubuntu-24.04 ` 2. Install the build tools in Ubuntu ` sudo apt update sudo apt install -y build-essential clang git flex bison gettext pkg-config \ gcc-mingw-w64 python3 python3-yaml p7zip-full libx11-dev libxext-dev \ libxrandr-dev libxi-dev libxcursor-dev libxfixes-dev libxrender-dev \ libxcomposite-dev libxinerama-dev libfreetype-dev libgnutls28-dev \ libvulkan-dev libgl-dev sudo apt install -y g++-mingw-w64 ` 3. Get the sources. ` cd ~ git clone https://github.com/mpereiraesaa/prospero-win.git git clone https://gitlab.winehq.org/wine/wine.git wine-src git -C wine-src checkout 490f6d5dcbb2a5047345b8af88d114bbcaad69a8 cd prospero-win git checkout 404cac6ebbb236d2486d2796fd28b9bd39f2caa6 ` 4. Build Wine. ` tools/build_host_wine.sh --source ~/wine-src --jobs 4 ` 5. Build profile ` cd ~/prospero-win python3 tools/pw_install.py /mnt/c/Users/YOU_WINDOWS/Downloads/guild-wars.yml \ --library ~/prospero-library \ --wine /home/YOU_LINUX/prospero-win/.deps/wine-host/install/usr/bin/wine \ --file game="/mnt/c/Program Files (x86)/Guild Wars" ` Replace 'YOU_WINDOWS' with your windows username and YOU_LINUX with your linux unsername 6. Download wowprospero.dll from prospero to your PC (To Downloads folder) ` /data/homebrew/PPSA99995/win/wine/lib/wine/x86_64-windows/wowprospero.dll ` 7. Push to PS5 (requires ftp) ` cd ~/prospero-win python3 tools/pw_prefix.py push guild-wars --library… |  | [#1082](https://github.com/bornaradusin/PC5/discussions/1082) by kelekelio, 2026-12-24 |
 | GUILTY GEAR STRIVE | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | GUILTY GEAR Xrd REV2 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | Guitar Hero III | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 3 consoles, 3 builds</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
@@ -631,7 +631,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Level Devil | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Lightyear Frontier | 🟡 Playable with issues | 2.3.5 | ElAmigos, up1.0.2540 | Xbox controller | mode>Auto / Graphics memory>5gb / Resolution>1440p / StutterFIX>ON | I recommend running the game at 30 FPS because unfortunately, there is some stuttering, though it's not too abrupt. If you try to set it to 60 FPS, the stuttering becomes more noticeable. On the other hand, feel free to crank up the graphic quality. =D It's completely playable. | [#531](https://github.com/bornaradusin/PC5/discussions/531) by nyksca, 2026-11-06 |
 | LINK EVO 6.0 COMPLETO | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
-| Little Misfortune | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
+| Little Misfortune | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Little Nightmares II | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Local-4e92f710-1267-4a74-8a7c-03667921deb1 | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 3 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Local-68d01f7d-352d-4848-9894-974c3804ebf5 | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
@@ -1259,7 +1259,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Wicked Seed | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Wii-u | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | Windows | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
-| Windows - Standalone | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
+| Windows - Standalone | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Windrose | ✅ Works perfectly | 2.2.0 |  |  |  |  | [#143](https://github.com/bornaradusin/PC5/issues/143) by zedfour, 2026-10-28 |
 | Witchaven II - Blood Vengeance | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Witcher 3 Remastered | ✅ Works perfectly | 2.0.8 | GOG | DualSense | 1440p High. FSR Balanced. Set Dualsense controller for PS5 button icons. | Ultra or RT or PT causes audio crackling. Frame generation gives shimmering and artifacts. | [#228](https://github.com/bornaradusin/PC5/discussions/228) by silencerbob, 2026-10-31 |
