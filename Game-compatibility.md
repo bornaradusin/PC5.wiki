@@ -2,8 +2,8 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 759 (248 automatic) · 🟡 Playable with issues 40  
-**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 21 · 🧪 Needs testing 440 (390 automatic)  
+**Runs:** ✅ Works perfectly 760 (249 automatic) · 🟡 Playable with issues 40  
+**Being worked on:** 🔧 Fix out, needs testing 1 · 🔍 Being looked at 21 · 🧪 Needs testing 439 (389 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 21
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -42,7 +42,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Amazing Frog | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Amenti | ✅ Works perfectly<br><sub>🤖 Auto: starts on 1 console</sub> | 2.6.1 |  | Keyboard & mouse | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Keyboard & mouse; Frame generation off; Memory Auto; CPU sharing off |  | [#808](https://github.com/bornaradusin/PC5/discussions/808) by cerci123, 2026-11-30 |
 | American Truck Simulator | ✅ Works perfectly<br><sub>🤖 Auto: played on 5 consoles, 5 builds</sub> | 2.3.5 | ElAmigos, Update1.61.3.1 | Xbox controller | Resolution>1440p Graphicsmem.>2gb StutterFIX>ON | 45~60 FPS at 1440p, with all settings on "High" =D | [#560](https://github.com/bornaradusin/PC5/discussions/560) by nyksca, 2026-11-07 |
-| American-Truck-Simulator-AnkerGames | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
+| American-Truck-Simulator-AnkerGames | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Among Us | 🧪 Needs testing<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Angry Birds Classic HD | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | ANOMALITH | 🧪 Needs testing | 2.4.6 |  |  |  | No reply: another copy or version may run. Stops with an error | [#755](https://github.com/bornaradusin/PC5/issues/755) by videoman190, 2026-11-22 |
