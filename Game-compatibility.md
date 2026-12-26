@@ -3,7 +3,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
 **Runs:** ✅ Works perfectly 775 (264 automatic) · 🟡 Playable with issues 40  
-**Being worked on:** 🔧 Fix out, needs testing 5 · 🔍 Being looked at 19 · 🧪 Needs testing 470 (419 automatic)  
+**Being worked on:** 🔧 Fix out, needs testing 5 · 🔍 Being looked at 18 · 🧪 Needs testing 470 (419 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 16
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -23,8 +23,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | AC Black Flag Resynced | 🧪 Needs testing | 2.6.2 |  |  |  | No reply: another copy or version may run. closed before showing anything | [#976](https://github.com/bornaradusin/PC5/issues/976) by GallettaDiRiso, 2026-12-16 |
 | Ace Combat Assault Horizon Enhanced Edition | ✅ Works perfectly | 2.0.7 |  | DualSense |  |  | [#217](https://github.com/bornaradusin/PC5/discussions/217) by swizzbeatz, 2026-10-31 |
 | Acts of Blood Demo | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
-| The Adventures of Elliot | ✅ Works perfectly | 2.7.2 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox + DualSense; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#1052](https://github.com/bornaradusin/PC5/discussions/1052) by wxtye, 2026-12-23 |
-| The Adventures of Elliot The Millennium Tales | 🔍 Being looked at<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> | 2.6.2 | v1.1.0 |  |  | closed before showing anything | [#968](https://github.com/bornaradusin/PC5/issues/968) by tutu7452, 2026-12-15; issue [#518](https://github.com/bornaradusin/PC5/issues/518) needs testing |
+| The Adventures of Elliot The Millennium Tales | ✅ Works perfectly<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> | 2.7.2 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox + DualSense; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#1052](https://github.com/bornaradusin/PC5/discussions/1052) by wxtye, 2026-12-23; issue [#968](https://github.com/bornaradusin/PC5/issues/968) open; issue [#518](https://github.com/bornaradusin/PC5/issues/518) needs testing |
 | Aeterna Lucis | ✅ Works perfectly | 2.6.1 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#840](https://github.com/bornaradusin/PC5/discussions/840) by cerci123, 2026-12-03 |
 | AFTERBLAST | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  | v0.2.0.669 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Agent 64 | ✅ Works perfectly | 2.3.7 | Steam v1020 | Xbox controller |  |  | [#598](https://github.com/bornaradusin/PC5/discussions/598) by jei987, 2026-11-09 |
