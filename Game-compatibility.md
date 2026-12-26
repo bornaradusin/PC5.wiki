@@ -2,8 +2,8 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 793 (280 automatic) · 🟡 Playable with issues 40  
-**Being worked on:** 🔧 Fix out, needs testing 4 · 🔍 Being looked at 20 · 🧪 Needs testing 485 (434 automatic)  
+**Runs:** ✅ Works perfectly 794 (281 automatic) · 🟡 Playable with issues 40  
+**Being worked on:** 🔧 Fix out, needs testing 4 · 🔍 Being looked at 20 · 🧪 Needs testing 484 (433 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 16
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -628,7 +628,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Karting Superstars Early.pc | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Katana Zero | ✅ Works perfectly<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> | 2.0.8 | windows version | Xbox controller |  |  | [#250](https://github.com/bornaradusin/PC5/discussions/250) by majkpe, 2026-11-01 |
 | Keeper | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 1.4.0 | 5.5.4.0 | Xbox controller |  |  | [#199](https://github.com/bornaradusin/PC5/discussions/199) by 1crossover, 2026-10-31 |
-| Kemono Heroes | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
+| Kemono Heroes | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, starts on 2 consoles, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Kenshi | 🟡 Playable with issues | 2.3.8 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#566](https://github.com/bornaradusin/PC5/issues/566) by LYR1C9, 2026-11-07 |
 | KH DAYS | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Killer Aces Volleyball | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
@@ -1352,7 +1352,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Wrap House Simulator | ✅ Works perfectly | 1.4.9 |  | DualSense |  | Wrap House Simulator fonctionne parfaitement sur PS5 jailbreakée ! 🎮 Le jeu se lance sans problème, tourne de manière fluide et fonctionne comme prévu. Aucun bug, aucun crash ni ralentissement constaté. Une expérience de jeu impeccable sur PS5 ! | [#158](https://github.com/bornaradusin/PC5/discussions/158) by manoesabourin488-ui, 2026-10-29 |
 | WRC 5 FIA World Rally Championship | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, 2 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Wrc-rally-evolved | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
-| Wreckfest 2 | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, menu on 4 consoles, 4 builds</sub> |  | Crack-V2025.07.01 | DualSense | Runs flawlessly with sharp, Full HD graphics, even on low system settings. |  | [#382](https://github.com/bornaradusin/PC5/discussions/382) by rifat1616rk-create, 2026-11-03 |
+| Wreckfest 2 | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, menu on 5 consoles, 5 builds</sub> |  | Crack-V2025.07.01 | DualSense | Runs flawlessly with sharp, Full HD graphics, even on low system settings. |  | [#382](https://github.com/bornaradusin/PC5/discussions/382) by rifat1616rk-create, 2026-11-03 |
 | XCOM - Chimera Squad | ✅ Works perfectly | 2.6.0 | repack | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#823](https://github.com/bornaradusin/PC5/discussions/823) by volko04, 2026-12-02; issue [#799](https://github.com/bornaradusin/PC5/issues/799) fixed |
 | XenoAtlas | 🧪 Needs testing<br><sub>🤖 Auto: menu on 2 consoles, 3 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Xenogears Ex Machina | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
