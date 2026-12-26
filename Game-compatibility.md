@@ -444,7 +444,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Football Story | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Forbidden Fantasy | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Forever Ago | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
-| Formula Legends | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
+| Formula Legends | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Forza Horizon 4 | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Forza Horizon 6 | 🔍 Being looked at<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  | Stops with an error | [#1084](https://github.com/bornaradusin/PC5/issues/1084) by nermac29-art, 2026-12-25; issue [#323](https://github.com/bornaradusin/PC5/issues/323) needs testing; issue [#233](https://github.com/bornaradusin/PC5/issues/233) needs testing |
 | Fraymakers B23629799 ElEnemigos | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
@@ -759,7 +759,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Mortal Kombat Trilogy Remake | ✅ Works perfectly<br><sub>🤖 Auto: played on 6 consoles, menu on 8 consoles, 4 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Mortal Kombat XL | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.6.2 | Repack | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#957](https://github.com/bornaradusin/PC5/discussions/957) by thvibcuvgcjvj-dot, 2026-12-14 |
 | Mortal Shell | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
-| Mortal Shell II | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
+| Mortal Shell II | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | The Mortuary Assistant Definitive Edition | ✅ Works perfectly | 2.3.13 |  | None | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#683](https://github.com/bornaradusin/PC5/discussions/683) by cerci123, 2026-11-14 |
 | Motor Slice | ✅ Works perfectly | 1.6.5 |  | Xbox controller | Não mexi em nada só abri e joguei perfeitamente |  | [#63](https://github.com/bornaradusin/PC5/discussions/63) by TORNADONINJA2215, 2026-10-26 |
 | MOUSE | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
