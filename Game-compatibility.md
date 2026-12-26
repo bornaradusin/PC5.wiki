@@ -3,7 +3,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
 **Runs:** ✅ Works perfectly 784 (271 automatic) · 🟡 Playable with issues 40  
-**Being worked on:** 🔧 Fix out, needs testing 4 · 🔍 Being looked at 20 · 🧪 Needs testing 473 (422 automatic)  
+**Being worked on:** 🔧 Fix out, needs testing 4 · 🔍 Being looked at 19 · 🧪 Needs testing 474 (423 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 16
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -908,7 +908,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | PURE-ONYX | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | Pure Rock Crawling | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 | v2025.01.11 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | PvZ2 GE | 🔍 Being looked at | 2.7.2 |  |  |  | Stops with an error | [#1092](https://github.com/bornaradusin/PC5/issues/1092) by arjumasan, 2026-12-26 |
-| Pvzge | 🔍 Being looked at<br><sub>🤖 Auto: starts on 1 console</sub> | 2.7.2 | 0.16.31 |  |  | Stops with an error | [#1091](https://github.com/bornaradusin/PC5/issues/1091) by arjumasan, 2026-12-26 |
+| Pvzge | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  | 0.16.31 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | PVZ Replanted | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 | v1.5.1468 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Quadrillion Carrots | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Quake II | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
@@ -954,7 +954,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Resident Evil 7 | ✅ Works perfectly | 2.4.5 |  | Keyboard & mouse | 120fps in 1080 and High settings 60 fps in 1440 and High settings | 120fps in 1080 and High settings 60 fps in 1440 and High settings Update (2026-12-05, from the reporter's comment below): the game has been fixed and now works perfectly. | [#860](https://github.com/bornaradusin/PC5/discussions/860) by hsydvwhh12-crypto, 2026-12-05 |
 | Resident Evil Mugen | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Resident Evil Operation Raccoon City Complete | ✅ Works perfectly | 2.6.2 | Repack | DualSense | 32-bit, draws with DirectX 9; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#958](https://github.com/bornaradusin/PC5/discussions/958) by thvibcuvgcjvj-dot, 2026-12-14 |
-| Resident Evil Requiem | ✅ Works perfectly<br><sub>🤖 Auto: starts on 1 console</sub> | 2.6.2 |  |  |  |  | [#915](https://github.com/bornaradusin/PC5/issues/915) by hsydvwhh12-crypto, 2026-12-11; issue [#971](https://github.com/bornaradusin/PC5/issues/971) open; issue [#62](https://github.com/bornaradusin/PC5/issues/62) needs testing |
+| Resident Evil Requiem | ✅ Works perfectly<br><sub>🤖 Auto: starts on 1 console</sub> | 2.6.2 |  |  |  |  | [#915](https://github.com/bornaradusin/PC5/issues/915) by hsydvwhh12-crypto, 2026-12-11; issue [#62](https://github.com/bornaradusin/PC5/issues/62) needs testing |
 | Resident Evil Village | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.6.1 |  |  |  |  | [#861](https://github.com/bornaradusin/PC5/issues/861) by hsydvwhh12-crypto, 2026-12-05 |
 | RESONANCE OF FATE EOE ENHANCED REMASTER | ✅ Works perfectly | 2.2.5 | RUNE | Xbox controller | Nothing special. Runs at 4k - 60fps |  | [#393](https://github.com/bornaradusin/PC5/discussions/393) by JSsantana, 2026-11-03 |
 | Restory | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
