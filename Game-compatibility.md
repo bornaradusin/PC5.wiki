@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 775 (264 automatic) · 🟡 Playable with issues 40  
+**Runs:** ✅ Works perfectly 778 (266 automatic) · 🟡 Playable with issues 40  
 **Being worked on:** 🔧 Fix out, needs testing 5 · 🔍 Being looked at 18 · 🧪 Needs testing 470 (419 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 16
 
@@ -85,7 +85,8 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Baldur's Gate 3 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Baldur's Gate: Enhanced Edition | 🟡 Playable with issues | 1.8.7 | GOG | Keyboard & mouse | Work after manually supplying the 64-bit OpenAL Soft library from the Official GitHub repository: https://github.com/kcat/openal-soft. 1.Extract the archive. 2.Navigate to bin/Win64/. 3.Copy soft_oal.dll. 4.Rename the copied file to OpenAL32.dll. 5.Place OpenAL32.dll in the game's installation folder, alongside Baldur.exe. Important: Use the Win64 DLL, not Win32. Just rename it to "OpenAL32.dll". Only the DLL needs to be placed in the game's installation folder. /data/prospero-win/prefixes/baldur-s-gate-enhanced-edition/drive_c/Games/Baldur's Gate - Enhanced Edition. | Native gameplay runs at approximately 30 FPS. PC5 frame generation increases displayed FPS to approximately 60, with occasional dips into the 50s. Frame generation provides noticeably smoother gameplay. | [#126](https://github.com/bornaradusin/PC5/discussions/126) by ReganW0lf, 2026-10-28 |
 | Baldur's Gate: The Original Saga | ✅ Works perfectly | 1.8.7 | GOG | Keyboard & mouse | 1.Edit Baldur.ini to use relative [Alias] paths: HD0:=C:\Games\Baldur's Gate CD1:=C:\Games\Baldur's Gate\data\ CD2:=C:\Games\Baldur's Gate\data\ CD3:=C:\Games\Baldur's Gate\data\ CD4:=C:\Games\Baldur's Gate\data\ CD5:=C:\Games\Baldur's Gate\data\ CD6:=C:\Games\Baldur's Gate\data\ 2.Installed cnc-ddraw (ddraw.dll and ddraw.ini) in the same directory as BGMain2.exe. (Fixed graphical corruption, mouse icon ghost trails and game freezing.) 3.Configure ddraw.ini with renderer=gdi and fullscreen=true under [ddraw]. 4.Add "ddraw"="native" under [Software\\Wine\\DllOverrides] in the game's Wine prefix registry. 5.Set Launch to BGMain2.exe directly. | Now works. Gameplay runs at 30 FPS, matching the game's configured frame-rate cap. Videos play at 15 FPS. Previous graphical corruption, ghost trails and gameplay freezing were resolved using cnc-ddraw with the GDI renderer and native DLL override. Saving & loading works. Sound works. | [#116](https://github.com/bornaradusin/PC5/discussions/116) by ReganW0lf, 2026-10-28 |
-| BallisticNG | 🧪 Needs testing<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
+| BallisticNG | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 2 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
+| Banban | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Banjo Kazooie Recomp | ✅ Works perfectly | 2.4.5 | Last github version | Xbox controller | Works Perfect, you can add hd textures! ( keyboard and mouse controller the fisrt time for more easy config... after xbox controller) |  | [#787](https://github.com/bornaradusin/PC5/discussions/787) by evilyashiro666-art, 2026-11-27 |
 | Barely-working-windows-demo | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Bastion | ✅ Works perfectly | 2.3.6 |  |  |  |  | [#444](https://github.com/bornaradusin/PC5/issues/444) by volko04, 2026-11-04 |
@@ -206,7 +207,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Clockwork Ambrosia | 🟡 Playable with issues | 2.3.7 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#541](https://github.com/bornaradusin/PC5/issues/541) by cerci123, 2026-11-07 |
 | Clone Hero | 🟡 Playable with issues | 2.0.7 | windows store | Keyboard & mouse | dongle is not detected so I cannot play with the guitar |  | [#223](https://github.com/bornaradusin/PC5/discussions/223) by rilho461-boop, 2026-10-31 |
 | Cloudheim | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#932](https://github.com/bornaradusin/PC5/issues/932) by cerci123, 2026-12-12 |
-| Cloudpunk | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
+| Cloudpunk | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Colin McRae - DiRT | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Colin McRae Rally Remastered | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Collapse-Crunch Win EN | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
@@ -260,7 +261,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Dark Sector | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | Darksiders III | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.2.5 |  | Xbox controller |  |  | [#372](https://github.com/bornaradusin/PC5/discussions/372) by majkpe, 2026-11-03 |
 | Darksiders Genesis | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
-| Dark Souls 3 - Convergence | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, 2 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
+| Dark Souls 3 - Convergence | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, 2 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Dark Souls Prepare to Die Edition | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | DARQ | ✅ Works perfectly | 2.3.11 | V1.3.2 | Keyboard & mouse | 32-bit, draws with DirectX 11; Graphics mode Auto; Controller Keyboard & mouse; Frame generation off; Memory Auto; CPU sharing off |  | [#654](https://github.com/bornaradusin/PC5/discussions/654) by youss17x, 2026-11-13 |
 | Data Center (2026) | 🧪 Needs testing | 2.3.13 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#679](https://github.com/bornaradusin/PC5/issues/679) by davi617, 2026-11-14 |
@@ -415,7 +416,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Farming Simulator 17 | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | Fast Food Simulator | 🟡 Playable with issues | 2.3.8 |  | Keyboard & mouse |  | Despite having partial xbox controller support, the game doesn't detect the controller, so you have to switch to keyboard and mouse controls | [#615](https://github.com/bornaradusin/PC5/discussions/615) by Root78, 2026-11-10 |
 | Fatal Claw | ✅ Works perfectly | 2.3.5 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Sound 5.1 |  | [#542](https://github.com/bornaradusin/PC5/discussions/542) by cerci123, 2026-11-07 |
-| FATAL FURY City of the Wolves PC | 🧪 Needs testing<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
+| FATAL FURY City of the Wolves | 🧪 Needs testing<br><sub>🤖 Auto: menu on 3 consoles, 3 builds</sub> |  | v3.5.3 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | FCEUX-M666 | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | F.E.A.R. 3 | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Fear & Hunger | ✅ Works perfectly | 2.3.11 | Ver.1.4.1 |  |  |  | [#534](https://github.com/bornaradusin/PC5/issues/534) by cerci123, 2026-11-06 |
@@ -614,7 +615,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Killer Aces Volleyball | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Killer-Bean-AnkerGames | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Killer Instinct | ✅ Works perfectly | 2.3.4 |  | Xbox controller |  |  | [#514](https://github.com/bornaradusin/PC5/discussions/514) by majkpe, 2026-11-06; also [#269](https://github.com/bornaradusin/PC5/discussions/269) ✅ Works perfectly |
-| Killer Instinct Incl Update 14 | ✅ Works perfectly<br><sub>🤖 Auto: played on 3 consoles, menu on 7 consoles, 7 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
+| Killer Instinct Incl Update 14 | ✅ Works perfectly<br><sub>🤖 Auto: played on 3 consoles, menu on 7 consoles, 7 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | The Killer Is Dead Nightmare Edition | ✅ Works perfectly |  | Ovagames 2019 version update | Xbox controller |  |  | [#1050](https://github.com/bornaradusin/PC5/discussions/1050) by evilyashiro666-art, 2026-12-22 |
 | The Killing Antidote | ✅ Works perfectly<br><sub>🤖 Auto: played on 5 consoles, 5 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Kill It with Fire 2 | ✅ Works perfectly | 2.3.10 | 1.00 | Xbox controller |  |  | [#648](https://github.com/bornaradusin/PC5/discussions/648) by mamdreza, 2026-11-12 |
@@ -785,7 +786,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Need for Speed Shift | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Need for Speed The Run | ✅ Works perfectly<br><sub>🤖 Auto: played on 3 consoles, menu on 4 consoles, starts on 5 consoles, 5 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Need For Speed(TM) Most Wanted | ✅ Works perfectly<br><sub>🤖 Auto: played on 3 consoles, menu on 5 consoles, 5 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
-| Need for Speed Underground 2 | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 3 consoles, 5 builds</sub> | 1.5 |  | None | Funciona perfecto probado Nfsu2 con mods | Work perfect | [#511](https://github.com/bornaradusin/PC5/discussions/511) by JoseFabio1991, 2026-11-06 |
+| Need for Speed Underground 2 | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 3 consoles, 6 builds</sub> | 1.5 |  | None | Funciona perfecto probado Nfsu2 con mods | Work perfect | [#511](https://github.com/bornaradusin/PC5/discussions/511) by JoseFabio1991, 2026-11-06 |
 | Need for Speed Underground Definitive Edition | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 2 consoles, 4 builds</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Neighbours Back From Hell | ✅ Works perfectly | 2.4.4 |  | Xbox controller | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off |  | [#730](https://github.com/bornaradusin/PC5/discussions/730) by S-Mohammad-A, 2026-11-20 |
 | Nex Machina | ✅ Works perfectly | 2.3.4 |  | Xbox controller |  | 120FPS! | [#519](https://github.com/bornaradusin/PC5/discussions/519) by majkpe, 2026-11-06 |
@@ -1088,7 +1089,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Sonic Racing Transformed | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | SonicSmackdown | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | SONIC WINGS REUNION PC | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
-| Sons of the Forest | ✅ Works perfectly | 1.9.1 |  |  | Lower texture quality and the other graphics settings in the game's options. | Very demanding: it uses nearly all 8 GB of graphics memory and crashed loading a new game until the graphics were lowered. | [#139](https://github.com/bornaradusin/PC5/issues/139) by marto2183, 2026-10-28 |
+| Sons of the Forest | ✅ Works perfectly<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> | 1.9.1 |  |  | Lower texture quality and the other graphics settings in the game's options. | Very demanding: it uses nearly all 8 GB of graphics memory and crashed loading a new game until the graphics were lowered. | [#139](https://github.com/bornaradusin/PC5/issues/139) by marto2183, 2026-10-28 |
 | Sort Them Ducks | ✅ Works perfectly | 2.2.5 |  | DualSense |  |  | [#396](https://github.com/bornaradusin/PC5/discussions/396) by Root78, 2026-11-03 |
 | SOULCALIBUR VI | ✅ Works perfectly | 2.6.2 | Repack | DualSense | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#955](https://github.com/bornaradusin/PC5/discussions/955) by thvibcuvgcjvj-dot, 2026-12-14 |
 | Souldiers | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
@@ -1231,6 +1232,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Tunic | ✅ Works perfectly | 2.3.1 |  | Xbox controller |  | 120 fps | [#469](https://github.com/bornaradusin/PC5/discussions/469) by majkpe, 2026-11-05 |
 | Turbo Kid | ✅ Works perfectly | 2.6.1 |  | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off |  | [#814](https://github.com/bornaradusin/PC5/discussions/814) by predadortube-web, 2026-11-30 |
 | Turbo Sliders Unlimited | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
+| Turok | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Twilight Monk | ✅ Works perfectly | 2.2.6 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#423](https://github.com/bornaradusin/PC5/discussions/423) by cerci123, 2026-11-04 |
 | Ultimate Custom Night | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Ultimate Marvel vs. Capcom 3.wine | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
@@ -1268,6 +1270,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Virtua Fighter 5 V1 08 | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Virtua Tennis 2 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Virtua Tennis 3 | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.6.1 |  |  |  |  | [#863](https://github.com/bornaradusin/PC5/issues/863) by jass4l, 2026-12-05 |
+| Visual Pinball | ✅ Works perfectly | 2.7.2 | 10.9 girhub | Xbox controller | Work ok puting xbox controller in settings, dual sense settings have problems with rumble | Work perfect in 4k and max texture= 4096 | [#1090](https://github.com/bornaradusin/PC5/discussions/1090) by FestCl, 2026-12-26 |
 | Vladik Brutal | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | VN | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Void Reaver | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.7.1 | Build 27186846 | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller DualSense; Frame generation off; Memory Auto; CPU sharing off |  | [#1047](https://github.com/bornaradusin/PC5/discussions/1047) by Dongfanglongja, 2026-12-22 |
