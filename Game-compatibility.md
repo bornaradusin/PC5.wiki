@@ -2,7 +2,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
-**Runs:** ✅ Works perfectly 784 (271 automatic) · 🟡 Playable with issues 40  
+**Runs:** ✅ Works perfectly 783 (270 automatic) · 🟡 Playable with issues 40  
 **Being worked on:** 🔧 Fix out, needs testing 4 · 🔍 Being looked at 19 · 🧪 Needs testing 474 (423 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 16
 
@@ -914,8 +914,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Quake II | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Quantum Break | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, 2 builds</sub> | 2.4.2 |  |  |  |  | [#711](https://github.com/bornaradusin/PC5/issues/711) by Bablegumum, 2026-11-17; also [#187](https://github.com/bornaradusin/PC5/discussions/187) ✅ Works perfectly; also [#987](https://github.com/bornaradusin/PC5/discussions/987) 🟡 Playable with issues; issue [#522](https://github.com/bornaradusin/PC5/issues/522) fixed; issue [#470](https://github.com/bornaradusin/PC5/issues/470) fixed; issue [#457](https://github.com/bornaradusin/PC5/issues/457) fixed; issue [#167](https://github.com/bornaradusin/PC5/issues/167) fixed |
 | Quarantine Zone The Last Check | 🟡 Playable with issues | 2.3.4 | Steam, 2.0.1.2567 | Xbox controller | 1440p - 30fps - FSR QUALIT - High preset | Don't turn on ray tracing = game crash | [#510](https://github.com/bornaradusin/PC5/discussions/510) by nyksca, 2026-11-06 |
-| Queens Domain | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.3.6 |  | None | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#578](https://github.com/bornaradusin/PC5/discussions/578) by cerci123, 2026-11-08; also [#523](https://github.com/bornaradusin/PC5/discussions/523) ✅ Works perfectly; also [#547](https://github.com/bornaradusin/PC5/discussions/547) ✅ Works perfectly |
-| Queens Domain Game | ✅ Works perfectly<br><sub>🤖 Auto: played on 3 consoles, menu on 5 consoles, 5 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
+| Queens Domain | ✅ Works perfectly<br><sub>🤖 Auto: played on 4 consoles, menu on 6 consoles, 6 builds</sub> | 2.3.6 |  | None | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#578](https://github.com/bornaradusin/PC5/discussions/578) by cerci123, 2026-11-08; also [#523](https://github.com/bornaradusin/PC5/discussions/523) ✅ Works perfectly; also [#547](https://github.com/bornaradusin/PC5/discussions/547) ✅ Works perfectly |
 | Queens Gamble | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Quick Drive | ✅ Works perfectly | 2.6.2 | Quick Drive | DualSense |  |  | [#936](https://github.com/bornaradusin/PC5/discussions/936) by play2free, 2026-12-12 |
 | Race Driver Grid | ✅ Works perfectly<br><sub>🤖 Auto: played on 4 consoles, menu on 6 consoles, starts on 8 consoles, 10 builds</sub> | 2.2.2 | Elamigos | Xbox controller | Install OpenAL first with the game launcher setting before playing |  | [#360](https://github.com/bornaradusin/PC5/discussions/360) by narilala100, 2026-11-03 |
