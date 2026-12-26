@@ -3,7 +3,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
 **Runs:** ✅ Works perfectly 793 (280 automatic) · 🟡 Playable with issues 40  
-**Being worked on:** 🔧 Fix out, needs testing 4 · 🔍 Being looked at 20 · 🧪 Needs testing 484 (433 automatic)  
+**Being worked on:** 🔧 Fix out, needs testing 4 · 🔍 Being looked at 20 · 🧪 Needs testing 485 (434 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 16
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -242,6 +242,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Counter-Strike WaRzOnE | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | CoupleCultivation | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-21 |
 | COVEN | ✅ Works perfectly | 2.5.2 |  | Keyboard & mouse | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Keyboard & mouse; Frame generation off; Memory Auto; CPU sharing off |  | [#785](https://github.com/bornaradusin/PC5/discussions/785) by cerci123, 2026-11-26 |
+| Crab Game | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Crash Bandicoot 4 | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Crashlands 2 | ✅ Works perfectly | 1.6.2 |  | DualSense |  |  | [#48](https://github.com/bornaradusin/PC5/discussions/48) by Theuniquejimmy, 2026-10-25 |
 | Crazy Taxi 3 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
@@ -400,8 +401,8 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Eternal Strands | ✅ Works perfectly | 2.2.4 |  | DualSense |  | 1440p 60fps | [#406](https://github.com/bornaradusin/PC5/discussions/406) by binderclips155, 2026-11-04 |
 | Eternity The Last Unicorn | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Euro Truck Simulator 2 | ✅ Works perfectly | 2.2.2 |  |  |  |  | [#344](https://github.com/bornaradusin/PC5/issues/344) by AC-Lover, 2026-11-03; also [#237](https://github.com/bornaradusin/PC5/discussions/237) 🟡 Playable with issues; also [#608](https://github.com/bornaradusin/PC5/discussions/608) 🟡 Playable with issues; issue [#621](https://github.com/bornaradusin/PC5/issues/621) playable with issues; issue [#609](https://github.com/bornaradusin/PC5/issues/609) playable with issues; issue [#984](https://github.com/bornaradusin/PC5/issues/984) doesn't run |
+| Euro Truck Simulator 2 Iceland | ✅ Works perfectly<br><sub>🤖 Auto: played on 10 consoles, menu on 13 consoles, 9 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Euro Truck Simulator 2 Opti | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
-| Euro Truck Simulator 2 V1 62 3 2 ZeiGames Com 2 | ✅ Works perfectly<br><sub>🤖 Auto: played on 10 consoles, menu on 13 consoles, 9 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Everything Is Crab | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Evil School B24732893 MULTi18 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Evil Tonight | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 | Build 11711087 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
@@ -480,7 +481,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Gears 5 | 🏪 Copy needs its store's app<br><sub>🤖 Auto: menu on 1 console</sub> | 2.0.8 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#235](https://github.com/bornaradusin/PC5/issues/235) by zinboq-blip, 2026-11-01 |
 | Gears of War | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Gears of War 2 Hollow | ❌ Unresolved: doesn't run | 2.3.11 |  |  |  | stopped with an error | [#667](https://github.com/bornaradusin/PC5/issues/667) by mikeshot, 2026-11-13 |
-| Gears of War: E-Day | 🟡 Playable with issues<br><sub>🤖 Auto: played on 30 consoles, menu on 46 consoles, starts on 48 consoles, 27 builds</sub> | 2.1.3 |  |  | Video memory 6 GB; TSR Performance or 720p to avoid crashes at 1080p | It runs: the issue says what to set, or what is still wrong. | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28; issue [#964](https://github.com/bornaradusin/PC5/issues/964) needs testing; issue [#867](https://github.com/bornaradusin/PC5/issues/867) needs testing; issue [#652](https://github.com/bornaradusin/PC5/issues/652) needs testing |
+| Gears of War: E-Day | 🟡 Playable with issues<br><sub>🤖 Auto: played on 31 consoles, menu on 47 consoles, starts on 49 consoles, 28 builds</sub> | 2.1.3 |  |  | Video memory 6 GB; TSR Performance or 720p to avoid crashes at 1080p | It runs: the issue says what to set, or what is still wrong. | [#150](https://github.com/bornaradusin/PC5/issues/150) by JKeyRandom, 2026-10-28; issue [#964](https://github.com/bornaradusin/PC5/issues/964) needs testing; issue [#867](https://github.com/bornaradusin/PC5/issues/867) needs testing; issue [#652](https://github.com/bornaradusin/PC5/issues/652) needs testing |
 | Gears of War Redux | 🟡 Playable with issues | 2.4.0 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#668](https://github.com/bornaradusin/PC5/issues/668) by mikeshot, 2026-11-13 |
 | Gears Tactics | 🏪 Copy needs its store's app | 2.1.1 |  |  |  | This copy needs its store's app running (Steam, the Xbox app or another), which PC5 can't do: another copy of the game may run. | [#279](https://github.com/bornaradusin/PC5/issues/279) by volko04, 2026-11-01 |
 | Genshin Impact | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
