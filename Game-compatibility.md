@@ -3,7 +3,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 **[➕ Add a game](https://github.com/bornaradusin/PC5/discussions/new?category=game-compatibility)**: the report form, which asks what this list needs.
 
 **Runs:** ✅ Works perfectly 790 (277 automatic) · 🟡 Playable with issues 40  
-**Being worked on:** 🔧 Fix out, needs testing 4 · 🔍 Being looked at 19 · 🧪 Needs testing 480 (429 automatic)  
+**Being worked on:** 🔧 Fix out, needs testing 4 · 🔍 Being looked at 20 · 🧪 Needs testing 483 (432 automatic)  
 **Doesn't run:** 🏪 Copy needs its store's app 11 · 🛡️ Anti-cheat: can't run 5 · ❌ Unresolved: doesn't run 16
 
 | Game | How it runs | PC5 | Store and version | Controller | Settings that helped | Notes | Report or issue |
@@ -211,13 +211,13 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Clone Hero | 🟡 Playable with issues | 2.0.7 | windows store | Keyboard & mouse | dongle is not detected so I cannot play with the guitar |  | [#223](https://github.com/bornaradusin/PC5/discussions/223) by rilho461-boop, 2026-10-31 |
 | Cloudheim | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#932](https://github.com/bornaradusin/PC5/issues/932) by cerci123, 2026-12-12 |
 | Cloudpunk | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
-| CnCRemastered | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Colin McRae - DiRT | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Colin McRae Rally Remastered | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Collapse-Crunch Win EN | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Colossus Eternal Blight | ✅ Works perfectly | 2.3.10 |  | DualSense | 64-bit, draws with DirectX 11; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off |  | [#639](https://github.com/bornaradusin/PC5/discussions/639) by cerci123, 2026-11-11 |
 | Combat Master | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Command & Conquer Remaster | 🟡 Playable with issues | 2.3.11 | v1.153 | Keyboard & mouse | Installs and Boots, but freezes in gameplay. |  | [#645](https://github.com/bornaradusin/PC5/discussions/645) by play2free, 2026-11-12 |
+| Command and Conquer Remastered Collection | 🧪 Needs testing<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Company of Heroes 2 | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Company of Heroes 3 | 🧪 Needs testing | 2.2.9 |  |  |  | No reply: another copy or version may run. nothing went wrong that PC5 could see | [#436](https://github.com/bornaradusin/PC5/issues/436) by justfor-coding, 2026-11-04 |
 | The Complex Expedition | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
@@ -264,6 +264,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | DAMON and BABY | ✅ Works perfectly | 2.3.5 | Steam | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing off; Steam emulator off |  | [#551](https://github.com/bornaradusin/PC5/discussions/551) by JKeyRandom, 2026-11-07 |
 | Dance Dance Revolution World | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Dandara Trials of Fear Edition | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
+| Danganronpa 2 Goodbye Despair | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Dantes Inferno | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Dark Sector | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | Darksiders III | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 2.2.5 |  | Xbox controller |  |  | [#372](https://github.com/bornaradusin/PC5/discussions/372) by majkpe, 2026-11-03 |
@@ -361,6 +362,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Drunken Goddess Reflux | ✅ Works perfectly | 2.6.2 |  | Xbox controller | 64-bit, draws with DirectX 12; Graphics mode Auto; Controller Xbox controller; Frame generation off; Memory Auto; CPU sharing on; Sound 5.1 | It works well; I haven’t had any issues with 1080p resolution, but in 4K, it crashed after several minutes of gameplay. | [#1009](https://github.com/bornaradusin/PC5/discussions/1009) by ragamurffin, 2026-12-19 |
 | DummyWar 0.0.6 Relase | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | Dune: Awakening | ✅ Works perfectly<br><sub>🤖 Auto: menu on 3 consoles, 4 builds</sub> | 2.6.2 |  |  |  |  | [#946](https://github.com/bornaradusin/PC5/issues/946) by piotr21l, 2026-12-13; issue [#264](https://github.com/bornaradusin/PC5/issues/264) needs testing |
+| Dungeon Munchies V1 5 3 9 | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Dungeon Siege III | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Duskfade | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Dying Light 2 Stay Human | ✅ Works perfectly | 2.2.9 |  |  |  |  | [#273](https://github.com/bornaradusin/PC5/issues/273) by testing2233, 2026-11-01 |
@@ -488,7 +490,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Ghost of Tsushima DC | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, 2 builds</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | GHWoRRecomp | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | GIGASWORD | ✅ Works perfectly | 2.4.5 |  |  |  |  | [#485](https://github.com/bornaradusin/PC5/issues/485) by cerci123, 2026-11-05 |
-| Gioco Completo Da Spostare | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, 2 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
+| Gioco Completo Da Spostare | ✅ Works perfectly<br><sub>🤖 Auto: played on 2 consoles, 2 builds</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Gloomwood | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.1 | v0.1.315.14 |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Goat Simulator 3 | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 3 consoles, 3 builds</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Goat Simulator Remastered | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
@@ -623,6 +625,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Karting Superstars Early.pc | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Katana Zero | ✅ Works perfectly<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> | 2.0.8 | windows version | Xbox controller |  |  | [#250](https://github.com/bornaradusin/PC5/discussions/250) by majkpe, 2026-11-01 |
 | Keeper | ✅ Works perfectly<br><sub>🤖 Auto: menu on 1 console</sub> | 1.4.0 | 5.5.4.0 | Xbox controller |  |  | [#199](https://github.com/bornaradusin/PC5/discussions/199) by 1crossover, 2026-10-31 |
+| Kemono Heroes | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
 | Kenshi | 🟡 Playable with issues | 2.3.8 |  |  |  | It runs: the issue says what to set, or what is still wrong. | [#566](https://github.com/bornaradusin/PC5/issues/566) by LYR1C9, 2026-11-07 |
 | KH DAYS | 🧪 Needs testing<br><sub>🤖 Auto: starts on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
 | Killer Aces Volleyball | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-20 |
@@ -734,7 +737,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | Megamen x | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | MERRY BUNNY GARDEN | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-23 |
 | Metal Gear Online 2 | ✅ Works perfectly | 2.2.2 | 2.18.8 | DualSense |  |  | [#328](https://github.com/bornaradusin/PC5/discussions/328) by s7007-sudo, 2026-11-02 |
-| Metal Gear Rising: Revengeance | ✅ Works perfectly | 2.7.0 |  |  |  |  | [#912](https://github.com/bornaradusin/PC5/issues/912) by FullTimeAttacker, 2026-12-11; also [#284](https://github.com/bornaradusin/PC5/discussions/284) ✅ Works perfectly |
+| Metal Gear Rising: Revengeance | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.0 |  |  |  |  | [#912](https://github.com/bornaradusin/PC5/issues/912) by FullTimeAttacker, 2026-12-11; also [#284](https://github.com/bornaradusin/PC5/discussions/284) ✅ Works perfectly |
 | Metal Slug Fanthology | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console</sub> | 2.7.2 |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-25 |
 | Metal Slug SB Fanthology | ✅ Works perfectly | 2.3.4 | Gamejolt last version | Xbox controller | Default settings. | Run excelent, no issues present. | [#641](https://github.com/bornaradusin/PC5/discussions/641) by evilyashiro666-art, 2026-11-12 |
 | Metroid Dread | ✅ Works perfectly | 2.6.2 |  |  |  |  | [#921](https://github.com/bornaradusin/PC5/issues/921) by cerci123, 2026-12-11 |
@@ -893,6 +896,7 @@ Which games run in PC5: the games players report running, from the [Game compati
 | PowerOfChaosYugi | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console, 2 builds</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-22 |
 | Power-Rangers-The-Movie-PC-v0 2 1-Windows | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-24 |
 | Prey | 🧪 Needs testing<br><sub>🤖 Auto: menu on 1 console</sub> |  |  |  |  |  | 🤖 PC5's automatic results, newest 2026-12-26 |
+| Prince of Persia | 🔍 Being looked at | 2.7.2 |  |  |  | Something else | [#1094](https://github.com/bornaradusin/PC5/issues/1094) by gp9vcwzdd9-png, 2026-12-26 |
 | Prince of Persia: The Forgotten Sands | ✅ Works perfectly<br><sub>🤖 Auto: played on 1 console, menu on 4 consoles, starts on 5 consoles, 5 builds</sub> | 1.8.0 | 1.00 | Xbox controller |  | I tested Prince of Persia: The Forgotten Sands on PC5 and the game works exceptionally well. * Status: 100% Working * Performance: Excellent * Stability: Excellent * Graphics: No issues * Controller: Works correctly * Crashes: None during my testing * Overall experience: Excellent The game runs extremely smoothly and has been very stable throughout my testing. I have not encountered any performance, graphical, or gameplay issues. Prince of Persia: The Forgotten Sands is fully playable and works at 100% in my testing on PC5. Thank you for the excellent work on PC5 and for improving compatibility with older PC games! | [#92](https://github.com/bornaradusin/PC5/discussions/92) by youss17x, 2026-10-26 |
 | Prince of Persia: The Sands of Time | ✅ Works perfectly<br><sub>🤖 Auto: menu on 2 consoles, 2 builds</sub> | 1.87 | GOG | Keyboard & mouse | Must change program to gpp.exe to run it |  | [#134](https://github.com/bornaradusin/PC5/discussions/134) by franko33-png, 2026-10-28 |
 | Prison Break: The Conspiracy | ✅ Works perfectly | 2.0.5 |  |  |  |  | [#84](https://github.com/bornaradusin/PC5/issues/84) by youss17x, 2026-10-26 |
